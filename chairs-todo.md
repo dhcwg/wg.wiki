@@ -5,9 +5,9 @@
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie
-1. Determine if ready for WG Last Call:
+1. Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013.
     *  draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 – Bernie & Tomek
-Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords.
+Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. I sent email about this and expect an 07.
 
