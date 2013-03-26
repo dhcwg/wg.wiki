@@ -1,10 +1,10 @@
-1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
 1. DHC WG minutes for IETF-86 (Orlando)
+   Tomek wrote minutes based on audio recording. Bernie to check up if extra split into summary/transcript is needed).
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
-    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek
+    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (working on this)
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
-    *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie
+    *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (doc written, need to talk with Ted)
 1. Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013.
     *  draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 – Bernie & Tomek
 Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
@@ -14,3 +14,6 @@ Note: We should develop a checklist of items to review before starting any WGLC 
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86.
 1. Propose DHCP Directorate Charter
 1. Propose updated DHC WG charter + milestones
+
+Done:
+1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
