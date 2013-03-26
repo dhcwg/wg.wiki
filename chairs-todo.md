@@ -18,4 +18,5 @@ Note: We should develop a checklist of items to review before starting any WGLC 
 1. Propose updated DHC WG charter + milestones
 
 Done:
+
 1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
