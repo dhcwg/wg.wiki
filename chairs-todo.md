@@ -1,7 +1,7 @@
 1. DHC WG minutes for IETF-86 (Orlando)
    Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
-    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (doc written, but couple extra things to fix in drafts, posted comments to the list, awaiting draft update, then will continue)
+    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (doc written, but couple extra things to fix in drafts, posted comments to the list, awaiting draft update, concern: no review in RADEXT WG)
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (doc written, need to talk with Ted)
