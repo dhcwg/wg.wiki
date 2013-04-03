@@ -3,21 +3,25 @@
 1. Adoption calls
     * draft-csl-dhc-dhcpv6-unknown-msg-3315update-00 (announced on 2013-04-03, will conclude on 2013-04-17)
     * draft-scskf-dhc-dhcpv4-over-dhcpv6-01 (announced on 2013-04-03, will conclude on 2013-04-17)
+
+1. WGLCs
+    * draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 (Bernie) Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013.
+    *  Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
+
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (doc written, but couple extra things to fix in drafts, posted comments to the list, awaiting draft update, concern: no review in RADEXT WG)
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (doc written, talked with Ted)
-1. Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013.
-    *  draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 – Bernie
-Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
 
 1. Bernie will handle WGLC and shepherd of options guidelines draft.
 
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86.
-1. Propose DHCP Directorate Charter
+
+1. Propose DHCP Directorate Charter (strict deadline: 2013-04-16 call set with Ted, Bernie&Tomek will present a proposal)
+
 1. Propose updated DHC WG charter + milestones
 
 Done:
