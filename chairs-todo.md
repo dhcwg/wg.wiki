@@ -9,10 +9,10 @@
     *  Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
-    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (doc written, but couple extra things to fix in drafts, posted comments to the list, awaiting draft update, concern: no review in RADEXT WG)
+    *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
+    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (submitted to IESG, RADEXT review in progress)
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
-    *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (doc written, talked with Ted)
 
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
 
