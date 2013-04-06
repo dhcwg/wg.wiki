@@ -12,7 +12,7 @@
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
     *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (submitted to IESG, RADEXT review in progress)
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek
-    *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie
+    *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (awaiting 04, comments sent to Tomek)
 
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
 
