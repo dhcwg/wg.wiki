@@ -1,6 +1,27 @@
-# DHCP Directorate
+Note: Much of this is taken from http://www.ietf.org/iesg/directorate/routing.html, with modifications.
 
-Note: This is taken from http://www.ietf.org/iesg/directorate/routing.html, with modifications.
+Note: The following, from the current DHC WG Charter, is not part of the DHCP Directorate Proposal but is important in developing this proposal as we'd like to move this option review to the DHCP Directorate but continue to allow the DHC WG to develop some options:
+
+> The DHC WG is responsible for reviewing DHCP options or other 
+extensions (for both IPv4 and IPv6). The DHC WG is expected to review 
+all proposed extensions to DHCP to ensure that they are consistent 
+with the DHCP specification and other option formats, that they do not 
+duplicate existing mechanisms, etc. Generally speaking, the DHC WG 
+will not be responsible for evaluating the semantic content of 
+proposed options. Similarly, the ownership of specifications typically 
+belongs the relevant working group that needs more functionality from 
+DHCP, not the DHC WG. The DHC WG coordinates reviews of the proposed 
+options together with those working groups. It is required that those 
+working groups have consensus to take on the work and that the work is 
+within their charter. Exceptionally, with AD agreement, this same 
+process can also be used for Individual Submissions originating 
+outside WGs.
+
+> However, the DHC WG can in some cases develop its own options that 
+relate to either maintenance of existing specifications or 
+improvements in the operation of the DHCP infrastructure itself.
+
+# DHCP Directorate
 
 The DHCP Directorate is an advisory group of DHCP experts selected by the Area Directors.
 
@@ -12,7 +33,11 @@ The notion of a directorate is defined in RFC 2418 as follows:
 
 The main purpose of the DHCP Directorate is to review all documents submitted to the IESG for publication that define new DHCP (DHCPv6 or DHCPv4) options, DHCP messages, or DHCP client, relay agent or server processing. However, the DHCP Directorate will not review documents produced by the DHC WG, as long as that working group is active.
 
-When the DHC WG is active, the DHCP Directorate will review DHCP related documents that are not within the charter of the DHC WG. In particular when __both__ of the following are true:
+While the DHC WG is active, the DHCP Directorate is responsible for reviewing DHCP options or other extensions (for both IPv4 and IPv6). The Directorate is expected to review all proposed extensions to DHCP to ensure that they are consistent with the DHCP specification and other option formats, that they do not duplicate existing mechanisms, etc. Generally speaking, the Directorate will not be responsible for evaluating the semantic content of proposed options.
+
+__OR, do we want to use something like the following more restrictive definition of what the Directorate can do while the DHC WG is active:__
+
+In particular when __both__ of the following are true:
 
 1. The option(s) use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
 
@@ -21,6 +46,8 @@ When the DHC WG is active, the DHCP Directorate will review DHCP related documen
  A "other configuration option" is one that a client specifies in the DHCPv6 Option Request Option (Option 6, RFC 3315) or DHCPv4 Parameter Request List (Option 55, RFC 2131) in a request (the client is also allowed to provide the option with value(s) as a hint to the server as to the value(s) the client may want) and the server sends back the configured value(s), if any. A "other configuration option" does not require any special processing on the Relay Agent or Server. DHCPv6 examples include the DNS Servers (option 23, RFC 3646), Domain List (option 24, RFC 3646).
 
  DHCPv6 examples of communicating information from Relay Agents to Servers include the Remote ID (Option 37, RFC 4649), VSS (Option 68, RFC 6607).
+
+__End of alternative.__
 
 The tasks performed by the Directorate are:
 
