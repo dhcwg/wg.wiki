@@ -12,9 +12,9 @@ The notion of a directorate is defined in RFC 2418 as follows:
 
 The main purpose of the DHCP Directorate is to review all documents submitted to the IESG for publication that define new DHCP (DHCPv6 or DHCPv4) options, DHCP messages, or DHCP client, relay agent or server processing. However, the DHCP Directorate will not review documents produced by the DHC WG, as long as that working group is active.
 
-When the DHC WG is active, the DHCP Directorate will review DHCP related documents that are not within the charter of the DHC WG. In particular:
+When the DHC WG is active, the DHCP Directorate will review DHCP related documents that are not within the charter of the DHC WG. In particular when both of the following are true:
 
-1. Options that use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC?
+1. Options that use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
 
 1. Options that are "other configuration options" or communicate information from Relay Agents to Servers.
 
