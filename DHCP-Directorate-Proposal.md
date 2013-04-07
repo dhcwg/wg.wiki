@@ -12,11 +12,11 @@ The notion of a directorate is defined in RFC 2418 as follows:
 
 The main purpose of the DHCP Directorate is to review all documents submitted to the IESG for publication that define new DHCP (DHCPv6 or DHCPv4) options, DHCP messages, or DHCP client, relay agent or server processing. However, the DHCP Directorate will not review documents produced by the DHC WG, as long as that working group is active.
 
-When the DHC WG is active, the DHCP Directorate will review DHCP related documents that are not within the charter of the DHC WG. In particular when both of the following are true:
+When the DHC WG is active, the DHCP Directorate will review DHCP related documents that are not within the charter of the DHC WG. In particular when __both__ of the following are true:
 
-1. Options that use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
+1. The option(s) use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
 
-1. Options that are "other configuration options" or communicate information from Relay Agents to Servers.
+1. The option(s) that are "other configuration options" or communicate information from Relay Agents to Servers.
 
  A "other configuration option" is one that a client specifies in the DHCPv6 Option Request Option (Option 6, RFC 3315) or DHCPv4 Parameter Request List (Option 55, RFC 2131) in a request (the client is also allowed to provide the option with value(s) as a hint to the server as to the value(s) the client may want) and the server sends back the configured value(s), if any. A "other configuration option" does not require any special processing on the Relay Agent or Server. DHCPv6 examples include the DNS Servers (option 23, RFC 3646), Domain List (option 24, RFC 3646).
 
