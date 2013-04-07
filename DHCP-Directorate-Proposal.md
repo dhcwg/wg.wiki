@@ -2,8 +2,10 @@ The main purpose of the DHCP directorate is to handle review of options proposed
 
 Questions to be answered when an internet-draft proposes a DHCPv6 or DHCPv4 option or options:
 
-1.
+1. Is the option "simple"?
+
 A. Is the option a "other configuration option" (see below for definition)?
+
 B. Does the option use an encoding outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC?
 
 If the answer is yes to BOTH, the document should be sent for review to the DHCP directorate.
