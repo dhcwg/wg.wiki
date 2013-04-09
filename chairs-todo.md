@@ -6,6 +6,7 @@
 
 1. WGLCs
     * draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 (Bernie) Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013.
+    * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, requested WGLC, Bernie will handle WGLC and write-up.
     *  Note: We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
@@ -15,8 +16,6 @@
     *  draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (awaiting 04, comments sent to Tomek)
 
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
-
-1. Bernie will handle WGLC and shepherd of options guidelines draft.
 
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86.
 
