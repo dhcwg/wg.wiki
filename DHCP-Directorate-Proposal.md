@@ -76,6 +76,8 @@ The tasks performed by the Directorate are:
 1. When a member's term expires, the Internet ADs may replace the person whose term expires, may reappoint the same person, or may reduce the size of the Directorate.  There is no expectation that the same person will either want to be returned, or will be returned.
 1.  The three year term serves as the limit of the commitment of a Directorate member, but also serves as a way to return Directorate members to the community.
 1. In deciding whether to reappoint a member whose term has expired, the Internet ADs may consider the quantity of work that they have done, the ADs' impression of the quality of the work, and the comments from the authors and other Directorate members regarding the reviews.
+1. If a member resigns before the member's term expires, the Internet Area Directors may appoint a replacement.
+1. The Internet Area Directors may remove a member before the member's term expires, and may appoint a replacement.
 1. Internet ADs can assign additional members to the Directorate whenever they want to, subject to willingness of people to serve.
 1. Both ADs need to agree in order to assign a member to the Directorate.
 1. Both ADs select one of the Directorate members as the DHCP Directorate Coordinator on a yearly basis.
