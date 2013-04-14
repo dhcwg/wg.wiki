@@ -35,19 +35,19 @@ The main purpose of the DHCP Directorate is to review all documents submitted to
 
 While the DHC WG is active, the DHCP Directorate is responsible for reviewing DHCP options or other extensions (for both IPv4 and IPv6). The Directorate is expected to review all proposed extensions to DHCP to ensure that they are consistent with the DHCP specification and other option formats, that they do not duplicate existing mechanisms, etc. Generally speaking, the Directorate will not be responsible for evaluating the semantic content of proposed options.
 
-__OR, do we want to use something like the following more restrictive definition of what the Directorate can do while the DHC WG is active:__
+> The alternative we didn't like was: __OR, do we want to use something like the following more restrictive definition of what the Directorate can do while the DHC WG is active:__
 
-In particular when __both__ of the following are true:
+> In particular when __both__ of the following are true:
 
-1. The option(s) use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
+> 1. The option(s) use encodings outlined in the "Guidelines for Creating New DHCPv6 Options" internet-draft/RFC.
 
-1. The option(s) that are "other configuration options" or communicate information from Relay Agents to Servers.
+> 1. The option(s) that are "other configuration options" or communicate information from Relay Agents to Servers.
 
- A "other configuration option" is one that a client specifies in the DHCPv6 Option Request Option (Option 6, RFC 3315) or DHCPv4 Parameter Request List (Option 55, RFC 2131) in a request (the client is also allowed to provide the option with value(s) as a hint to the server as to the value(s) the client may want) and the server sends back the configured value(s), if any. A "other configuration option" does not require any special processing on the Relay Agent or Server. DHCPv6 examples include the DNS Servers (option 23, RFC 3646), Domain List (option 24, RFC 3646).
+>  A "other configuration option" is one that a client specifies in the DHCPv6 Option Request Option (Option 6, RFC 3315) or DHCPv4 Parameter Request List (Option 55, RFC 2131) in a request (the client is also allowed to provide the option with value(s) as a hint to the server as to the value(s) the client may want) and the server sends back the configured value(s), if any. A "other configuration option" does not require any special processing on the Relay Agent or Server. DHCPv6 examples include the DNS Servers (option 23, RFC 3646), Domain List (option 24, RFC 3646).
 
- DHCPv6 examples of communicating information from Relay Agents to Servers include the Remote ID (Option 37, RFC 4649), VSS (Option 68, RFC 6607).
+> DHCPv6 examples of communicating information from Relay Agents to Servers include the Remote ID (Option 37, RFC 4649), VSS (Option 68, RFC 6607).
 
-__End of alternative.__
+> __End of alternative.__
 
 The tasks performed by the Directorate are:
 
@@ -60,10 +60,11 @@ The tasks performed by the Directorate are:
 
 # How is Document Review Organized?
 
-1. The DHCP Directorate Coordinator assigns each document that is triggered for review to two (2) reviewers and issues a __Review Request__. Authors and contributors to a document must not be assigned. The Review Request will include the document and review deadline.
-1. The assigned reviewers must acknowledge and agree to review the document within 48 hours and respond with a "can review by deadline" or "can't review". No reply is interpreted as "can't review".
-1. If the Coordinator does not receive "can review by deadline" within 48 hours, the Coordinator selects one or two additional reviewers. This process is repeated until two reviewers are found.
+1. The DHCP Directorate Coordinator assigns each document that is triggered for review to at least two (2) reviewers and issues a __Review Request__. Authors and contributors to a document must not be assigned. The Review Request will include the document and review deadline.
+1. The assigned reviewers must acknowledge and agree to review the document within 72 hours and respond with a "can review by deadline" or "can't review". No reply is interpreted as "can't review".
+1. If the Coordinator does not receive "can review by deadline" within 72 hours, the Coordinator selects at least one or two additional reviewers. This process is repeated until at least two reviewers are found.
 1. The reviewers provide comments as appropriate (IETF Last Call, Area Director, document authors).
+1. The Coordinator may decide to call upon additional reviewers if expected review is overdue or the topic under review is a complex one.
 
 # How is the Directorate Formed?
 
