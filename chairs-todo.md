@@ -1,5 +1,3 @@
-1. DHC WG minutes for IETF-86 (Orlando)
-   Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
 1. Adoption calls
     * draft-bhandari-dhc-access-network-identifier-04 (started 2013-04-17, ends 2013-05-02)
     * draft-lemon-dhc-topo-conf-01 (started 2013-04-17, ends 2013-05-02)
@@ -29,3 +27,5 @@ Done:
 
 1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
+1. DHC WG minutes for IETF-86 (Orlando)
+   Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
