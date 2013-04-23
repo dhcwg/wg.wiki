@@ -3,7 +3,7 @@
     * draft-lemon-dhc-topo-conf-01 (started 2013-04-17, ends 2013-05-02)
 
 1. WGLCs
-    * draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 (Bernie) Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013. **DID WE EVER ANNOUNCE DECISION ABOUT THIS?**
+    * draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 (Bernie) Determine if ready for WG Last Call: Last call announced 3/24, ends 4/8/2013. **NEED TO ANNOUNCE DECISION**
     * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24, Bernie will handle write-up.
     * draft-ietf-dhc-container-opt-07 - (Tomek) started 2013-04-14, ends 2013-04-28
     * draft-ietf-dhc-dhcpv6-radius-opt-11 - (Bernie) WGLC Reissued because of IPR issues - started 2013-04-19, ends 2013-05-02
@@ -23,6 +23,8 @@
 
 Done:
 
+1. Adoption call for draft-csl-dhc-dhcpv6-unknown-msg-3315update-00 successful.
+1. Adoption call for draft-scskf-dhc-dhcpv4-over-dhcpv6-01 successful.
 1. Propose DHCP Directorate Charter (Had dicussion with Ted on 2013-04-19, he liked it) Ted is satisfied and he will carry on from there. The proposal is posted here: https://github.com/dhcwg/wg/wiki/DHCP-Directorate-Proposal
 1. DHC WG minutes for IETF-86 (Orlando)
    Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
