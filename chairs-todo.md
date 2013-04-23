@@ -19,13 +19,12 @@
 
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86.
 
-1. Propose DHCP Directorate Charter (strict deadline: 2013-04-16 call set with Ted, Bernie&Tomek will present a proposal)
-
-1. Propose updated DHC WG charter + milestones
+1. Propose updated DHC WG charter + milestones (tomek is working on this)
 
 Done:
 
-1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
-1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
+1. Propose DHCP Directorate Charter (Had dicussion with Ted on 2013-04-19, he liked it) Ted is satisfied and he will carry on from there. The proposal is posted here: https://github.com/dhcwg/wg/wiki/DHCP-Directorate-Proposal
 1. DHC WG minutes for IETF-86 (Orlando)
    Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
+1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
+1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
