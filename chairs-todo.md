@@ -19,6 +19,7 @@
 1. Propose updated DHC WG charter + milestones (tomek is working on this)
 
 Done:
+
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86 (Tomek went through the slides)
 1. WGLC on draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 failed (not enough support, late IPR disclosure)
 1. Adoption call for draft-csl-dhc-dhcpv6-unknown-msg-3315update-00 successful.
