@@ -14,12 +14,11 @@
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do
     * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (awaiting 04, comments sent to Tomek)
 
-1. We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
-
 1. Propose updated DHC WG charter + milestones (tomek is working on this)
 
 Done:
 
+1. We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86 (Tomek went through the slides)
 1. WGLC on draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 failed (not enough support, late IPR disclosure)
 1. Adoption call for draft-csl-dhc-dhcpv6-unknown-msg-3315update-00 successful.
