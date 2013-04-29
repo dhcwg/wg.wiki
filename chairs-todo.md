@@ -4,7 +4,7 @@
     * draft-rajtar-dhc-v4configuration-02 (started 2013-04-24, ends 2013-05-08)
 
 1. WGLCs
-    * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to May 29 as requested by Ted), Bernie will handle write-up.
+    * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to April 30 as requested by Ted), Bernie will handle write-up.
     * draft-ietf-dhc-dhcpv6-radius-opt-11 - (Bernie) WGLC Reissued because of IPR issues - started 2013-04-19, ends 2013-05-02
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
