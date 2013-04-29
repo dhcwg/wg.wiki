@@ -5,7 +5,6 @@
 
 1. WGLCs
     * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to May 29 as requested by Ted), Bernie will handle write-up.
-    * draft-ietf-dhc-container-opt-07 - (Tomek) started 2013-04-14, ends 2013-04-28
     * draft-ietf-dhc-dhcpv6-radius-opt-11 - (Bernie) WGLC Reissued because of IPR issues - started 2013-04-19, ends 2013-05-02
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
@@ -28,3 +27,4 @@ Done:
    Tomek wrote minutes based on audio recording, Bernie checked, Tomek posted to the list, waiting till April 14th for comments.
 1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
+1. WGLC on draft-ietf-dhc-container-opt-07 failed - Ralph reported IESG Discusses from 2009 not addressed; no real support for the document.
