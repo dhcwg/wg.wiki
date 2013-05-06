@@ -1,11 +1,11 @@
 1. Adoption calls
     * draft-bhandari-dhc-access-network-identifier-04 (started 2013-04-17, **ends 2013-05-02**)
-    * draft-lemon-dhc-topo-conf-01 (started 2013-04-17, **ends 2013-05-0**2)
+    * draft-lemon-dhc-topo-conf-01 (started 2013-04-17, **ends 2013-05-02**)
     * draft-rajtar-dhc-v4configuration-02 (started 2013-04-24, **ends 2013-05-08**)
 
 1. WGLCs
     * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to April 30 as requested by Ted), Bernie will handle write-up. WGLC ended; Ted recommends -12 and another WGLC).
-    * draft-ietf-dhc-dhcpv6-radius-opt-11 - (Bernie) WGLC Reissued because of IPR issues - started 2013-04-19, ends 2013-05-02. Bernie announced end of WGLC - no issues raised so OK to proceed.
+
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
@@ -28,3 +28,4 @@ Done:
 1. Int Area AD DHC WG Summary for IETF-86 (Orlando)
 1. Confirm with Ralph and Reinaldo whether all IESG DISCUSS items from earlier have been addressed in draft-ietf-dhc-container-opt-06. Bernie sent email about this and expect an 07. Tomek will handle WGLC and shepherding this document.
 1. WGLC on draft-ietf-dhc-container-opt-07 failed - Ralph reported IESG Discusses from 2009 not addressed; no real support for the document.
+1. Reissued WGLC on draft-ietf-dhc-dhcpv6-radius-opt-11 because of IPR issues; announced end of WGLC - no issues raised so OK to proceed.
