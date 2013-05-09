@@ -6,7 +6,7 @@
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
-    *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (submitted to IESG, RADEXT review in progress) - see above as WGLC reissued because of IPR issues
+    *  draft-ietf-dhc-dhcpv6-radius-opt-11 – Tomek (submitted to IESG, late IPR, second WGLC, passed, RADEXT review done in the mean time) - submitted again to IESG
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do
     * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (Tomek uploaded 04, note sent to the list, ready for write-up)
 
