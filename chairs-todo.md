@@ -1,10 +1,8 @@
 1. Adoption calls
-    * draft-bhandari-dhc-access-network-identifier-04 (started 2013-04-17, **ends 2013-05-02**)
-    * draft-rajtar-dhc-v4configuration-02 (started 2013-04-24, **ends 2013-05-08**)
+    * draft-bhandari-dhc-access-network-identifier-04 (started 2013-04-17, **ends 2013-05-02**), Bernie will consult with authors and then decide
 
 1. WGLCs
     * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to April 30 as requested by Ted), Bernie will handle write-up. WGLC ended; Ted recommends -12 and another WGLC).
-
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
@@ -16,7 +14,8 @@
 
 Done:
 
-* draft-lemon-dhc-topo-conf-01 (started 2013-04-17, **ends 2013-05-02**) adopted, Bernie summarized on 2013-05-06.
+1. draft-rajtar-dhc-v4configuration-02 (started 2013-04-24, **ends 2013-05-08**) - adopted, Tomek sent summary on 2013-05-09.
+1. draft-lemon-dhc-topo-conf-01 (started 2013-04-17, **ends 2013-05-02**) adopted, Bernie summarized on 2013-05-06.
 1. We should develop a checklist of items to review before starting any WGLC or WG request for adoption. For example, proper use of the RFC 2119 keywords. Let's use the Shepherding template as that seems to have everything the IESG needs. During the last-call, the document should be reviewed against this template by at least one co-chair.
 1. The WG Leadership Tutorial (which was held on Sunday) slides are available at http://wiki.tools.ietf.org/group/edu/wiki/IETF86 (Tomek went through the slides)
 1. WGLC on draft-ietf-dhc-dhcpv6-prefix-pool-opt-02 failed (not enough support, late IPR disclosure)
