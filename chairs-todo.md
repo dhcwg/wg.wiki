@@ -8,7 +8,7 @@
     *  draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
     *  draft-ietf-dhc-dhcpv6-radius-opt-09 – Tomek (submitted to IESG, RADEXT review in progress) - see above as WGLC reissued because of IPR issues
     *  draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do
-    * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (awaiting 04, comments sent to Tomek)
+    * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (Tomek uploaded 04, note sent to the list, ready for write-up)
 
 1. Propose updated DHC WG charter + milestones (tomek is working on this)
 
