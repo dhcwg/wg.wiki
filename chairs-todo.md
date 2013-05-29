@@ -6,7 +6,7 @@
     * draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
     * draft-ietf-dhc-dhcpv6-radius-opt-11 – Tomek (submitted to IESG, late IPR, second WGLC, passed, RADEXT review done in the mean time) - submitted again to IESG
     * draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do
-    * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (Tomek uploaded 04, note sent to the list, ready for write-up) - 5/10/2013 - now awaiting a -05.
+    * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (Tomek uploaded 04, note sent to the list, ready for write-up) - 5/10/2013 - now awaiting a -05 (Kim's comments and a bunch of nits from Bernie.)
     * draft-ietf-dhc-option-guidelines-11 (Bernie) Tomek uploaded -11, Bernie announced WGLC, ends 2013-04-24 (extended to April 30 as requested by Ted), Bernie will handle write-up. WGLC ended; Ted recommends -12 and another WGLC). Waiting for -12. Short WGLC when available.
 
 1. Propose updated DHC WG charter + milestones (tomek is working on this)
