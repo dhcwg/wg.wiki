@@ -25,3 +25,5 @@ Requests for time (presentations):
   Time: 5 min
 
 # Joint DHC/SUNSET4 Meeting Agenda
+
+This is mostly to discuss draft-perreault-sunset4-noipv4 (it may be connected to dhcpv4-over-dhcpv6 as a signal that the client should use this for provisioning v4?)
