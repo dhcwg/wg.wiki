@@ -24,7 +24,8 @@ Requests for time (presentations):
 1. Qi Sun - draft-ietf-dhc-dhcpv6-unknown-msg - Summary: This draft talks about how a DHCPv6 node deals with unknown DHCPv6 messages.
   Time: 5 min
 
-1. Ian/Branimir? - draft-ietf-dhc-v4configuration - Should be presented with above. (Should other competing proposals be presented?)
+1. Ian Farrer - draft-ietf-dhc-v4configuration
+  Time: 10 min
 
 # Joint DHC/SUNSET4 Meeting Agenda
 
