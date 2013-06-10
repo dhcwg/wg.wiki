@@ -1,5 +1,7 @@
 This page lists potential next steps for drafts. It is unofficial scratchpad for DHC chairs and it does not reflect DHC consensus. Please to do refer to it.
 
+## WG items
+
 * draft-ietf-dhc-access-network-identifier-00: Bernie will send mail to authors asking if they want to present in Berlin
 
 * draft-ietf-dhc-addr-registration-02: let it slip (wait for Suresh to get back from v6ops and see if they say that DHC is the right way to register devices)
@@ -34,7 +36,7 @@ This page lists potential next steps for drafts. It is unofficial scratchpad for
 
 * draft-lemon-dhc-topo-conf-01: Bernie will ask Ted if he wants a slot for this
 
- Individual drafts:
+##  Individual drafts:
 
 * draft-bhandari-dhc-class-based-prefix-04 - wait till there's more guidance from MIF area
 
