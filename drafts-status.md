@@ -42,8 +42,11 @@ This page lists potential next steps for drafts. It is unofficial scratchpad for
 
 * draft-lemon-dhc-inventory-01 - Ted may want to discuss this.
 
+* draft-liu-dhc-3gpp-option & draft-liu-dhc-ho - 3GPP will discuss during summer, and authors will update us by end of September as to status and need for these drafts. (Email from Laurent Thiebault, 6/11/2013.)
+
 * draft-wing-dhc-dns-reconfigure-01: Bernie will send question if Dan Wing is 
 
 * draft-xue-dhc-location-option-01: Bernie will send recommendation to go to SAVY WG.
 
-* draft-xue-dhc-location-option-01: No action here.
+* draft-zhu-dhc-vlan-id-option-01: No action here.
+
