@@ -7,7 +7,8 @@ Requests for time (presentations):
 1. DHC Re-Charter and DHCP Directorate (co-chairs and AD)
    Time: 30 min (more?)
 
-1. Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update
+1. Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update.
+
  To discuss:
   * elapsed time option
   * send "small integer number" of Solicit and Information-request messages at max retry time instead of just one
@@ -19,21 +20,26 @@ Requests for time (presentations):
    Time: 10 min (source: Bernie's guess)
 
 1. Ralph Droms - draft-ietf-dhc-container-opt, we *might* want a short slot to explain how we have addressed the concerns from the previous IESG review.
+
    Time: 10 min (source: Bernie's guess)
 
 1. Bernie Volz - draft-ietf-dhc-stateful-issues - Review proposed Rebind changes.
+
   Time: 10 min
 
 1. Qi Sun - draft-ietf-dhc-dhcpv4-over-dhcpv6 - Summary: This is an outcome of Orlando DHC meeting on configuring IPv4 over IPv6 network. DHC WG has reached the consensus on working on the mechanism.
+
   Time: 10 min
 
 1. Qi Sun - draft-ietf-dhc-dhcpv6-unknown-msg - Summary: This draft talks about how a DHCPv6 node deals with unknown DHCPv6 messages.
   Time: 5 min
 
 1. Ian Farrer - draft-ietf-dhc-v4configuration
+
   Time: 10 min
 
 1. Prashanth Patil - draft-wing-dhc-dns-reconfigure - Summary: One solution to avoid unnecessary NAT64 is to influence the host's DNS server selection to use DNS64 when IPv6-only, and use normal DNS when dual-stack.  This I-D proposes a mechanism for such influence, using DHCPv6. (Requested by Dan Wing.)
+
    Time: 10-15 min
 
 # Joint DHC/SUNSET4 Meeting Agenda
