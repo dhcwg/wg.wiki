@@ -16,7 +16,10 @@ Requests for time (presentations):
   * details about energy-conserving Solicit and Information-request
   * generally reviewing DHCPv6 for energy conservation
 
+   Time: 10 min (source: Bernie's guess)
+
 1. Ralph Droms - draft-ietf-dhc-container-opt, we *might* want a short slot to explain how we have addressed the concerns from the previous IESG review.
+   Time: 10 min (source: Bernie's guess)
 
 1. Bernie Volz - draft-ietf-dhc-stateful-issues - Review proposed Rebind changes.
   Time: 10 min
