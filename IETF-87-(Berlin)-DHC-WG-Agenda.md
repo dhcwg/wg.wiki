@@ -4,6 +4,9 @@ This is a working page for developing the IETF-87 (Berlin) DHC WG Agenda.
 
 Requests for time (presentations):
 
+1. DHC Re-Charter and DHCP Directorate (co-chairs and AD)
+   Time: 30 min (more?)
+
 1. Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update
  To discuss:
   * elapsed time option
@@ -16,7 +19,7 @@ Requests for time (presentations):
 1. Ralph Droms - draft-ietf-dhc-container-opt, we *might* want a short slot to explain how we have addressed the concerns from the previous IESG review.
 
 1. Bernie Volz - draft-ietf-dhc-stateful-issues - Review proposed Rebind changes.
-  Time: 10 minutes
+  Time: 10 min
 
 1. Qi Sun - draft-ietf-dhc-dhcpv4-over-dhcpv6 - Summary: This is an outcome of Orlando DHC meeting on configuring IPv4 over IPv6 network. DHC WG has reached the consensus on working on the mechanism.
   Time: 10 min
