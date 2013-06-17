@@ -8,6 +8,10 @@ Requests for time (presentations):
 
    Time: 30 min (more?)
 
+1. DHCPv6 Options guideline (tomek will be present)
+
+   Tomek: 10 min
+
 1. Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update.
 
  To discuss:
