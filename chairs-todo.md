@@ -1,6 +1,7 @@
 1. Adoption calls
 
 1. WGLCs
+    * draft-ietf-dhcpv6-solmaxrt-update-01 - ends 2013-07-04.
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     * draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG)
