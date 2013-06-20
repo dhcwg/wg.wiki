@@ -24,7 +24,7 @@ This page lists potential next steps for drafts. It is unofficial scratchpad for
 
 * draft-ietf-dhc-dhcpv6-radius-opt-12: in progress in IESG
 
-* draft-ietf-dhc-dhcpv6-solmaxrt-update-01: Ralph to present in Berlin, rev update? and then last call
+* draft-ietf-dhc-dhcpv6-solmaxrt-update-01: WGLC in progress (ends July 4th), Ralph to present(?) in Berlin
 
 * draft-ietf-dhc-dhcpv6-stateful-issues-04: Bernie will update and present in Berlin
 
