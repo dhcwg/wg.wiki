@@ -65,3 +65,5 @@ I think it makes sense to review the drafts from DHC that discuss configuring IP
 1. draft-sun-dhc-dhcpv6-opt-v4config-00
 
 The reason I think this would be helpful is in the context that if we are going to put together a set of DHCP options or implementations to do this kind of cross function, we should only do it once, and include any changes necessary to manage disabling IPv4 or restricting its function as a part of what Sunset4 is doing. It may be that there isn't a lot of overlap or conflict between these efforts, but some coordination will be important. Do you have some thoughts about which of these would or would not be relevant?"
+
+And also - "You may also want to add draft-wing-dhc-dns-reconfigure-01 to the joint discussion agenda."
