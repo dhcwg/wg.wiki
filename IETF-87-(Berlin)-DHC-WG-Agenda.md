@@ -8,6 +8,10 @@ Requests for time (presentations):
 
    Time: 30 min (more?)
 
+1. Sunset4/DHC Joint meeting recap
+
+   Time: 10 min
+
 1. DHCPv6 Options guideline (tomek will be present)
 
    Tomek: 10 min
@@ -37,9 +41,14 @@ Requests for time (presentations):
   Time: 10 min
 
 1. Qi Sun - draft-ietf-dhc-dhcpv6-unknown-msg - Summary: This draft talks about how a DHCPv6 node deals with unknown DHCPv6 messages.
+
   Time: 5 min
 
-1. Ian Farrer - draft-ietf-dhc-v4configuration
+1. Ian Farrer - draft-farrer-dhc-shared-address-lease-00 (Dynamic Allocation of Shared IPv4 Addresses using  DHCPv4 over DHCPv6).
+
+  Time: 10 min
+
+1. Branimir Rajtar - draft-ietf-dhc-v4configuration
 
   Time: 10 min
 
