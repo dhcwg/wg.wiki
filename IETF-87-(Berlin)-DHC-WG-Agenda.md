@@ -4,6 +4,10 @@ This is a working page for developing the IETF-87 (Berlin) DHC WG Agenda.
 
 Requests for time (presentations):
 
+1. Administrivia
+
+   Time: 10 min
+
 1. DHC Re-Charter and DHCP Directorate (co-chairs and AD)
 
    Time: 30 min (more?)
@@ -44,11 +48,11 @@ Requests for time (presentations):
 
   Time: 5 min
 
-1. Ian Farrer - draft-farrer-dhc-shared-address-lease-00 (Dynamic Allocation of Shared IPv4 Addresses using  DHCPv4 over DHCPv6).
+1. Branimir Rajtar - draft-ietf-dhc-v4configuration
 
   Time: 10 min
 
-1. Branimir Rajtar - draft-ietf-dhc-v4configuration
+1. Ian Farrer - draft-farrer-dhc-shared-address-lease-00 (Dynamic Allocation of Shared IPv4 Addresses using  DHCPv4 over DHCPv6).
 
   Time: 10 min
 
@@ -63,6 +67,14 @@ Requests for time (presentations):
 1. Shwetha Bhandari - draft-bhandari-dhc-class-based-prefix.
 
   Time: 10 min
+
+1. Li Xue - draft-xue-dhc-dynamic-gre
+
+  Time: 10 min (if time permits)
+
+1. Behcet Sarikaya - draft-sarikaya-dhc-vxlan-multicast
+
+  Time: 10 min (if time permits)
 
 # Joint DHC/SUNSET4 Meeting Agenda
 
