@@ -20,7 +20,7 @@ Requests for time (presentations):
 
    Tomek: 10 min
 
-1. Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update.
+1. [REMOVE?] Ralph Droms - draft-ietf-dhc-dhcpv6-solmaxrt-update.
 
  To discuss:
   * elapsed time option
@@ -32,7 +32,7 @@ Requests for time (presentations):
 
    Time: 10 min (source: Bernie's guess)
 
-1. Ralph Droms - draft-ietf-dhc-container-opt, we *might* want a short slot to explain how we have addressed the concerns from the previous IESG review.
+1. [REMOVE?] Ralph Droms - draft-ietf-dhc-container-opt, we *might* want a short slot to explain how we have addressed the concerns from the previous IESG review.
 
    Time: 10 min (source: Bernie's guess)
 
