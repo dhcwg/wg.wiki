@@ -1,14 +1,22 @@
+1. What to do with RFC6939 (link addr option) IPR statement from Cisco? Clarify something to the list?
+
+1. Update DHC/directorate charters after Berlin discussion (only nits, should be easy)
+
+1. Deal with the RFC6153 code option errors (draft-boucadair-rfc6153-update-00.txt)
+
+1. 3315/3633 draft std=> Internet std
+
 1. Adoption calls
 
 1. WGLCs
-    * draft-ietf-dhcpv6-solmaxrt-update-01 - ends 2013-07-04.
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     * draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG, RFC-Ed queue)
     * draft-ietf-dhc-dhcpv6-radius-opt-13 – Tomek (submitted to IESG, late IPR, second WGLC, passed, RADEXT review done in the mean time) - submitted again to IESG. Leaf uploaded -13 that hopefully addresses all discusses, but some IESG comments remain not solved.
-    * draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do, review done, sent to the list, Andre responded, Tomek responded. Awaiting Andre's response or draft update.
-    * draft-ietf-dhc-dhcpv6-failover-requirements-03 – Bernie (Tomek uploaded 04, note sent to the list, ready for write-up) - 5/10/2013 - now awaiting a -05 (Kim's comments and a bunch of nits from Bernie.), Tomek uploaded -05; Tomek needs to address GEN-ART review comments.
-    * draft-ietf-dhc-option-guidelines-12 (Bernie) Tomek uploaded -12 with changes after last WGLC, changes overview sent to the list, Bernie announced WGLC, will end 2013-07-15.
+    * draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do, review done, sent to the list, Andre responded, Tomek responded. Awaiting Andre's response or draft update. No response in a long time. Perhaps need a co-author?
+    * draft-ietf-dhc-dhcpv6-failover-requirements-07 – Passed IESG. Tomek received minor clarification comments. Is updating to -08 ok?
+    * draft-ietf-dhc-option-guidelines-12 (Bernie) Passed WGLC. Bernie had minor comments wrt updates 3315. Tomek insists on keeping it, because of singleton, Ted supports, but says that it is buried too deep. Do we need clarification (draft update)? Need to update state in tracker.
+    * draft-ietf-dhcpv6-solmaxrt-update-01 - passed WGLC, sent to IESG (shepherd: Tomek)
 
 1. Propose updated milestones for DHC WG charter (Bernie is working on this)
 
