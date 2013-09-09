@@ -2,6 +2,8 @@
 
 1. Rename DHCP Option Codes to DHCPv6 Option Codes
 
+1. Move NTP sub-option codes on IANA page (DHCPv4 to DHCPv6).
+
 1. dns-pd: Agreed in Berlin to WGLC it. Need to chase Ted about updating to -01.
 
 1. Adoption calls
