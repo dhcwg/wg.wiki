@@ -1,27 +1,27 @@
-1. What to do with RFC6939 (link addr option) IPR statement from Cisco? Clarify something to the list?
-
-1. Update DHC/directorate charters after Berlin discussion (only nits, should be easy)
-
 1. Deal with the RFC6153 code option errors (draft-boucadair-rfc6153-update-00.txt)
 
-1. 3315/3633 draft std=> Internet std
+1. Rename DHCP Option Codes to DHCPv6 Option Codes
+
+1. 3315/3633 draft std=> Internet std: Bernie to send out a summary (perhaps check with Ted first) that there was opposition, so no Internet std.
 
 1. Adoption calls
 
 1. WGLCs
 
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
-    * draft-ietf-dhc-triggered-reconfigure-04 – Bernie (submitted to IESG, RFC-Ed queue)
-    * draft-ietf-dhc-dhcpv6-radius-opt-13 – Tomek (submitted to IESG, late IPR, second WGLC, passed, RADEXT review done in the mean time) - submitted again to IESG. Leaf uploaded -13 that hopefully addresses all discusses, but some IESG comments remain not solved.
+    * draft-ietf-dhc-dhcpv6-radius-opt-14 – Tomek (RFC Ed)
     * draft-ietf-dhc-dhcpv6-load-balancing-00 – Tomek - to do, review done, sent to the list, Andre responded, Tomek responded. Awaiting Andre's response or draft update. No response in a long time. Perhaps need a co-author?
-    * draft-ietf-dhc-dhcpv6-failover-requirements-07 – Passed IESG. Tomek received minor clarification comments. Is updating to -08 ok?
-    * draft-ietf-dhc-option-guidelines-12 (Bernie) Passed WGLC. Bernie had minor comments wrt updates 3315. Tomek insists on keeping it, because of singleton, Ted supports, but says that it is buried too deep. Do we need clarification (draft update)? Need to update state in tracker.
-    * draft-ietf-dhcpv6-solmaxrt-update-01 - passed WGLC, sent to IESG (shepherd: Tomek)
-
-1. Propose updated milestones for DHC WG charter (Bernie is working on this)
+    * draft-ietf-dhc-dhcpv6-failover-requirements-07 – RFC Ed
+    * draft-ietf-dhc-dhcpv6-failover-design-03 - Passed WGLC, Kim preparing -04 with Bernie's comments. Bernie to shepherd this.
+    * draft-ietf-dhc-option-guidelines-13 (Bernie) Passed WGLC. Ted's comments are being addressed by Suresh.
+    * draft-ietf-dhcpv6-solmaxrt-update-02 - IESG (shepherd: Tomek)
 
 Done:
 
+1. Propose updated milestones for DHC WG charter (Bernie started this, Tomek finished)
+1. Berlin minutes approved (no comments for draft, republished as final)
+1. 2,5h slot requested for Vancouver.
+1. Update DHC/directorate charters after Berlin discussion (only nits, should be easy)
 1. Propose updated DHC WG charter + milestones (tomek is working on this)
 1. draft-rajtar-dhc-v4configuration-02 (started 2013-04-24, **ends 2013-05-08**) - adopted, Tomek sent summary on 2013-05-09.
 1. draft-lemon-dhc-topo-conf-01 (started 2013-04-17, **ends 2013-05-02**) adopted, Bernie summarized on 2013-05-06.
