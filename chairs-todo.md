@@ -4,6 +4,8 @@
 
 1. 3315/3633 draft std=> Internet std: Bernie to send out a summary (perhaps check with Ted first) that there was opposition, so no Internet std.
 
+1. dns-pd: Agreed in Berlin to WGLC it. Need to chase Ted about updating to -01.
+
 1. Adoption calls
 
 1. WGLCs
