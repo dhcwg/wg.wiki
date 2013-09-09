@@ -2,8 +2,6 @@
 
 1. Rename DHCP Option Codes to DHCPv6 Option Codes
 
-1. 3315/3633 draft std=> Internet std: Bernie to send out a summary (perhaps check with Ted first) that there was opposition, so no Internet std.
-
 1. dns-pd: Agreed in Berlin to WGLC it. Need to chase Ted about updating to -01.
 
 1. Adoption calls
@@ -20,6 +18,7 @@
 
 Done:
 
+1. 3315/3633 draft std=> Internet std: Bernie sent out a summary that there was opposition, so no Internet std.
 1. Propose updated milestones for DHC WG charter (Bernie started this, Tomek finished)
 1. Berlin minutes approved (no comments for draft, republished as final)
 1. 2,5h slot requested for Vancouver.
