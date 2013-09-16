@@ -1,4 +1,4 @@
-1. Deal with the RFC6153 code option errors (draft-boucadair-rfc6153-update-00.txt)
+1. Deal with the RFC6153 code option errors (draft-boucadair-rfc6153-update-00.txt)-- at IESG (not a DHC WG item).
 
 1. Rename DHCP Option Codes to DHCPv6 Option Codes
 
