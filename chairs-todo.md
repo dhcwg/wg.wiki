@@ -6,6 +6,8 @@
 
 1. dns-pd: Agreed in Berlin to WGLC it. Need to chase Ted about updating to -01.
 
+1. NTP replacement options (5908bis). Reach out to NTP chair (Karen), Tomek sent mail.
+
 1. Adoption calls
 
 1. WGLCs
