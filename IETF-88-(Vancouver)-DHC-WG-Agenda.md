@@ -1,10 +1,10 @@
-This is a working page for developing the IETF-88 (Vancouver) DHC WG Agenda.
+This is a working page for developing the IETF-88 (Vancouver) DHC WG Agenda & Status Update.
 
 WG Session Date & Time: November 5, 0900-1130 PST
 
 ## DHC WG Meeting Agenda
 
-### WG Status and Administration - 10 minutes
+### WG Status and Administration - 10 minutes (keep short!)
 
 Requested by: co-chairs
 
@@ -21,3 +21,12 @@ Requested by: Alexandru Petrescu <alexandru.petrescu@gmail.com>
 * Time needed: 5-10 min.
 * Why time needed: because several diverging opinions were expressed with respect to the problem form, and to the kind of solution (draft-stenberg, snoop-or-not, routing protoocol).  We already discussed publicly, but in private people seem to diverge.
 
+## DHC WG Status Update
+
+### Recharter Completed
+
+### New RFCs Published/Pending
+
+### Working Group Last Calls Completed
+
+### Other Items
