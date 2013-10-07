@@ -12,6 +12,17 @@ Requested by: co-chairs
 
 Requested by: Tomek
 
+I'd like to request a 20 minutes slot for RFC3315bis work. There's no draft yet. I will be the presenter. This time is needed, because 3315bis is in the charter and advancement of the DHCPv6 protocol is one of primary goals of this WG.
+
+This will be more or less a follow-up discussion to the discussion that will happen soon on the mailing list (will send out an initial proposal in couple days). I'd like to discuss the following issues:
+
+* clarify the goal of the 3315bis work
+* scope of work:
+ * coming up with a list of RFCs and drafts that we want to merge
+ * coming up with a proposed list of changes + justifications why they are necessary
+* call for volunteers
+* work organisation (a "design" or "editors" team? where to store intermediate draft revisions?)
+
 ### Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes
 
 Requested by: Alexandru Petrescu <alexandru.petrescu@gmail.com>
