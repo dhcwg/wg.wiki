@@ -32,6 +32,19 @@ Requested by: Alexandru Petrescu <alexandru.petrescu@gmail.com>
 * Time needed: 5-10 min.
 * Why time needed: because several diverging opinions were expressed with respect to the problem form, and to the kind of solution (draft-stenberg, snoop-or-not, routing protoocol).  We already discussed publicly, but in private people seem to diverge.
 
+### DHCP access network identifier - 10 minutes
+
+Requested by: Shwetha Bhandari <shwethab@cisco.com>
+
+We need 5 mins slot to present the revision we are planning on draft-ietf-dhc-access-network-identifier-00.txt and request for feed back.
+
+* Draft name or topic – DHCP access network identifier
+* Who will present – Shwetha Bhandari
+* How much time is needed – 5 mins
+* Why is time needed (tell us why you can’t get what you need by posting on the mailing list) and what will be covered – We will start the discussion on –01 on the mailer. If there is sufficient feedback received over the mailer to progress the draft then this slot can be dropped. IF the mailer is quiet then as it is a wg draft we may want to poll the audience during the meeting to help review this.
+
+We are revising the draft to address offline review comments received for a specific suboption/option to disambiguate it. We will also send the details of change –01 to the wg as soon as we submit the same tentatively end of this week.
+
 ## DHC WG Status Update
 
 ### Recharter Completed
