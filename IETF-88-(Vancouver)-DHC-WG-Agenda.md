@@ -45,6 +45,12 @@ We need 5 mins slot to present the revision we are planning on draft-ietf-dhc-ac
 
 We are revising the draft to address offline review comments received for a specific suboption/option to disambiguate it. We will also send the details of change –01 to the wg as soon as we submit the same tentatively end of this week.
 
+### Secure DHCPv6 - 10 minutes
+
+Requested by: Sheng Jiang <jiangsheng@huawei.com>
+
+Yes, I would like to present this in the Vancouver. 10 minutes for presentation should be fine.
+
 ## DHC WG Status Update
 
 ### Recharter Completed
