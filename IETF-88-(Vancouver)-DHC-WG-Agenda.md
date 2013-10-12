@@ -51,6 +51,27 @@ Requested by: Sheng Jiang <jiangsheng@huawei.com>
 
 Yes, I would like to present this in the Vancouver. 10 minutes for presentation should be fine.
 
+###  Stateless Reconfiguration - 15 minutes
+
+Requested by: Sheng Jiang <jiangsheng@huawei.com>
+
+I'd like to request a 15 minutes slot for reconfiguration in stateless DHCPv6 work, as URI below. I will be the presenter. This time is needed, because this is an un-support issue in current stateless DHCPv6. It is definitely in the scope of DHC WG.
+ 
+http://www.ietf.org/internet-drafts/draft-jiang-dhc-stateless-reconfiguration-00.txt
+ 
+The authors would like to get reviews by the WG, particularly on whether this problem are valid. We are also open for discussion regarding to solution design. Several design questions are listed in the document for WG to decide.
+
+### Handling Unknown DHCPv6 Messages - 10 minutes
+
+Requested by: Qi Sun <sunqi.csnet.thu@gmail.com>
+
+* Name: Handling Unknown DHCPv6 Messages
+* Presenter: Qi Sun
+* Time: 5 min
+* Why: This draft describes how a DHCPv6 node handles messages with unkonwn types, which RFC3315 isn't specific about. This document is on the milestone.
+* What will be covered: Updates on the definition of the 'valid message', and the text causing debates.
+
+
 ## DHC WG Status Update
 
 ### Recharter Completed
