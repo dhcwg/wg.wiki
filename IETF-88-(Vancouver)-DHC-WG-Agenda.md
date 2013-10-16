@@ -71,6 +71,15 @@ Requested by: Qi Sun <sunqi.csnet.thu@gmail.com>
 * Why: This draft describes how a DHCPv6 node handles messages with unkonwn types, which RFC3315 isn't specific about. This document is on the milestone.
 * What will be covered: Updates on the definition of the 'valid message', and the text causing debates.
 
+### Address Registration - 10 minutes
+
+Requested by: Sheng Jiang <jiangsheng@huawei.com>
+
+We'd like to request a 10 minutes slot for address registration work, as URI below. Suresh will be the presenter for now. This time is needed, because this is a chartered item and the draft has made magnificent changes from previous version.
+
+http://tools.ietf.org/html/draft-ietf-dhc-addr-registration
+
+The authors would like to call comments and reviewers for the current version.
 
 ## DHC WG Status Update
 
