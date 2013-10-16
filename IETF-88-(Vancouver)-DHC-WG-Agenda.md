@@ -8,7 +8,7 @@ WG Session Date & Time: November 5, 0900-1130 PST
 
 Requested by: co-chairs
 
-### RFC-3315bis Design Team formation - 10 minutes
+### RFC-3315bis Design Team formation - 20 minutes
 
 Requested by: Tomek
 
