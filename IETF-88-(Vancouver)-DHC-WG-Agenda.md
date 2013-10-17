@@ -81,6 +81,12 @@ http://tools.ietf.org/html/draft-ietf-dhc-addr-registration
 
 The authors would like to call comments and reviewers for the current version.
 
+### Active DHCPv6 Leasequery - 10 minutes
+
+Requested by: Dushyant Raghuvanshi <draghuva@cisco.com>
+
+We would need 10-15 min to present the idea proposed in draft-raghuvanshi-dhc-dhcpv6-active-leasequery-00. Either Bernie Volz or Kim Kinnear will be the presenter. The time is needed to describe the idea proposed in the draft and get feedback on the same.
+
 ## DHC WG Status Update
 
 ### Recharter Completed
