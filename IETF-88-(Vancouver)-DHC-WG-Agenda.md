@@ -81,7 +81,7 @@ http://tools.ietf.org/html/draft-ietf-dhc-addr-registration
 
 The authors would like to call comments and reviewers for the current version.
 
-### Active DHCPv6 Leasequery - 10 minutes
+### DHCPv6 Active Leasequery - 10 minutes
 
 Requested by: Dushyant Raghuvanshi <draghuva@cisco.com>
 
