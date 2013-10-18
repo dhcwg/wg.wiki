@@ -87,6 +87,17 @@ Requested by: Dushyant Raghuvanshi <draghuva@cisco.com>
 
 We would need 10-15 min to present the idea proposed in draft-raghuvanshi-dhc-dhcpv6-active-leasequery-00. Either Bernie Volz or Kim Kinnear will be the presenter. The time is needed to describe the idea proposed in the draft and get feedback on the same.
 
+### DHCPv4 over DHCPv6 Transport - 10 minutes
+
+Requested by: Qi Sun <sunqi.csnet.thu@gmail.com>
+
+* Name: DHCPv4 over DHCPv6 Transport
+* Presenter: Qi Sun
+* Time: 10 min
+* Why: This draft describes a mechanism about configuring IPv4 over IPv6 network, and it's on the milestone of the wg. 
+* What will be covered: The issues raised during/after the Berlin meeting will be discussed. 
+* Link: http://datatracker.ietf.org/doc/draft-ietf-dhc-dhcpv4-over-dhcpv6/
+
 ## DHC WG Status Update
 
 ### Recharter Completed
