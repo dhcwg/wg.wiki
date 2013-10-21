@@ -98,6 +98,23 @@ Requested by: Qi Sun <sunqi.csnet.thu@gmail.com>
 * What will be covered: The issues raised during/after the Berlin meeting will be discussed. 
 * Link: http://datatracker.ietf.org/doc/draft-ietf-dhc-dhcpv4-over-dhcpv6/
 
+### v4configuration - 15 minutes
+
+Requested by: Ian Farrer <ianfarrer@gmx.com>
+
+* Time: 15 mins
+* Draft: http://datatracker.ietf.org/doc/draft-ietf-dhc-v4configuration/
+* Presenter: Ian Farrer
+* What will be covered: Progressing ongoing, unresolved mailing list discussions
+
+### homenet naming architecture dhcp options - ? minutes
+
+Requested by: Daniel Migault <mglt.ietf@gmail.com>
+
+If time permits and if you believe it is useful in the DHC WG, we would like to present http://www.ietf.org/internet-drafts/draft-mglt-homenet-naming-architecture-dhc-options-00.txt.
+
+Our goal for the presentation is to get comments from the DHCP WG community to properly design these options. If you think a face to face discussion can replace that, it is fine to me.
+
 ## DHC WG Status Update
 
 ### Recharter Completed
