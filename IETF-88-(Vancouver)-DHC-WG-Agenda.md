@@ -4,19 +4,19 @@ WG Session Date & Time: November 5, 0900-1130 PST
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-* WG Status and Administration - (WG co-chairs) - 10 minutes
-* RFC-3315bis Design Team formation - 20 minutes
-* DHCPv4 over DHCPv6 Transport - 10 minutes
-* v4configuration - 15 minutes
-* DHCP access network identifier - 10 minutes
-* Secure DHCPv6 - 10 minutes
-* Handling Unknown DHCPv6 Messages - 5 minutes
-* Address Registration - 10 minutes
-* Stateless Reconfiguration - 15 minutes
-* DHCPv6 Active Leasequery - 10 minutes
-* DNS Reconfigure - 10 minutes
-* Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes
-* homenet naming architecture dhcp options - ? minutes
+1. WG Status and Administration - (WG co-chairs) - 10 minutes
+1. RFC-3315bis Design Team formation - 20 minutes
+1. DHCPv4 over DHCPv6 Transport - 10 minutes
+1. v4configuration - 15 minutes
+1. DHCP access network identifier - 10 minutes
+1. Secure DHCPv6 - 10 minutes
+1. Handling Unknown DHCPv6 Messages - 5 minutes
+1. Address Registration - 10 minutes
+1. Stateless Reconfiguration - 15 minutes
+1. DHCPv6 Active Leasequery - 10 minutes
+1. DNS Reconfigure - 10 minutes
+1. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes
+1. homenet naming architecture dhcp options - ? minutes
 
 ## DHC WG Meeting Agenda REQUESTS
 
