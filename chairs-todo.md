@@ -8,7 +8,7 @@
 
 1. NTP replacement options (5908bis). Reach out to NTP chair (Karen), Tomek sent mail.
 
-1. draft-ietf-dhc-option-guidelines-13 (Bernie) Passed WGLC. Ted's comments are being addressed by Suresh.
+1. draft-ietf-dhc-option-guidelines-14 in IESG. 4 DISCUSSes. Tomek will propose updated section 8 about fqdn vs addr. Will send to Ted/Bernie for comments. After 3 of us agree, will send to IESG and DHC list.
 
 1. Adoption calls
 
