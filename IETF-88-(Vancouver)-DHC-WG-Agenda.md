@@ -13,10 +13,10 @@ WG Session Date & Time: November 5, 0900-1130 PST
 1. Handling Unknown DHCPv6 Messages - 5 minutes
 1. Address Registration - 10 minutes
 1. Stateless Reconfiguration - 15 minutes
-1. DHCPv6 Active Leasequery - 10 minutes
-1. DNS Reconfigure - 10 minutes
-1. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes
-1. homenet naming architecture dhcp options - 5 minutes
+1. DHCPv6 Active Leasequery - 10 minutes (if time permits)
+1. DNS Reconfigure - 10 minutes (if time permits)
+1. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes (if time permits)
+1. homenet naming architecture dhcp options - 5 minutes (if time permits)
 
 ## DHC WG Meeting Agenda REQUESTS
 
