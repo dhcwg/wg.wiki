@@ -2,7 +2,12 @@ This is a working page for developing the IETF-88 (Vancouver) DHC WG Agenda & St
 
 WG Session Date & Time: November 5, 0900-1130 PST
 
-## DHC WG Meeting Agenda
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+* WG Status and Administration - (WG co-chairs) - 10 minutes
+* RFC-3315bis Design Team formation - 20 minutes
+
+## DHC WG Meeting Agenda REQUESTS
 
 ### WG Status and Administration - 10 minutes (keep short!)
 
