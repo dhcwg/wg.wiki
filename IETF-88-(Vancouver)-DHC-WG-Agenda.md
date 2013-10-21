@@ -31,6 +31,7 @@ WG Session Date & Time: Tuesday, November 5, 0900-1130 PST
     11. Shwetha Bhandari - DNS Reconfigure - 10 minutes*
         draft-wing-dhc-dns-reconfigure
     12. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes*
+        draft-petrescu-relay-route-pd-problem
     13. homenet Naming Architecture Options - 5 minutes*
         draft-mglt-homenet-naming-architecture-dhc-options
 
@@ -164,8 +165,23 @@ Our goal for the presentation is to get comments from the DHCP WG community to p
 
 ### Recharter Completed
 
+The new charter and new milestones are now operational.
+
 ### New RFCs Published/Pending
 
-### Working Group Last Calls Completed
+Published:
+* RFC 7031, DHCPv6 Failover Requirements
+* RFC 7037, RADIUS Option for the DHCPv6 Relay Agent
+
+In RFC-Editor Queue:
+* draft-ietf-dhc-dhcpv6-solmaxrt-update, Modification to Default Values of SOL_MAX_RT and INF_MAX_RT
+
+At IESG:
+- draft-ietf-dhc-dhcpv6-failover-design, DHCPv6 Failover Design
+- draft-ietf-dhc-option-guidelines, Guidelines for Creating New DHCPv6 Options
+
+### Working Group Last Calls / Adoptions Completed
+
+- draft-ietf-dhc-dhcpv6-failover-design [WGLC]
 
 ### Other Items
