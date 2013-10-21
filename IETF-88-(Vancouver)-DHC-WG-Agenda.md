@@ -16,7 +16,7 @@ WG Session Date & Time: November 5, 0900-1130 PST
 1. DHCPv6 Active Leasequery - 10 minutes
 1. DNS Reconfigure - 10 minutes
 1. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes
-1. homenet naming architecture dhcp options - ? minutes
+1. homenet naming architecture dhcp options - 5 minutes
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -133,7 +133,7 @@ Requested by: Ian Farrer <ianfarrer@gmx.com>
 * Presenter: Ian Farrer
 * What will be covered: Progressing ongoing, unresolved mailing list discussions
 
-### homenet naming architecture dhcp options - ? minutes
+### homenet naming architecture dhcp options - 5 minutes
 
 Requested by: Daniel Migault <mglt.ietf@gmail.com>
 
