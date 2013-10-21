@@ -16,12 +16,12 @@
     * draft-ietf-dhc-dhcpv6-load-balancing-00 – (Tomek) - Review done, sent to the list, Andre responded, Tomek responded. Awaiting Andre's response or draft update. No response in a long time. Perhaps need a co-author? Changes are likely significant enough to warrant new WGLC.
     * draft-ietf-dhc-dhcpv6-failover-design-03 - Passed WGLC, Kim preparing -04 with Bernie's comments. (Bernie)
     * draft-ietf-dhc-option-guidelines-13 (Bernie) Passed WGLC. Ted's comments are being addressed by Suresh.
-    * draft-ietf-dhc-dhcpv6-radius-opt-14 – RFC Ed (Tomek)
-    * draft-ietf-dhc-dhcpv6-failover-requirements-07 – RFC Ed (Bernie)
     * draft-ietf-dhcpv6-solmaxrt-update-02 - IESG (Tomek)
 
 Done:
 
+1. draft-ietf-dhc-dhcpv6-radius-opt-14 published as RFC7037.
+1. draft-ietf-dhc-dhcpv6-failover-requirements-07 published as RFC7031.
 1. 3315/3633 draft std=> Internet std: Bernie sent out a summary that there was opposition, so no Internet std.
 1. Propose updated milestones for DHC WG charter (Bernie started this, Tomek finished)
 1. Berlin minutes approved (no comments for draft, republished as final)
