@@ -8,6 +8,8 @@
 
 1. NTP replacement options (5908bis). Reach out to NTP chair (Karen), Tomek sent mail.
 
+1. draft-ietf-dhc-option-guidelines-13 (Bernie) Passed WGLC. Ted's comments are being addressed by Suresh.
+
 1. Adoption calls
 
 1. WGLCs
@@ -15,7 +17,6 @@
 1. Document shepherding (see http://www.ietf.org/iesg/template/doc-writeup.html and RFC 4858):
     * draft-ietf-dhc-dhcpv6-load-balancing-00 – (Tomek) - Review done, sent to the list, Andre responded, Tomek responded. Awaiting Andre's response or draft update. No response in a long time. Perhaps need a co-author? Changes are likely significant enough to warrant new WGLC.
     * draft-ietf-dhc-dhcpv6-failover-design-03 - Passed WGLC, Kim preparing -04 with Bernie's comments. (Bernie)
-    * draft-ietf-dhc-option-guidelines-13 (Bernie) Passed WGLC. Ted's comments are being addressed by Suresh.
     * draft-ietf-dhcpv6-solmaxrt-update-02 - IESG (Tomek)
 
 Done:
