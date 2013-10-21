@@ -1,22 +1,40 @@
 This is a working page for developing the IETF-88 (Vancouver) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: November 5, 0900-1130 PST
+WG Session Date & Time: Tuesday, November 5, 0900-1130 PST
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-1. WG Status and Administration - (WG co-chairs) - 10 minutes
-1. RFC-3315bis Design Team formation - 20 minutes
-1. DHCPv4 over DHCPv6 Transport - 10 minutes
-1. v4configuration - 15 minutes
-1. DHCP access network identifier - 10 minutes
-1. Secure DHCPv6 - 10 minutes
-1. Handling Unknown DHCPv6 Messages - 5 minutes
-1. Address Registration - 10 minutes
-1. Stateless Reconfiguration - 15 minutes
-1. DHCPv6 Active Leasequery - 10 minutes (if time permits)
-1. DNS Reconfigure - 10 minutes (if time permits)
-1. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes (if time permits)
-1. homenet naming architecture dhcp options - 5 minutes (if time permits)
+    DHC WG Agenda for IETF-88 (Vancouver)
+
+    Tuesday, November 5, 0900-1130 PST
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Presentations materials: https://datatracker.ietf.org/meeting/88/materials.html#wg-dhc
+
+    1.  Co-Chairs - Administrivia (WG Status & Agenda Bashing) - 10 minutes
+    2.  Tomek Mrugalski - RFC-3315bis Design Team Formation - 20 minutes
+    3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes
+        draft-ietf-dhc-dhcpv4-over-dhcpv6
+    4.  Ian Farrer - v4configuration - 15 minutes
+        draft-ietf-dhc-v4configuration
+    5.  Shwetha Bhandari - DHCP access network identifier - 10 minutes
+        draft-ietf-dhc-access-network-identifier
+    6.  Sheng Jiang - Secure DHCPv6 - 10 minutes
+        draft-jiang-dhc-sedhcpv6
+    7.  Qi Sun - Handling Unknown DHCPv6 Messages - 5 minutes
+        draft-ietf-dhc-dhcpv6-unknown-msg
+    8.  Suresh Krishnan - Address Registration - 10 minutes
+        draft-ietf-dhc-addr-registration
+    9.  Sheng Jiang - Stateless Reconfiguration - 15 minutes
+        draft-jiang-dhc-stateless-reconfiguration
+    10. Kim Kinnear or Bernie Volz - DHCPv6 Active Leasequery - 10 minutes*
+        draft-raghuvanshi-dhc-dhcpv6-active-leasequery
+    11. Shwetha Bhandari - DNS Reconfigure - 10 minutes*
+        draft-wing-dhc-dns-reconfigure
+    12. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes*
+    13. homenet Naming Architecture Options - 5 minutes*
+        draft-mglt-homenet-naming-architecture-dhc-options
+
+    * There may be insufficient time for these presentations.
 
 ## DHC WG Meeting Agenda REQUESTS
 
