@@ -87,6 +87,16 @@ Requested by: Dushyant Raghuvanshi <draghuva@cisco.com>
 
 We would need 10-15 min to present the idea proposed in draft-raghuvanshi-dhc-dhcpv6-active-leasequery-00. Either Bernie Volz or Kim Kinnear will be the presenter. The time is needed to describe the idea proposed in the draft and get feedback on the same.
 
+### DNS Reconfigure - 10 minutes
+
+Requested by: Prashanth Patil (praspati) <praspati@cisco.com>
+
+We'd like a slot for draft-wing-dhc-dns-reconfigure:
+* Draft name or topic - DHCPv6 Dynamic Reconfiguration, draft-wing-dhc-dns-reconfigure
+* Who will present – Shwetha Bhandari
+* How much time is needed – 10 min
+* Why is time needed – Previous version of the draft was discussed on the mailing list. Lot of comments received, both on the mailing list and at the joint Sunset4/DHC session in Berlin. The revised version incorporates feedback received.
+
 ### DHCPv4 over DHCPv6 Transport - 10 minutes
 
 Requested by: Qi Sun <sunqi.csnet.thu@gmail.com>
