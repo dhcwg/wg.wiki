@@ -47,6 +47,7 @@ Requested by: Alexandru Petrescu <alexandru.petrescu@gmail.com>
 * Authors: under discussion, committed M. Boucadair, L. Yeh and A. Petrescu.
 * Time needed: 5-10 min.
 * Why time needed: because several diverging opinions were expressed with respect to the problem form, and to the kind of solution (draft-stenberg, snoop-or-not, routing protoocol).  We already discussed publicly, but in private people seem to diverge.
+* link: http://tools.ietf.org/html/draft-petrescu-relay-route-pd-problem-00 
 
 ### DHCP access network identifier - 10 minutes
 
