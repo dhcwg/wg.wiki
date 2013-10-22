@@ -185,3 +185,6 @@ At IESG:
 - draft-ietf-dhc-dhcpv6-failover-design [WGLC]
 
 ### Other Items
+
+Related work:
+- OPSEC planning to WG LC "DHCPv6-Shield: Protecting Against Rogue DHCPv6 Servers", draft-ietf-opsec-dhcpv6-shield
