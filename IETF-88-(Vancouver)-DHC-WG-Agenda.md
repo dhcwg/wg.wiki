@@ -26,7 +26,7 @@ WG Session Date & Time: Tuesday, November 5, 0900-1130 PST
         draft-ietf-dhc-addr-registration
     9.  Sheng Jiang - Stateless Reconfiguration - 15 minutes
         draft-jiang-dhc-stateless-reconfiguration
-    10. Kim Kinnear or Bernie Volz - DHCPv6 Active Leasequery - 10 minutes*
+    10. Kim Kinnear - DHCPv6 Active Leasequery - 10 minutes*
         draft-raghuvanshi-dhc-dhcpv6-active-leasequery
     11. Shwetha Bhandari - DNS Reconfigure - 10 minutes*
         draft-wing-dhc-dns-reconfigure
