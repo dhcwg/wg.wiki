@@ -10,7 +10,7 @@ WG Session Date & Time: Tuesday, November 5, 0900-1130 PST
     Chairs: Tomek Mrugalski & Bernie Volz
     Presentations materials: https://datatracker.ietf.org/meeting/88/materials.html#wg-dhc
 
-    1.  Co-Chairs - Administrivia (WG Status & Agenda Bashing) - 10 minutes
+    1.  Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
     2.  Tomek Mrugalski - RFC-3315bis Design Team Formation - 20 minutes
     3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes
         draft-ietf-dhc-dhcpv4-over-dhcpv6
@@ -30,12 +30,15 @@ WG Session Date & Time: Tuesday, November 5, 0900-1130 PST
         draft-raghuvanshi-dhc-dhcpv6-active-leasequery
     11. Shwetha Bhandari - DNS Reconfigure - 10 minutes*
         draft-wing-dhc-dns-reconfigure
-    12. Route Problem at Relay during DHCPv6 Prefix Delegation - 10 minutes*
+    12. Alexandru Petrescu - Route Problem at Relay during DHCPv6 Prefix
+        Delegation - 10 minutes*
         draft-petrescu-relay-route-pd-problem
-    13. homenet Naming Architecture Options - 5 minutes*
+    13. Daniel Migaul - homenet Naming Architecture Options - 5 minutes*
         draft-mglt-homenet-naming-architecture-dhc-options
 
     * There may be insufficient time for these presentations.
+
+    Last Updated: October 28, 2013 (Subject to Change)
 
 ## DHC WG Meeting Agenda REQUESTS
 
