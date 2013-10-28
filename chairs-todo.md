@@ -1,3 +1,5 @@
+1. Set up the script for parsing other I-D and look for 2131/3315 references/keywords - Tomek
+
 1. Deal with the RFC6153 code option errors (draft-boucadair-rfc6153-update-00.txt)-- at IESG (not a DHC WG item).
 
 1. Rename DHCP Option Codes to DHCPv6 Option Codes
