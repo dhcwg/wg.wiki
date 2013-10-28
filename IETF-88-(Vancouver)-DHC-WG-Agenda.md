@@ -183,6 +183,7 @@ At IESG:
 ### Working Group Last Calls / Adoptions Completed
 
 - draft-ietf-dhc-dhcpv6-failover-design [WGLC]
+- draft-ietf-dhc-option-guidelines [WGLC]
 
 ### Other Items
 
