@@ -1,12 +1,12 @@
 This is a working page for developing the IETF-89 (London) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: TO BE ANNOUNCED
+WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     DHC WG Agenda for IETF-89 (London)
 
-    DATE TO BE DETERMINED
+    MONDAY, March 3, 2014, 0900-1130 (subject to change)
     Chairs: Tomek Mrugalski & Bernie Volz
     Presentations materials: https://datatracker.ietf.org/meeting/89/materials.html#wg-dhc
 
