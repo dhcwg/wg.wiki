@@ -12,6 +12,7 @@ WG Session Date & Time: TO BE ANNOUNCED
 
     1.  Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
     2.  Tomek Mrugalski - RFC-3315bis Issues - 10 minutes
+    3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes
 
     * There may be insufficient time for these presentations.
 
@@ -28,6 +29,13 @@ Requested by: co-chairs
 Requested by: Tomek and DHCPv6bis team
 
 Quick update on status and discussion of issues that need resolution.
+
+### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes
+
+* Draft name: DHCPv4 over DHCPv6 Transport
+* Presenter: Qi Sun
+* Time slot: 10 min
+* Why: Need to discuss the updates according to the issue tracker.
 
 
 ## DHC WG Status Update
