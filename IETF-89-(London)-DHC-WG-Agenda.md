@@ -12,7 +12,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
     1.  Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
     2.  Tomek Mrugalski - RFC-3315bis Issues - 10 minutes
-    3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes
+    3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
 
     * There may be insufficient time for these presentations.
 
@@ -30,7 +30,7 @@ Requested by: Tomek and DHCPv6bis team
 
 Quick update on status and discussion of issues that need resolution.
 
-### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes
+### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes [TENTATIVE - really needed?]
 
 * Draft name: DHCPv4 over DHCPv6 Transport
 * Presenter: Qi Sun
