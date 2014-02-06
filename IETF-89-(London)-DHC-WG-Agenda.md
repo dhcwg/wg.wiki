@@ -12,6 +12,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
     1.  Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
     2.  Tomek Mrugalski - RFC-3315bis Issues - 10 minutes
+    3.  Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
     3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
 
     * There may be insufficient time for these presentations.
@@ -30,6 +31,12 @@ Requested by: Tomek and DHCPv6bis team
 
 Quick update on status and discussion of issues that need resolution.
 
+### draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
+
+Requested by: Tomek and Kim (Tomek to present)
+
+Update WG on Ted's review of this document and plans for new document(s).
+
 ### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes [TENTATIVE - really needed?]
 
 * Draft name: DHCPv4 over DHCPv6 Transport
@@ -47,13 +54,21 @@ Published:
 
 In RFC-Editor Queue:
 
+* draft-ietf-dhc-option-guidelines-17
 
 At IESG:
 
+* draft-ietf-dhc-dhcpv6-unknown-msg - Several discuss issues; updated draft published
 
 ### Working Group Last Calls / Adoptions Completed
 
-
+* draft-ietf-dhc-dhcpv6-failover-design - Submitted to AD for publication in Oct 2013, AD has issues and plan is to rework this document
+* draft-ietf-dhc-dhcpv4-over-dhcpv6 - WGLC
+* draft-ietf-dhc-v4configuration - WGLC
+* draft-ietf-dhc-dhcpv6-stateful-issues - WGLC
+* draft-ietf-dhc-dhcpv6-active-leasequery - Adopted
+* draft-ietf-dhc-dhcpv4-active-leasequery - Adopted
+* draft-ietf-dhc-conn-status (was draft-wing-dhc-dns-reconfigure) - Adopted
 
 ### Other Items
 
