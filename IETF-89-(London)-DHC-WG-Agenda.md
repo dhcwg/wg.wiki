@@ -10,9 +10,11 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     Chairs: Tomek Mrugalski & Bernie Volz
     Presentations materials: https://datatracker.ietf.org/meeting/89/materials.html#wg-dhc
 
-    1.  Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
-    2.  Tomek Mrugalski - RFC-3315bis Issues - 10 minutes
-    3.  Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
+    1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
+    2. Tomek Mrugalski - RFC-3315bis Issues - 20 minutes
+    3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
+    4. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
+    5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
     3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
 
     * There may be insufficient time for these presentations.
@@ -44,6 +46,18 @@ Update WG on Ted's review of this document and plans for new document(s).
 * Time slot: 10 min
 * Why: Need to discuss the updates according to the issue tracker.
 
+### Secure DHCPv6 - Sheng - 10 mins
+* Draft name: draft-ietf-dhc-sedhcpv6-00
+* Presenter: Sheng Jiang
+* Time slot: 10 min
+* Why: 
+* Mail from Sheng from 2014-01-21
+
+### draft-jiang-dhc-stateless-reconfiguration - 15 minutes
+* Draft name: draft-jiang-dhc-stateless-reconfiguration
+* Presenter: Sheng Jiang
+* Time slot: 15 min
+* Why: In Vancouver, the working group have confirmed the requirements and interests. We would like to discuss our designed solution in London
 
 ## DHC WG Status Update
 
