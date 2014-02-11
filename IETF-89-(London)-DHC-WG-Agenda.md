@@ -85,4 +85,5 @@ At IESG:
 * draft-ietf-dhc-conn-status (was draft-wing-dhc-dns-reconfigure) - Adopted
 
 ### Other Items
-
+* Looking for co-authors to dhcpv6-load-balancing? 
+* Revive topo-conf (quick update and WGLC), Tomek will handle
