@@ -15,13 +15,12 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
     4. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
     5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-    6. Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
-    7. Bernie Volz - DHCPv6 Load Balancing - 10 minutes [TENTATIVE - reviving
+    6. Bernie Volz - DHCPv6 Load Balancing - 10 minutes [TENTATIVE - reviving
        draft-ietf-dhc-dhcpv6-load-balancing-00)
-    8. Tomek Mrugalski - draft-ietf-dhc-topo-conf-00 - 5 minutes [TENTATIVE]
-    9. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+    7. Tomek Mrugalski - draft-ietf-dhc-topo-conf-00 - 5 minutes [TENTATIVE]
+    8. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
 
-    Last Updated: Feb. 10, 2014 (Subject to Change)
+    Last Updated: Feb. 11, 2014 (Subject to Change)
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -41,7 +40,7 @@ Requested by: Tomek and Kim (Tomek to present)
 
 Update WG on Ted's review of this document and plans for new document(s).
 
-### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes [TENTATIVE - really needed?]
+### draft-ietf-dhcpv4-over-dhcpv6 - 10 minutes [DROP / PASSED WGLC]
 
 * Draft name: DHCPv4 over DHCPv6 Transport
 * Presenter: Qi Sun
