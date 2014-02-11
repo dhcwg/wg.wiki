@@ -15,7 +15,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
     4. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
     5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-    3.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
+    6.  Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
 
     * There may be insufficient time for these presentations.
 
