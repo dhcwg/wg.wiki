@@ -17,7 +17,6 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
 
 
-
     6. Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
     7. Bernie Volz - DHCPv6 Load Balancing - 10 minutes [TENTATIVE - reviving
        draft-ietf-dhc-dhcpv6-load-balancing-00)
