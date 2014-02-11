@@ -4,7 +4,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    DHC WG Agenda for IETF-89 (London)
+    ** DRAFT ** DHC WG Agenda for IETF-89 (London)
 
     MONDAY, March 3, 2014, 0900-1130 (subject to change)
     Chairs: Tomek Mrugalski & Bernie Volz
@@ -15,14 +15,11 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
     4. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
     5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-
-
     6. Qi Sun - DHCPv4 over DHCPv6 Transport - 10 minutes [TENTATIVE - really needed?]
     7. Bernie Volz - DHCPv6 Load Balancing - 10 minutes [TENTATIVE - reviving
        draft-ietf-dhc-dhcpv6-load-balancing-00)
     8. Tomek Mrugalski - draft-ietf-dhc-topo-conf-00 - 5 minutes [TENTATIVE]
-
-    * There may be insufficient time for these presentations.
+    9. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
 
     Last Updated: Feb. 10, 2014 (Subject to Change)
 
@@ -63,6 +60,15 @@ Update WG on Ted's review of this document and plans for new document(s).
 * Presenter: Sheng Jiang
 * Time slot: 15 min
 * Why: In Vancouver, the working group have confirmed the requirements and interests. We would like to discuss our designed solution in London
+
+### draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+
+* Draft name: draft-ietf-dhc-dhcpv6-stateful-issues
+* Presenter: Bernie VOlz
+* Time slot: 10 min
+* Why: WGLC failed; need to determine next steps. The main goal will be to:
+ * Determine if there is sufficient interest to continue this work or abandon it.
+ * For sufficient interest, I think we need least 5 people will need to agree to seriously review the document by March 31st. Note that this is more than just saying "+1" in an email - there are always issues with a document.
 
 ## DHC WG Status Update
 
