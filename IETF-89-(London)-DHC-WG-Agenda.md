@@ -25,7 +25,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
 Requested by: co-chairs
 
-### RFC-3315bis Issues - 10 minutes
+### RFC-3315bis Issues - 20 minutes
 
 Requested by: Tomek and DHCPv6bis team
 
