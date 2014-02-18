@@ -97,3 +97,6 @@ At IESG:
 ### Other Items
 * Looking for co-authors to dhcpv6-load-balancing? 
 * Revive topo-conf (quick update and WGLC), Tomek will handle
+* Expect to issue WGLC after London IETF for draft-ietf-dhc-addr-registration
+* Looking for document shepherd volunteers. (Thanks to Sheng for volunteering and shepherding!)
+
