@@ -13,14 +13,14 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
     2. Tomek Mrugalski - RFC-3315bis Issues - 20 minutes
     3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
-    4. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
-    5. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-    6. Bernie Volz - DHCPv6 Load Balancing - 10 minutes [TENTATIVE - reviving
-       draft-ietf-dhc-dhcpv6-load-balancing-00)
-    7. Tomek Mrugalski - draft-ietf-dhc-topo-conf-00 - 5 minutes [TENTATIVE]
-    8. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+    4. Tomek Mrugalski - draft-ietf-dhc-topo-conf-00 - 5 minutes
+    5. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
+    6. Bernie Volz (for Andre Kostur) - DHCPv6 Load Balancing - 10 minutes
+    7. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+    8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
+    9. Michael Kloberdan - draft-donley-dhc-cer-id-option -- awaiting confirmation
 
-    Last Updated: Feb. 11, 2014 (Subject to Change)
+    Last Updated: Feb. 19, 2014 (Subject to Change)
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -68,6 +68,18 @@ Update WG on Ted's review of this document and plans for new document(s).
 * Why: WGLC failed; need to determine next steps. The main goal will be to:
  * Determine if there is sufficient interest to continue this work or abandon it.
  * For sufficient interest, I think we need least 5 people will need to agree to seriously review the document by March 31st. Note that this is more than just saying "+1" in an email - there are always issues with a document.
+
+### draft-sarikaya-nvo3-dhc-vxlan-multicast -- declined
+
+We received a request for time from Behcet Sarikaya for a short presentation on this draft. Request was declined as now a possible nvo3 draft and should be worked on there (with dhc review once adopted).
+
+Was last presented at IETF-87 - http://www.ietf.org/proceedings/87/slides/slides-87-dhc-0.pdf.
+
+### draft-donley-dhc-cer-id-option -- awaiting confirmation
+
+We received a request for time from Michael Kloberdans. Awaiting confirmation.
+
+Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides-85-dhc-9.pdf.
 
 ## DHC WG Status Update
 
