@@ -87,6 +87,7 @@ Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides
 
 Published:
 
+* RFC 7083, Modification to Default Values of SOL_MAX_RT and INF_MAX_RT
 
 In RFC-Editor Queue:
 
