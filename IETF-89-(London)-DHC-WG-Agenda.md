@@ -99,16 +99,17 @@ At IESG:
 ### Working Group Last Calls / Adoptions Completed
 
 * draft-ietf-dhc-dhcpv6-failover-design - Submitted to AD for publication in Oct 2013, AD has issues and plan is to rework this document
-* draft-ietf-dhc-dhcpv4-over-dhcpv6 - WGLC
-* draft-ietf-dhc-v4configuration - WGLC
-* draft-ietf-dhc-dhcpv6-stateful-issues - WGLC
-* draft-ietf-dhc-dhcpv6-active-leasequery - Adopted
-* draft-ietf-dhc-dhcpv4-active-leasequery - Adopted
+* draft-ietf-dhc-dhcpv4-over-dhcpv6 - WGLC passed (on to AD)
+* draft-ietf-dhc-v4configuration - WGLC passed (on to AD)
+* draft-ietf-dhc-dhcpv6-stateful-issues - WGLC (failed)
+* draft-ietf-dhc-dhcpv6-active-leasequery - Adopted & WGLC 
+* draft-ietf-dhc-dhcpv4-active-leasequery - Adopted & WGLC
 * draft-ietf-dhc-conn-status (was draft-wing-dhc-dns-reconfigure) - Adopted
 
 ### Other Items
 * Looking for co-authors to dhcpv6-load-balancing? 
 * Revive topo-conf (quick update and WGLC), Tomek will handle
+* Revive DHCPv6 load balancing, Andre Kostur will do (Bernie to present)
 * Expect to issue WGLC after London IETF for draft-ietf-dhc-addr-registration
 * Looking for document shepherd volunteers. (Thanks to Sheng for volunteering and shepherding!)
 
