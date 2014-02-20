@@ -19,6 +19,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     7. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
     8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
     9. Michael Kloberdan - draft-donley-dhc-cer-id-option -- awaiting confirmation
+    10. Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
     Last Updated: Feb. 19, 2014 (Subject to Change)
 
@@ -81,8 +82,14 @@ We received a request for time from Michael Kloberdans. Awaiting confirmation.
 
 Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides-85-dhc-9.pdf.
 
-## DHC WG Status Update
+### Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
+- Daniel Migault, mglt.ietf@gmail.com
+- draft-mglt-homenet-naming-architecture-dhc-options
+- Will also be presented in homenet
+- Just requested a slot, no time specified. Assuming 10 minutes for now.
+
+## DHC WG Status Update
 ### New RFCs Published/Pending
 
 Published:
