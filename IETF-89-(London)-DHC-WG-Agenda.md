@@ -6,19 +6,19 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
     ** DRAFT ** DHC WG Agenda for IETF-89 (London)
 
-    MONDAY, March 3, 2014, 0900-1130 (subject to change)
+    MONDAY, March 3, 2014, 0900-1130
     Chairs: Tomek Mrugalski & Bernie Volz
     Presentations materials: https://datatracker.ietf.org/meeting/89/materials.html#wg-dhc
 
-    1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
-    2. Tomek Mrugalski - RFC-3315bis Issues - 20 minutes
-    3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
-    4. Tomek Mrugalski - draft-ietf-dhc-topo-conf - 5 minutes
-    5. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
-    6. Bernie Volz (for Andre Kostur) - DHCPv6 Load Balancing - 10 minutes
-    7. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
-    8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-    9. Michael Kloberdan - draft-donley-dhc-cer-id-option -- awaiting confirmation
+     1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
+     2. Tomek Mrugalski - RFC-3315bis Issues - 20 minutes
+     3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
+     4. Tomek Mrugalski - draft-ietf-dhc-topo-conf - 5 minutes
+     5. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
+     6. Bernie Volz (for Andre Kostur) - DHCPv6 Load Balancing - 10 minutes
+     7. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+     8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
+     9. Michael Kloberdans - draft-donley-dhc-cer-id-option -- 5 minutes
     10. Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
     Last Updated: Feb. 20, 2014 (Subject to Change)
@@ -78,7 +78,7 @@ Was last presented at IETF-87 - http://www.ietf.org/proceedings/87/slides/slides
 
 ### draft-donley-dhc-cer-id-option -- awaiting confirmation
 
-We received a request for time from Michael Kloberdans. Awaiting confirmation.
+We received a request for 5 minutes from Michael Kloberdans.
 
 Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides-85-dhc-9.pdf.
 
