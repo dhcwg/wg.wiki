@@ -21,7 +21,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     9. Michael Kloberdan - draft-donley-dhc-cer-id-option -- awaiting confirmation
     10. Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
-    Last Updated: Feb. 19, 2014 (Subject to Change)
+    Last Updated: Feb. 20, 2014 (Subject to Change)
 
 ## DHC WG Meeting Agenda REQUESTS
 
