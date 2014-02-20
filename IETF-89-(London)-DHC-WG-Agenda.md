@@ -87,7 +87,7 @@ Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides
 - Daniel Migault, mglt.ietf@gmail.com
 - draft-mglt-homenet-naming-architecture-dhc-options
 - Will also be presented in homenet
-- Just requested a slot, no time specified. Assuming 10 minutes for now.
+- 10 minutes
 
 ## DHC WG Status Update
 ### New RFCs Published/Pending
