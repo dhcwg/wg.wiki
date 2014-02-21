@@ -18,7 +18,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
      6. Bernie Volz (for Andre Kostur) - DHCPv6 Load Balancing - 10 minutes
      7. Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
      8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
-     9. Michael Kloberdans - draft-donley-dhc-cer-id-option -- 5 minutes
+     9. Michael Kloberdans - draft-donley-dhc-cer-id-option - 5 minutes
     10. Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
     Last Updated: Feb. 20, 2014 (Subject to Change)
