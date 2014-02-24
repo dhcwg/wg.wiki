@@ -118,6 +118,7 @@ At IESG:
 * Looking for co-authors to dhcpv6-load-balancing? 
 * Revive topo-conf (quick update and WGLC), Tomek will handle
 * Revive DHCPv6 load balancing, Andre Kostur will do (Bernie to present)
-* Expect to issue WGLC after London IETF for draft-ietf-dhc-addr-registration
+* Expect to issue WGLC after London IETF for draft-ietf-dhc-addr-registration (see mail from Suresh, 2014-02-17)
 * Looking for document shepherd volunteers. (Thanks to Sheng for volunteering and shepherding!)
+* draft-ietf-dhc-access-network-identifier-02 published, Sri plans to request WGLC (see mail from Sri, 2014-01-20)
 
