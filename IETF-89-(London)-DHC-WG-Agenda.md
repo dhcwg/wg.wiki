@@ -20,6 +20,11 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
      8. Sheng Jiang - draft-jiang-dhc-stateless-reconfiguration - 15 minutes
      9. Michael Kloberdans - draft-donley-dhc-cer-id-option - 5 minutes
     10. Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
+    11. Qi Sun / Ian Farrer - draft-csf-dhc-dynamic-shared-v4allocation - 10 minutes
+    12. Qi Sun / Ian Farrer - draft-fsc-dhc-dhcp4o6-saddr-opt - 5 minutes
+
+* Draft name: DHCPv4 over DHCPv6 Source Address Option
+* Presenter: Qi Sun / Ian Farrer
 
     Last Updated: Feb. 20, 2014 (Subject to Change)
 
@@ -76,7 +81,7 @@ We received a request for time from Behcet Sarikaya for a short presentation on 
 
 Was last presented at IETF-87 - http://www.ietf.org/proceedings/87/slides/slides-87-dhc-0.pdf.
 
-### draft-donley-dhc-cer-id-option -- awaiting confirmation
+### draft-donley-dhc-cer-id-option - 5 minutes
 
 We received a request for 5 minutes from Michael Kloberdans.
 
@@ -84,10 +89,24 @@ Was last presented at IETF-85 - http://www.ietf.org/proceedings/85/slides/slides
 
 ### Daniel Migault - draft-mglt-homenet-naming-architecture-dhc-options - 10 minutes
 
-- Daniel Migault, mglt.ietf@gmail.com
-- draft-mglt-homenet-naming-architecture-dhc-options
-- Will also be presented in homenet
-- 10 minutes
+* Daniel Migault, mglt.ietf@gmail.com
+* draft-mglt-homenet-naming-architecture-dhc-options
+* Will also be presented in homenet
+* 10 minutes
+
+### Qi Sun - draft-csf-dhc-dynamic-shared-v4allocation - 10 minutes
+
+* Draft name: Dynamic Allocation of Shared IPv4 Addresses
+* Presenter: Qi Sun / Ian Farrer
+* Time: 10 min
+* Reason: This document describes the extension to a DHCPv4 server to support dynamic allocation of a shared IPv4 address and defines a DHCPv4 option for PSID assignment. It is an important part for the A+P transition technologies.
+
+### Qi Sun - draft-fsc-dhc-dhcp4o6-saddr-opt - 5 minutes
+
+* Draft name: DHCPv4 over DHCPv6 Source Address Option
+* Presenter: Qi Sun / Ian Farrer
+* Time: 5 min
+* Reason: This draft is defines a DHCPv6 option to inform the server about the client's IPv6 address to which the IPv4 configuration parameters are bound. It can be seen as an extension to DHCPv4 over DHCPv6, which makes the server has the precise IPv4-IPv6 binding information. It needs the wg to discuss the working mode of this mechanism, etc. 
 
 ## DHC WG Status Update
 ### New RFCs Published/Pending
