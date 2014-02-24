@@ -11,7 +11,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     Presentations materials: https://datatracker.ietf.org/meeting/89/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
-     2. Tomek Mrugalski - RFC-3315bis Issues - 20 minutes
+     2. Tomek Mrugalski - RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
      3. Tomek Mrugalski - draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
      4. Tomek Mrugalski - draft-ietf-dhc-topo-conf - 5 minutes
      5. Sheng Jiang - draft-ietf-dhc-sedhcvp6 - 10 minutes
