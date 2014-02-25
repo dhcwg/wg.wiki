@@ -4,7 +4,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    ** DRAFT ** DHC WG Agenda for IETF-89 (London)
+    DHC WG Agenda for IETF-89 (London)
 
     MONDAY, March 3, 2014, 0900-1130
     Chairs: Tomek Mrugalski & Bernie Volz
@@ -23,7 +23,7 @@ WG Session Date & Time: MONDAY, March 3, 2014, 0900-1130 (subject to change)
     11. Qi Sun / Ian Farrer - draft-csf-dhc-dynamic-shared-v4allocation - 10 minutes
     12. Qi Sun / Ian Farrer - draft-fsc-dhc-dhcp4o6-saddr-opt - 5 minutes
 
-    Last Updated: Feb. 24, 2014 (Subject to Change)
+    Last Updated: Feb. 25, 2014
 
 ## DHC WG Meeting Agenda REQUESTS
 
