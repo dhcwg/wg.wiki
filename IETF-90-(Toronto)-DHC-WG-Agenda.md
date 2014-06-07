@@ -1,0 +1,66 @@
+This is a working page for developing the IETF-90 (Toronto) DHC WG Agenda & Status Update.
+
+WG Session Date & Time: TBD (subject to change)
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    DHC WG Agenda for IETF-90 (Toronto)
+
+    Date:
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: Sheng Jiang (NEW!)
+    Presentations materials: https://datatracker.ietf.org/meeting/90/materials.html#wg-dhc
+
+     1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
+     2. Tomek Mrugalski, RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
+     3. Marcin Siodelski, Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
+
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 10 minutes (keep short!)
+
+Requested by: co-chairs
+
+### RFC-3315bis Issues - 20 minutes
+
+Requested by: Tomek and DHCPv6bis team
+
+Quick update on status and discussion of issues that need resolution.
+
+### draft-ietf-dhc-dhcpv6-failover-design - 10 minutes
+
+Requested by: Bernie
+
+* Name of session:   DHCPv6 Stateful Issues Draft Update
+* Name of draft:     draft-ietf-dhc-dhcpv6-stateful-issues
+* Time Requested:    20 minutes
+* Presenter Names:   Ole Troan, Marcin Siodelski, Bernie Volz (exact presenters TBD)
+* Brief Description: Discuss the major changes in the (coming) new version and initiate debate as needed to expedite resolving any concerns in order to go to WG last-call (either with the new version or the next). This work is also critical for DHCPv6bis.
+
+
+## DHC WG Status Update
+
+### New RFCs Published/Pending
+
+Published:
+
+* RFC 7227, Guidelines for Creating New DHCPv6 Options
+
+In RFC-Editor Queue:
+
+* draft-ietf-dhc-dhcpv6-unknown-msg-08
+
+At IESG:
+
+* draft-ietf-dhc-v4configuration-05 - Waiting on AD
+* draft-ietf-dhc-dhcpv6-active-leasequery-01 - Waiting on AD
+* draft-ietf-dhc-dhcpv4-over-dhcpv6-08 - Several discuss issues waiting to clear
+
+## Working Group Last Calls / Adoptions Completed
+
+* XXX
+
+### Other Items
+* 
+
