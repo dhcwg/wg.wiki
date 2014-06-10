@@ -28,7 +28,7 @@ Requested by: Tomek and DHCPv6bis team
 
 Quick update on status and discussion of issues that need resolution.
 
-### draft-ietf-dhc-dhcpv6-stateful-issues - 10 minutes
+### draft-ietf-dhc-dhcpv6-stateful-issues - 20 minutes
 
 Requested by: Bernie
 
