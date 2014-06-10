@@ -41,6 +41,12 @@ Requested by: Bernie
 
 ## DHC WG Status Update
 
+* Added Sheng Jiang as DHC WG Secretary. Initial responsibilities will be:
+  * Taking WG session minutes and preparing official minutes.
+  * Tracking I-Ds within other WGs and individual submissions that define new DHCP options or might have other implications to DHCP.
+  * Sheng will also continue to shepherd some DHC WG documents.
+  * Tomek and Bernie thank Sheng for volunteering as secretary and for his shepherding work!!! Thanks Sheng!!!
+
 ### New RFCs Published/Pending
 
 Published:
