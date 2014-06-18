@@ -13,7 +13,7 @@ WG Session Date & Time: TBD (subject to change)
 
      1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
      2. Tomek Mrugalski, RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
-     3. Marcin Siodelski, Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
+     3. Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
      4. Sheng Jiang or Suresh Krishnan - draft-ietf-dhc-addr-registration-05 - 10 minutes
      5. Tomek Mrugalsk - draft-ietf-dhc-topo-conf-02 - 5 minutes
 
@@ -36,8 +36,10 @@ Requested by: Bernie
 * Name of session:   DHCPv6 Stateful Issues Draft Update
 * Name of draft:     draft-ietf-dhc-dhcpv6-stateful-issues
 * Time Requested:    20 minutes
-* Presenter Names:   Ole Troan, Marcin Siodelski, Bernie Volz (exact presenters TBD)
+* Presenter Names:   Ole Troan, Bernie Volz (presenters TBD)
 * Brief Description: Discuss the major changes in the (coming) new version and initiate debate as needed to expedite resolving any concerns in order to go to WG last-call (either with the new version or the next). This work is also critical for DHCPv6bis.
+
+Note: Marcin will not be at Toronto IETF.
 
 ### draft-ietf-dhc-addr-registration - 10 minutes
 
