@@ -1,12 +1,12 @@
 This is a working page for developing the IETF-90 (Toronto) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: TBD (subject to change)
+WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change)
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     DHC WG Agenda for IETF-90 (Toronto)
 
-    Date:
+    Date: Wednesday July 23, 0900-1130, Salon B
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang (NEW!)
     Presentations materials: https://datatracker.ietf.org/meeting/90/materials.html#wg-dhc
