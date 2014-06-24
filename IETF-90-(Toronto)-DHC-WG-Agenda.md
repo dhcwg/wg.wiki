@@ -64,10 +64,10 @@ Requested by: Tomek
 
 ### draft-ietf-dhc-dynamic-shared-v4allocation - 5 min
 
-Name of draft(s): draft-ietf-dhc-dynamic-shared-v4allocation (a new version will be available in the next few days)
-Time requested: 5 min
-Presenter name(s): Qi Sun
-Brief description: Recent updates summary; Get more input, ask the WG’s opinion on the next steps
+* Name of draft(s): draft-ietf-dhc-dynamic-shared-v4allocation
+* Time requested: 5 min
+* Presenter name(s): Qi Sun
+* Brief description: Recent updates summary; Get more input, ask the WG’s opinion on the next steps
 
 
 ## DHC WG Status Update
