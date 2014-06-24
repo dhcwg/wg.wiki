@@ -16,6 +16,8 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
      3. Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
      4. Sheng Jiang or Suresh Krishnan - draft-ietf-dhc-addr-registration-05 - 10 minutes
      5. Tomek Mrugalsk - draft-ietf-dhc-topo-conf-02 - 5 minutes
+     6. Qi Sun - draft-ietf-dhc-dynamic-shared-v4allocation - 5 minutes
+
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -55,12 +57,17 @@ Requested by: Sheng
 
 Requested by: Tomek
 
-* Name of session: DHC
 * Name of draft(s): draft-ietf-dhc-topo-conf-02
 * Time requested: 5 mins
 * Presenter name(s): Tomek Mrugalski
-* Brief description:: Summary of recent changes; ask whether WG thinks it's ready for WGLC
+* Brief description: Summary of recent changes; ask whether WG thinks it's ready for WGLC
 
+### draft-ietf-dhc-dynamic-shared-v4allocation - 5 min
+
+Name of draft(s): draft-ietf-dhc-dynamic-shared-v4allocation (a new version will be available in the next few days)
+Time requested: 5 min
+Presenter name(s): Qi Sun
+Brief description: Recent updates summary; Get more input, ask the WG’s opinion on the next steps
 
 
 ## DHC WG Status Update
