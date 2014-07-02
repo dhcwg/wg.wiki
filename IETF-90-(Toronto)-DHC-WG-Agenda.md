@@ -6,6 +6,8 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
 
     DHC WG Agenda for IETF-90 (Toronto)
 
+   *** PRELIMINARY - Last Updated 07/02/2014 ***
+
     Date: Wednesday July 23, 0900-1130, Salon B
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang (NEW!)
@@ -17,6 +19,7 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
      4. Sheng Jiang or Suresh Krishnan - draft-ietf-dhc-addr-registration-05 - 10 minutes
      5. Tomek Mrugalsk - draft-ietf-dhc-topo-conf-02 - 5 minutes
      6. Qi Sun - draft-ietf-dhc-dynamic-shared-v4allocation - 5 minutes
+     7. Kim Kinnear - draft-ietf-dhc-dhcpv6-failover-design - 5 minutes
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -64,11 +67,21 @@ Requested by: Tomek
 
 ### draft-ietf-dhc-dynamic-shared-v4allocation - 5 min
 
+Requested by Qi Sun.
+
 * Name of draft(s): draft-ietf-dhc-dynamic-shared-v4allocation
 * Time requested: 5 min
 * Presenter name(s): Qi Sun
 * Brief description: Recent updates summary; Get more input, ask the WG’s opinion on the next steps
 
+### draft-ietf-dhc-dhcpv6-failover-design - 5 min
+
+Requested by Kim Kinnear.
+
+* Name of draft(s): draft-ietf-dhc-dhcpv6-failover-design
+* Time requested: 5 min
+* Presenter name(s): Kim Kinnear
+* Brief description: To report on the progress of turning the DHCPv6 Failover Design draft into two drafts, a smaller Design draft and a Protocol draft.
 
 ## DHC WG Status Update
 
