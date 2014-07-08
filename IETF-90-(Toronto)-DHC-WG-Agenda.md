@@ -26,6 +26,8 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
 
 ### WG Status and Administration - 10 minutes (keep short!)
 
+Note: Discuss recharter.
+
 Requested by: co-chairs
 
 ### RFC-3315bis Issues - 20 minutes
@@ -100,17 +102,17 @@ Published:
 In RFC-Editor Queue:
 
 * draft-ietf-dhc-dhcpv6-unknown-msg-08
+* draft-ietf-dhc-dhcpv4-over-dhcpv6-09
 
 At IESG:
 
-* draft-ietf-dhc-v4configuration-05 - Waiting on AD
-* draft-ietf-dhc-dhcpv6-active-leasequery-01 - Waiting on AD
-* draft-ietf-dhc-dhcpv4-over-dhcpv6-08 - Several discuss issues waiting to clear
+* draft-ietf-dhc-v4configuration-05 - Revised draft generated, waiting on AD
+* draft-ietf-dhc-dhcpv6-active-leasequery-01 - Waiting for revised ID as AD review raised some issues
 
 ## Working Group Last Calls / Adoptions Completed
 
-* XXX
-
-### Other Items
-* 
-
+* draft-ietf-dhc-dhcpv6-active-leasequery-00 - Passed WGLC; see above
+* draft-ietf-dhc-dhcpv4-active-leasequery-01 - Passed WGLC; waiting for revised ID as many issues raised by AD for dhcpv6 draft apply to this as well
+* draft-ietf-dhc-access-network-identifier-02 - Failed WGLC
+* draft-ietf-dhc-sedhcpv6-02 - Passed WGLC; updated ID needed (published but needs review)
+* draft-csf-dhc-dynamic-shared-v4allocation-00 - Adopted
