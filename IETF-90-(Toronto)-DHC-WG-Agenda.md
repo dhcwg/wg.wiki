@@ -6,25 +6,27 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
 
     DHC WG Agenda for IETF-90 (Toronto)
 
-    *** PRELIMINARY - Last Updated 07/02/2014 ***
-
     Date: Wednesday July 23, 0900-1130, Salon B
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang (NEW!)
     Presentations materials: https://datatracker.ietf.org/meeting/90/materials.html#wg-dhc
 
-     1. Co-Chairs - Administrativia (WG Status & Agenda Bashing) - 10 minutes
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, Recharter) - 15 minutes
      2. Tomek Mrugalski, RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
      3. Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
      4. Sheng Jiang or Suresh Krishnan - draft-ietf-dhc-addr-registration-05 - 10 minutes
-     5. Tomek Mrugalsk - draft-ietf-dhc-topo-conf-02 - 5 minutes
+     5. Tomek Mrugalski - draft-ietf-dhc-topo-conf-02 - 5 minutes
      6. Qi Sun - draft-ietf-dhc-dynamic-shared-v4allocation - 5 minutes
      7. Kim Kinnear - draft-ietf-dhc-dhcpv6-failover-design - 5 minutes
+     8. Tomek Mrugalski - DHCP Privacy Considerations - 10 minutes
+     9. Li Xue - draft-xue-dhc-dynamic-gre-02 - 10 minutes
+
+     Last Updated: July 15, 2007
 
 
 ## DHC WG Meeting Agenda REQUESTS
 
-### WG Status and Administration - 10 minutes (keep short!)
+### WG Status and Administration - 15 minutes (keep short!)
 
 Note: Discuss recharter.
 
@@ -85,6 +87,25 @@ Requested by Kim Kinnear.
 * Presenter name(s): Kim Kinnear
 * Brief description: To report on the progress of turning the DHCPv6 Failover Design draft into two drafts, a smaller Design draft and a Protocol draft.
 
+### DHCP Privacy Considerations
+
+Requested by Tomek
+
+* Name of draft(s): N/A
+* Time requested: 10 min
+* Presenter name(s): Tomek
+* Brief description: Is there interest in developing a DHCP privacy considerations document.
+
+### draft-xue-dhc-dynamic-gre
+
+Requested by Li Xue
+
+* Name of draft(s): draft-xue-dhc-dynamic-gre
+* Time requested: 10 min
+* Presenter name(s): Li Xui
+* Brief description: 
+
+
 ## DHC WG Status Update
 
 * Added Sheng Jiang as DHC WG Secretary. Initial responsibilities will be:
@@ -116,3 +137,5 @@ At IESG:
 * draft-ietf-dhc-access-network-identifier-02 - Failed WGLC
 * draft-ietf-dhc-sedhcpv6-02 - Passed WGLC; updated ID needed (published but needs review)
 * draft-csf-dhc-dynamic-shared-v4allocation-00 - Adopted
+
+## Recharter
