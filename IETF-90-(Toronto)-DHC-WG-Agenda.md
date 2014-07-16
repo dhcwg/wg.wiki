@@ -21,7 +21,7 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
      8. Tomek Mrugalski - DHCP Privacy Considerations - 10 minutes
      9. Li Xue - draft-xue-dhc-dynamic-gre-02 - 10 minutes
 
-     Last Updated: July 15, 2007
+     Last Updated: July 16, 2014
 
 
 ## DHC WG Meeting Agenda REQUESTS
