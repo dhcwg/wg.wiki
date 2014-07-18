@@ -14,7 +14,7 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, Recharter) - 15 minutes
      2. Tomek Mrugalski, RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
      3. Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
-     4. Sheng Jiang or Suresh Krishnan - draft-ietf-dhc-addr-registration-05 - 10 minutes
+     4. Dacheng Zhang - draft-ietf-dhc-sedhcpv6 - 10 minutes
      5. Tomek Mrugalski - draft-ietf-dhc-topo-conf-02 - 5 minutes
      6. Qi Sun - draft-ietf-dhc-dynamic-shared-v4allocation - 5 minutes
      7. Kim Kinnear - draft-ietf-dhc-dhcpv6-failover-design - 5 minutes
@@ -55,10 +55,10 @@ Note: Marcin will not be at Toronto IETF.
 Requested by: Sheng
 
 * Name of session: DHC
-* Name of draft(s): draft-ietf-dhc-addr-registration-05
+* Name of draft(s): draft-ietf-dhc-sedhcpv6
 * Time requested: 10 min
-* Presenter name(s): Sheng Jiang or Suresh Krishnan
-* Brief Description: Summarize the updated content that addresses the comments received in WGLC.
+* Presenter name(s): Dacheng Zhang
+* Brief Description: Undecided modification request from Francis, which we would like to get guidance from WG discussion.
 
 ### draft-ietf-dhc-topo-conf-02 - 5 minutes
 
