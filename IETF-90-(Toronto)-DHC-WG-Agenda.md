@@ -13,7 +13,7 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, Recharter) - 15 minutes
      2. Tomek Mrugalski, RFC-3315bis Issues (draft-dhcwg-dhc-rfc3315bis) - 20 minutes
-     3. Ole Troan, Bernie Volz - DHCPv6 Stateful Issues Draft Update - 20 minutes
+     3. Ole Troan, Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 20 minutes
      4. Dacheng Zhang - draft-ietf-dhc-sedhcpv6 - 10 minutes
      5. Tomek Mrugalski - draft-ietf-dhc-topo-conf-02 - 5 minutes
      6. Qi Sun - draft-ietf-dhc-dynamic-shared-v4allocation - 5 minutes
@@ -21,7 +21,7 @@ WG Session Date & Time: Wednesday July 23, 0900-1130, Salon B (subject to change
      8. Tomek Mrugalski - DHCP Privacy Considerations - 10 minutes
      9. Li Xue - draft-xue-dhc-dynamic-gre-02 - 10 minutes
 
-     Last Updated: July 17, 2014
+     Last Updated: July 20, 2014
 
 
 ## DHC WG Meeting Agenda REQUESTS
