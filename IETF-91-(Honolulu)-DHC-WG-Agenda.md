@@ -44,7 +44,7 @@ Requested by: co-chairs
 * Goal: Present summary of the privacy problems, discuss other aspects, decide on roadmap (this is strictly problem analysis so far, need to start taking about steps into mitigation/solution space)
 * Requested by Tomek
 
-The second presentation will cover krishnan-dhc-privacy, which may be renamed to better express that it's about v6 only and possibly complementary I-D about v4, if we manage to write it in time. Privacy considerations seems to be a hot topic, so realistically speaking 20 minutes may be a bit short.
+This presentation will cover krishnan-dhc-privacy, which may be renamed to better express that it's about v6 only and possibly complementary I-D about v4, if we manage to write it in time. Privacy considerations seems to be a hot topic, so realistically speaking 20 minutes may be a bit short.
 
 ### draft-ietf-dhc-dhcpv6-stateful-issues - 15 minutes
 
