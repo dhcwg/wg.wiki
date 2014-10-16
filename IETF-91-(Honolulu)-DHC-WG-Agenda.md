@@ -11,7 +11,7 @@ WG Session Date & Time: Thursday November 13, 1640-1910 HST, Kahili 1/2 (subject
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/91/materials.html#wg-dhc
 
-     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, Recharter) - 15 minutes
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, Recharter) - 10 minutes
      2. Tomek Mrugalski, DHCPv6bis Update (draft-dhcwg-dhc-rfc3315bis) - 15 minutes
      3. Tomek Mrugalski, DHCP privacy considerations (draft TBD) - 20 minutes
      4. Marcin Siodelski and Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues -15 minutes
