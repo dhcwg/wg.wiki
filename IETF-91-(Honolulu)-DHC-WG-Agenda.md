@@ -15,9 +15,9 @@ WG Session Date & Time: Thursday November 13, 1640-1910 HST, Kahili 1/2 (subject
      2. Tomek Mrugalski, DHCPv6bis Update (draft-dhcwg-dhc-rfc3315bis) - 15 minutes
      3. Tomek Mrugalski, DHCP privacy considerations (draft TBD) - 20 minutes
      4. Marcin Siodelski and Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues -15 minutes
+     5. Fred L. Templin - draft-templin-aerolink - 15 minutes
 
-     Last Updated: October 16, 2014
-
+     Last Updated: October 17, 2014
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -55,6 +55,13 @@ This presentation will cover krishnan-dhc-privacy, which may be renamed to bette
 * Brief Description: Discuss the major changes in the (coming) new version and initiate debate as needed to expedite resolving any concerns in order to go to WG last-call (either with the new version or the next). This work is also critical for DHCPv6bis.
 * Requested by Bernie
 
+### draft-templin-aerolink - 15 minutes
+
+* Name of draft: draft-templin-aerolink
+* Time requested: 15 minutes
+* Presenter name: Fred L. Templin (fred.l.templin@boeing.com)
+* Brief Description: The presentation will discuss the AERO DHCPv6 service model. The goal is to provide information to the community and to get feedback as to whether the service model is consistent with the normative standards (RFC3315, RFC3633). Also to discuss implications for other dhc working group items, including RFC3315(bis) and Secure DHCPv6.
+* Requested by Fred (fred.l.templin@boeing.com)
 
 ## DHC WG Status Update
 
