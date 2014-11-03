@@ -102,7 +102,7 @@ At IESG:
 
 ## Other WG Documents Status
 
-* draft-ietf-dhc-access-network-identifier-04 - Updated after WGLC, but not clear if ready for another WGLC?
+* draft-ietf-dhc-access-network-identifier-04 - Start WGLC after draft-ietf-dhc-dhcpv6-stateful-issues
 * draft-ietf-dhc-dhcpv6-failover-design-04 - Kim working on revised documents as per discussion with AD
 * draft-ietf-dhc-dhcpv6-stateful-issues-08 - Start WGLC after IETF-91
 * draft-ietf-dhc-stable-privacy-addresses-00 - Newly adopted; next steps?
