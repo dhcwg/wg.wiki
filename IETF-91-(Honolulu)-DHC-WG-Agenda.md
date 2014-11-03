@@ -89,6 +89,7 @@ None
 
 At IESG:
 
+* draft-ietf-dhc-dhcpv6-load-balancing-02 - Needs AD action to move forward to IESG
 * draft-ietf-dhc-dhcpv6-active-leasequery-01 - Waiting for revised ID as AD review raised some issues (also holding up draft-ietf-dhc-dhcpv4-active-leasequery)
 
 ## Working Group Last Calls / Adoptions Completed
@@ -96,7 +97,29 @@ At IESG:
 * draft-gont-dhc-stable-privacy-addresses - Adopted and published as draft-ietf-dhc-stable-privacy-addresses
 * draft-ietf-dhc-addr-registration-07 - Failed WGLC
 * draft-ietf-dhc-topo-conf-03 - Failed WGLC, comments received, awaiting update and then likely 1 week WGLC
+* draft-ietf-dhc-dynamic-shared-v4allocation-02 - Pending WGLC Results
+* draft-ietf-dhc-sedhcpv6-04 - Pending WGLC Results
+
+## Other WG Documents Status
+
+* draft-ietf-dhc-access-network-identifier-04 - Updated after WGLC, but not clear if ready for another WGLC?
+* draft-ietf-dhc-dhcpv6-failover-design-04 - Kim working on revised documents as per discussion with AD
+* draft-ietf-dhc-dhcpv6-stateful-issues-08 - Start WGLC after IETF-91
+* draft-ietf-dhc-stable-privacy-addresses-00 - Newly adopted; next steps?
+
+## Related Documents Status
+
+* draft-cui-dhc-dhcp4o6-active-leasequery-00 - Presentation later		
+* draft-dhcwg-dhc-rfc3315bis-03	- Presentation later
+* draft-donley-dhc-cer-id-option-04 - Likely for homenet WG to adopt?
+* draft-jiang-dhc-dhcp-privacy-00 - Presentation later
+* draft-krishnan-dhc-dhcpv6-privacy-00 - Presentation later	
+* draft-que-dhc-dns-multi-dhcp-servers-00
+* draft-sarikaya-dhc-dhcpv6-raoptions-sadr-00 - Another attempt at routing options in DHCPv6
+* draft-wkumari-dhc-capport-05	
+* draft-xue-dhc-dynamic-gre-03
+* draft-zhang-dhc-dhcpv6-failure-detection-00
 
 ## Recharter
 
-Completed - approved by IESG.
+Completed - approved by IESG. Minor changes - removed completed items, fixed one mistake.
