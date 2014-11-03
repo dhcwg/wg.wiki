@@ -14,10 +14,11 @@ WG Session Date & Time: Thursday November 13, 1640-1910 HST, Kahili 1/2 (subject
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
      2. Tomek Mrugalski, DHCPv6bis Update (draft-dhcwg-dhc-rfc3315bis) - 15 minutes
      3. Tomek Mrugalski, DHCP privacy considerations (draft TBD) - 20 minutes
-     4. Marcin Siodelski and Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues -15 minutes
-     5. Fred L. Templin - draft-templin-aerolink - 15 minutes
+     4. Marcin Siodelski and Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 15 minutes
+     5. Qi Sun - draft-cui-dhc-dhcp4o6-active-leasequery - 10 min
+     6. Fred L. Templin - draft-templin-aerolink - 15 minutes
 
-     Last Updated: October 17, 2014
+     Last Updated: November 3, 2014
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -62,6 +63,15 @@ This presentation will cover krishnan-dhc-privacy, which may be renamed to bette
 * Presenter name: Fred L. Templin (fred.l.templin@boeing.com)
 * Brief Description: The presentation will discuss the AERO DHCPv6 service model. The goal is to provide information to the community and to get feedback as to whether the service model is consistent with the normative standards (RFC3315, RFC3633). Also to discuss implications for other dhc working group items, including RFC3315(bis) and Secure DHCPv6.
 * Requested by Fred (fred.l.templin@boeing.com)
+
+### draft-cui-dhc-dhcp4o6-active-leasequery - 10 min
+
+* Name of session: DHCP4o6 Active Leasequery
+* Name of draft(s): draft-cui-dhc-dhcp4o6-active-leasequery-00
+* Time requested: 10 mins
+* Presenter name(s): Qi Sun
+* Brief description: It's a new individual draft on active leasequery extension for DHCP4o6 (RFC7341). We'd like to hear comments from the WG about whether it's a desirable work and could be moved forward in this WG.
+* Requested by Cong Liu (gnocuil@gmail.com)
 
 ## DHC WG Status Update
 
