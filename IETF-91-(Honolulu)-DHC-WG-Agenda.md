@@ -13,12 +13,13 @@ WG Session Date & Time: Thursday November 13, 1640-1910 HST, Kahili 1/2 (subject
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
      2. Tomek Mrugalski, DHCPv6bis Update (draft-dhcwg-dhc-rfc3315bis) - 15 minutes
-     3. Tomek Mrugalski, DHCP privacy considerations (draft TBD) - 20 minutes
+     3. Tomek Mrugalski, DHCP privacy considerations - 20 minutes
+        Drafts: draft-jiang-dhc-dhcp-privacy and draft-krishnan-dhc-dhcpv6-privacy
      4. Marcin Siodelski and Bernie Volz - draft-ietf-dhc-dhcpv6-stateful-issues - 15 minutes
      5. Qi Sun - draft-cui-dhc-dhcp4o6-active-leasequery - 10 min
      6. Fred L. Templin - draft-templin-aerolink - 15 minutes
 
-     Last Updated: November 3, 2014
+     Last Updated: November 5, 2014
 
 ## DHC WG Meeting Agenda REQUESTS
 
