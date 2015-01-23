@@ -1,0 +1,55 @@
+This is a working page for developing the IETF-92 (Dallas) DHC WG Agenda & Status Update.
+
+WG Session Date & Time: TBD
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    DHC WG Agenda for IETF-92 (Dallas)
+
+    Date: TBD
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: Sheng Jiang
+    Presentations materials: https://datatracker.ietf.org/meeting/92/materials.html#wg-dhc
+
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+     2. Tomek Mrugalski, DHCP privacy considerations & mitigation - 15 to 30 minutes (TBD)
+     3. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
+
+     Last Updated: November 5, 2014
+
+## DHC WG Meeting Agenda REQUESTS
+
+### Client-Inserted Client Link Layer Addresses in DHCPv6
+
+- Name of draft(s): Client-Inserted Client Link Layer Addresses in DHCPv6, https://datatracker.ietf.org/doc/draft-templin-client-cllao/
+- Time requested: 10 minutes
+- Presenter name(s): Fred Templin
+- Brief description: This is a new draft seeking to define a client-driven usage of the RFC6939 Client Link-Layer Address option. The work has seen initial list discussion beginning 1/19/2014.
+
+
+### WG Status and Administration - 15 minutes (keep short!)
+
+
+
+## DHC WG Status Update
+
+### New RFCs Published/Pending
+
+Published:
+
+* RFC XXXX, XXXX
+
+In RFC-Editor Queue:
+
+None
+
+At IESG:
+
+
+## Working Group Last Calls / Adoptions Completed
+
+
+## Other WG Documents Status
+
+
+## Related Documents Status
