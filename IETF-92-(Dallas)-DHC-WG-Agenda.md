@@ -13,9 +13,10 @@ WG Session Date & Time: TBD
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
      2. TBD, DHCP privacy considerations & mitigation - 15 to 30 minutes (TBD)
-     3. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
+     3. Bing Liu, DHCP YANG Model, draft-liu-dhc-dhcp-yang-model - 10 min
+     4. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
 
-     Last Updated: February 11, 2015
+     Last Updated: February 16, 2015
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -29,7 +30,20 @@ WG Session Date & Time: TBD
 - Brief description: Go through the issues identified in the privacy drafts, present considered solutions and get feedback.
 - Requested by Tomek
 
-### Client-Inserted Client Link Layer Addresses in DHCPv6
+### DHCP YANG Model
+
+- DHCP YANG Model
+- Presenter: Bing Liu
+- Link: https://tools.ietf.org/html/draft-liu-dhc-dhcp-yang-model-00
+- Timeslot: 10min
+- Requested by Leo Liubing (Bing)
+
+Many thanks!
+
+Best regards,
+Bing
+
+### Client-Inserted Client Link Layer Addresses in DHCPv6 -- CANCELLED
 
 - Name of draft(s): Client-Inserted Client Link Layer Addresses in DHCPv6, https://datatracker.ietf.org/doc/draft-templin-client-cllao/
 - Time requested: 10 minutes
@@ -37,6 +51,7 @@ WG Session Date & Time: TBD
 - Brief description: This is a new draft seeking to define a client-driven usage of the RFC6939 Client Link-Layer Address option. The work has seen initial list discussion beginning 1/19/2014.
 - Requested by Fred Templin
 
+Note: Fred cancelled as will use vendor options. However, he did request time for RSOO to allow CLLAO, but I have pushed back and hopefully we won't need this time slot. In any case, considering low priority because it is AERO which is not mainstream IETF work.
 
 ## DHC WG Status Update
 
