@@ -11,8 +11,9 @@ WG Session Date & Time: TBD
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/92/materials.html#wg-dhc
 
-     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
      2. TBD, DHCP privacy considerations & mitigation - 15 to 30 minutes (TBD)
+        draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
      3. Bing Liu, DHCP YANG Model, draft-liu-dhc-dhcp-yang-model - 10 min
      4. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
 
@@ -20,7 +21,7 @@ WG Session Date & Time: TBD
 
 ## DHC WG Meeting Agenda REQUESTS
 
-### WG Status and Administration - 15 minutes (keep short!)
+### WG Status and Administration - 10 minutes (keep short!)
 
 ### DHCP privacy update
 
