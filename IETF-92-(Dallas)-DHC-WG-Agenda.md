@@ -47,10 +47,9 @@ Bing
 
 ### Secure DHCPv4
 
-# Name of draft(s): Secure DHCPv4, draft-jiang-dhc-sedhcpv4
-# Time requested: 10 mins
-# Presenter name(s): Sheng Jiang
-
+- Name of draft(s): Secure DHCPv4, draft-jiang-dhc-sedhcpv4
+- Time requested: 10 mins
+- Presenter name(s): Sheng Jiang
 
 ### Client-Inserted Client Link Layer Addresses in DHCPv6 -- CANCELLED
 
