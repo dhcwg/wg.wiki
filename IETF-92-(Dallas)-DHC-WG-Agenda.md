@@ -65,21 +65,30 @@ Note: Fred cancelled as will use vendor options. However, he did request time fo
 
 ### New RFCs Published/Pending
 
-Published:
+Published: None
 
-* RFC XXXX, XXXX
+In RFC-Editor Queue: None
 
-In RFC-Editor Queue:
+Publication Requested:
+1. draft-ietf-dhc-dhcpv6-active-leasequery-01 - with AD (Ted) - returned, awaiting update
+1. draft-ietf-dhc-sedhcpv6-05 - with AD (Ted) - returned, awaiting update
+1. draft-ietf-dhc-dhcpv6-stateful-issues-11 - with IESG
+1. draft-ietf-dhc-dynamic-shared-v4allocation-05 - with AD (Ted)
 
-None
-
-At IESG:
-
+Pending:
+1. draft-ietf-dhc-dhcpv4-active-leasequery-02 - awaiting shepherd write-up
 
 ## Working Group Last Calls / Adoptions Completed
 
+1. Last Call - Passed - draft-ietf-dhc-access-network-identifier - awaiting shepherd write-up
+1. Adoption Call - Adopted - draft-jiang-dhc-dhcp-privacy
+1. Adoption Call - Adopted - draft-krishnan-dhc-dhcpv6-privacy
+1. Adoption Call - Pending - draft-dhcwg-dhc-rfc3315bis-04 -completes March 9
 
 ## Other WG Documents Status
 
+1. draft-ietf-dhc-addr-registration-07 - Failed WGLC Sep 2014 - What's next?
+1. draft-ietf-dhc-stable-privacy-addresses-01 - 
+1. draft-ietf-dhc-topo-conf-04 - ????
 
 ## Related Documents Status
