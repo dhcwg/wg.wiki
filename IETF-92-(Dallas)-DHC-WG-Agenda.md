@@ -83,7 +83,7 @@ Pending:
 - Last Call - Passed - draft-ietf-dhc-access-network-identifier - awaiting shepherd write-up
 - Adoption Call - Adopted - draft-jiang-dhc-dhcp-privacy
 - Adoption Call - Adopted - draft-krishnan-dhc-dhcpv6-privacy
-- Adoption Call - Pending - draft-dhcwg-dhc-rfc3315bis-04 -completes March 9
+- Adoption Call - Pending - draft-dhcwg-dhc-rfc3315bis-04 - completes March 9
 
 ## Other WG Documents Status
 
