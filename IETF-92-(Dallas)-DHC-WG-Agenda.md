@@ -1,12 +1,12 @@
 This is a working page for developing the IETF-92 (Dallas) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: TBD
+WG Session Date & Time: Thursday, March 26, 1300-1500 CDT, Room: Far East
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     DHC WG Agenda for IETF-92 (Dallas)
 
-    Date: TBD
+    Date: Thursday, March 26, 1300-1500 CDT, Room: Far East
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/92/materials.html#wg-dhc
@@ -15,9 +15,10 @@ WG Session Date & Time: TBD
      2. TBD, DHCP privacy considerations & mitigation - 15 to 30 minutes (TBD)
         draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
      3. Bing Liu, DHCP YANG Model, draft-liu-dhc-dhcp-yang-model - 10 min
-     4. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
+     4. Sheng Jiang, Secure DHCPv4, draft-jiang-dhc-sedhcpv4 - 10 min
+     5. Tomek Mrugalski et al, DHCPv6bis Discussion (draft-dhcwg-dhc-rfc3315bis) - 60 minutes
 
-     Last Updated: February 16, 2015
+     Last Updated: March 2, 2015
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -43,6 +44,13 @@ Many thanks!
 
 Best regards,
 Bing
+
+### Secure DHCPv4
+
+# Name of draft(s): Secure DHCPv4, draft-jiang-dhc-sedhcpv4
+# Time requested: 10 mins
+# Presenter name(s): Sheng Jiang
+
 
 ### Client-Inserted Client Link Layer Addresses in DHCPv6 -- CANCELLED
 
