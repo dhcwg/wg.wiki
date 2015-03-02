@@ -70,12 +70,14 @@ Published: None
 In RFC-Editor Queue: None
 
 Publication Requested:
+
 1 draft-ietf-dhc-dhcpv6-active-leasequery-01 - with AD (Ted) - returned, awaiting update
 1 draft-ietf-dhc-sedhcpv6-05 - with AD (Ted) - returned, awaiting update
 1 draft-ietf-dhc-dhcpv6-stateful-issues-11 - with IESG
 1 draft-ietf-dhc-dynamic-shared-v4allocation-05 - with AD (Ted)
 
 Pending:
+
 1 draft-ietf-dhc-dhcpv4-active-leasequery-02 - awaiting shepherd write-up
 
 ## Working Group Last Calls / Adoptions Completed
