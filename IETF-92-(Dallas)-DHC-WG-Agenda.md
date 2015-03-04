@@ -97,3 +97,10 @@ Pending:
 - draft-ietf-dhc-topo-conf-04 - ????
 
 ## Related Documents Status
+
+# Notes for RFC 3315bis discussion
+
+- Review where we are with the document
+- Review open tickets (stateful issue, etc)
+- Any comments on the "editorship"?
+- What else is missing from the document or needs attention in the document?
