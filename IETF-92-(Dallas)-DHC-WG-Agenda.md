@@ -20,10 +20,12 @@ WG Session Date & Time: Thursday, March 26, 1300-1500 CDT, Room: Far East
         draft-liu-dhc-dhcp-yang-model
      4. Sheng Jiang, Secure DHCPv4 - 10 minutes
         draft-jiang-dhc-sedhcpv4
-     5. Tomek Mrugalski et al, DHCPv6bis Discussion - 60 minutes
+     5. Lishan Li, DHCP Yang Models & DHCP Privacy - 5 minutes
+        draft-cui-dhc-dhcpv6-yang, draft-yiu-dhc-dhcpv6-sa
+     6. Tomek Mrugalski et al, DHCPv6bis Discussion - 60 minutes
         draft-dhcwg-dhc-rfc3315bis
 
-    Last Updated: March 4, 2015
+    Last Updated: March 11, 2015
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -65,6 +67,12 @@ Bing
 - Requested by Fred Templin
 
 Note: Fred cancelled as will use vendor options. However, he did request time for RSOO to allow CLLAO, but I have pushed back and hopefully we won't need this time slot. In any case, considering low priority because it is AERO which is not mainstream IETF work.
+
+### Yang Models & DHCP Privacy
+
+- Name of draft(s): draft-cui-dhc-dhcpv6-yang, draft-yiu-dhc-dhcpv6-sa
+- Time requested: 5 minutes
+- Presenter: Lishan Li
 
 ## DHC WG Status Update
 
