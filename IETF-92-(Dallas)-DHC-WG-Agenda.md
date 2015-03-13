@@ -85,15 +85,16 @@ In RFC-Editor Queue: None
 Publication Requested:
 - draft-ietf-dhc-dhcpv6-active-leasequery-01 - with AD (Ted) - returned, awaiting update
 - draft-ietf-dhc-sedhcpv6-05 - with AD (Ted) - returned, awaiting update
-- draft-ietf-dhc-dhcpv6-stateful-issues-11 - with IESG
+- draft-ietf-dhc-dhcpv6-stateful-issues-11 - with IESG (approved, revised I-D needed)
 - draft-ietf-dhc-dynamic-shared-v4allocation-05 - with AD (Ted)
+- draft-ietf-dhc-access-network-identifier - with AD (Ted)
 
 Pending:
 - draft-ietf-dhc-dhcpv4-active-leasequery-02 - awaiting shepherd write-up
 
 ## Working Group Last Calls / Adoptions Completed
 
-- Last Call - Passed - draft-ietf-dhc-access-network-identifier - awaiting shepherd write-up
+- Last Call - Passed - draft-ietf-dhc-access-network-identifier (at IESG)
 - Adoption Call - Adopted - draft-jiang-dhc-dhcp-privacy
 - Adoption Call - Adopted - draft-krishnan-dhc-dhcpv6-privacy
 - Adoption Call - Pending - draft-dhcwg-dhc-rfc3315bis-04 - completes March 9
