@@ -104,7 +104,7 @@ Pending:
 - draft-ietf-dhc-addr-registration-07 - Failed WGLC Sep 2014 - What's next?
 - draft-ietf-dhc-stable-privacy-addresses-01 - 
 - draft-ietf-dhc-topo-conf-04 - Awaiting revised I-D; update needed for some missed/late issues.
-- draft-ietf-dhc-dhcpv6-failover-protocol-00, draft-ietf-dhc-dhcpv6-failover-design-XX - to be revived soon
+- draft-ietf-dhc-dhcpv6-failover-protocol-00, draft-ietf-dhc-dhcpv6-failover-design-04 - to be revived soon
 
 ## Related Documents Status
 
