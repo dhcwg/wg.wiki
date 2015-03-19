@@ -107,6 +107,10 @@ Pending:
 
 ## Related Documents Status
 
+## Other Issues
+
+- Need to clean up milestones (Charter); chairs will work on this with authors after IETF-92.
+
 # Notes for RFC 3315bis discussion
 
 - Review where we are with the document
