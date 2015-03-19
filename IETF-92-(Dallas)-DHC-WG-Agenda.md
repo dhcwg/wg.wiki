@@ -103,7 +103,7 @@ Pending:
 
 - draft-ietf-dhc-addr-registration-07 - Failed WGLC Sep 2014 - What's next?
 - draft-ietf-dhc-stable-privacy-addresses-01 - 
-- draft-ietf-dhc-topo-conf-04 - ????
+- draft-ietf-dhc-topo-conf-04 - Awaiting revised I-D; update needed for some missed/late issues.
 
 ## Related Documents Status
 
