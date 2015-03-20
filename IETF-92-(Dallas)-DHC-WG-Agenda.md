@@ -12,9 +12,9 @@ WG Session Date & Time: Thursday, March 26, 1300-1500 CDT, Room: Far East
     Presentations materials: https://datatracker.ietf.org/meeting/92/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
-     2. TBD, DHCP privacy considerations - 15 minutes
+     2. Tomek Mrugalski et al, DHCP Privacy Considerations - 15 minutes
         draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
-     3. Christian Huitema, DHCP anonymity profiles - 15 minutes
+     3. Christian Huitema, DHCP Anonymity Profiles - 15 minutes
         draft-huitema-dhc-anonymity-profile
      4. Bing Liu, DHCP YANG Model - 10 minutes
         draft-liu-dhc-dhcp-yang-model
