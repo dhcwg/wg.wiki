@@ -16,16 +16,16 @@ WG Session Date & Time: Thursday, March 26, 1300-1500 CDT, Room: Far East
         draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
      3. Christian Huitema, DHCP anonymity profiles - 15 minutes
         draft-huitema-dhc-anonymity-profile
-     3. Bing Liu, DHCP YANG Model - 10 minutes
+     4. Bing Liu, DHCP YANG Model - 10 minutes
         draft-liu-dhc-dhcp-yang-model
-     4. Sheng Jiang, Secure DHCPv4 - 10 minutes
+     5. Sheng Jiang, Secure DHCPv4 - 10 minutes
         draft-jiang-dhc-sedhcpv4
-     5. Lishan Li, DHCP Yang Models & DHCP Privacy - 5 minutes
+     6. Lishan Li, DHCP Yang Models & DHCP Privacy - 5 minutes
         draft-cui-dhc-dhcpv6-yang, draft-yiu-dhc-dhcpv6-sa
-     6. Tomek Mrugalski et al, DHCPv6bis Discussion - 60 minutes
+     7. Tomek Mrugalski et al, DHCPv6bis Discussion - 60 minutes
         draft-dhcwg-dhc-rfc3315bis
 
-    Last Updated: March 11, 2015
+    Last Updated: March 20, 2015
 
 ## DHC WG Meeting Agenda REQUESTS
 
