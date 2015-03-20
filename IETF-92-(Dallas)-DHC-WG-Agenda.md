@@ -108,20 +108,20 @@ Pending:
 
 ## Related Documents
 
-draft-cui-dhc-dhcp4o6-active-leasequery-00, DHCP4o6 Active Leasequery
-draft-cui-dhc-dhcp4o6-bulk-active-leasequery-01, DHCP4o6 Bulk and Active Leasequery
-draft-cui-dhc-dhcpv6-yang-00, YANG Data Model for DHCPv6 Configuration [ON AGENDA]
-draft-donley-dhc-cer-id-option-05, Customer Edge Router Identification Option [HOMENET]
-draft-huitema-dhc-anonymity-profile-01, Anonymity profile for DHCP clients [ON AGENDA]
-draft-jiang-dhc-sedhcpv4-00, Secure DHCPv4
-draft-liu-dhc-dhcp-yang-model-00, A YANG Data Model for DHCP Configuration [ON AGENDA]
-draft-mrugalski-dhc-dhcpv6-privacy-mitigation-00, Mitigation of Privacy Concerns in DHCPv6 [ON AGENDA]
-draft-que-dhc-dns-multi-dhcp-servers-00, DNS Delete-Confirm Mechanism With Multi-DHCP-Servers
-draft-sarikaya-dhc-6man-dhcpv6-sadr-00, DHCPv6 Route Options for Source Address Dependent Routing
-draft-templin-dhc-cllao-updates-00, Client Link-Layer Address Option (CLLAO) Updates
-draft-xue-dhc-dynamic-gre-03, Dynamic Stateless GRE Tunnel
-draft-yiu-dhc-dhcpv6-sa-00, Secure Access Mechanism for DHCPv6  [ON AGENDA]
-draft-zhang-dhc-dhcpv6-failure-detection-00, Detection of Primary Server Failure in DHCPv6 Failover
+- draft-cui-dhc-dhcp4o6-active-leasequery-00, DHCP4o6 Active Leasequery
+- draft-cui-dhc-dhcp4o6-bulk-active-leasequery-01, DHCP4o6 Bulk and Active Leasequery
+- draft-cui-dhc-dhcpv6-yang-00, YANG Data Model for DHCPv6 Configuration [ON AGENDA]
+- draft-donley-dhc-cer-id-option-05, Customer Edge Router Identification Option [HOMENET]
+- draft-huitema-dhc-anonymity-profile-01, Anonymity profile for DHCP clients [ON AGENDA]
+- draft-jiang-dhc-sedhcpv4-00, Secure DHCPv4
+- draft-liu-dhc-dhcp-yang-model-00, A YANG Data Model for DHCP Configuration [ON AGENDA]
+- draft-mrugalski-dhc-dhcpv6-privacy-mitigation-00, Mitigation of Privacy Concerns in DHCPv6 [ON AGENDA]
+- draft-que-dhc-dns-multi-dhcp-servers-00, DNS Delete-Confirm Mechanism With Multi-DHCP-Servers
+- draft-sarikaya-dhc-6man-dhcpv6-sadr-00, DHCPv6 Route Options for Source Address Dependent Routing
+- draft-templin-dhc-cllao-updates-00, Client Link-Layer Address Option (CLLAO) Updates
+- draft-xue-dhc-dynamic-gre-03, Dynamic Stateless GRE Tunnel
+- draft-yiu-dhc-dhcpv6-sa-00, Secure Access Mechanism for DHCPv6  [ON AGENDA]
+- draft-zhang-dhc-dhcpv6-failure-detection-00, Detection of Primary Server Failure in DHCPv6 Failover
 
 ## Other Issues
 
