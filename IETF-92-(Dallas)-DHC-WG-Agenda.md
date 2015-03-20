@@ -11,21 +11,22 @@ WG Session Date & Time: Thursday, March 26, 1300-1500 CDT, Room: Far East
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/92/materials.html#wg-dhc
 
-     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
-     2. Tomek Mrugalski et al, DHCP Privacy Considerations - 15 minutes
-        draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
-     3. Christian Huitema, DHCP Anonymity Profiles - 15 minutes
-        draft-huitema-dhc-anonymity-profile
-     4. Bing Liu, DHCP YANG Model - 10 minutes
-        draft-liu-dhc-dhcp-yang-model
-     5. Sheng Jiang, Secure DHCPv4 - 10 minutes
-        draft-jiang-dhc-sedhcpv4
-     6. Lishan Li, DHCP Yang Models & DHCP Privacy - 5 minutes
-        draft-cui-dhc-dhcpv6-yang, draft-yiu-dhc-dhcpv6-sa
-     7. Tomek Mrugalski et al, DHCPv6bis Discussion - 60 minutes
-        draft-dhcwg-dhc-rfc3315bis
+    1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
+    2. Tomek Mrugalski et al, DHCP Privacy Considerations - 15 minutes
+       draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy
+    3. Christian Huitema, DHCP Anonymity Profiles - 15 minutes
+       draft-huitema-dhc-anonymity-profile
+    4. Lishan Li, DHCP Privacy & DHCP Yang Models - 5 minutes
+       draft-cui-dhc-dhcpv6-yang, draft-yiu-dhc-dhcpv6-sa
+    5. Bing Liu, DHCP YANG Model - 10 minutes
+       draft-liu-dhc-dhcp-yang-model
+    6. Sheng Jiang, Secure DHCPv4 - 10 minutes
+       draft-jiang-dhc-sedhcpv4
+    7. Tomek Mrugalski et al, DHCPv6bis Discussion - ~60 minutes
+       draft-dhcwg-dhc-rfc3315bis
 
     Last Updated: March 20, 2015
+
 
 ## DHC WG Meeting Agenda REQUESTS
 
