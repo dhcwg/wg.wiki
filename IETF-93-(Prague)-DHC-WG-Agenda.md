@@ -30,6 +30,8 @@ WG Session Date & Time: TBD
 - Brief description: Determine room's consensus for moving this work forward or dropping it, and if moving forward whether to do Informational & 
 - Requested by Bernie
 
+Note: This slot may not be needed.
+
 
 ## DHC WG Status Update
 
