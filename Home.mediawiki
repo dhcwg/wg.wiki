@@ -11,3 +11,4 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * 90 Toronto [[IETF-90-(Toronto)-DHC-WG-Agenda|agenda]]
 * 91 Honolulu [[IETF-91-(Honolulu)-DHC-WG-Agenda|agenda]]
 * 92 Dallas [[IETF-92-(Dallas)-DHC-WG-Agenda|agenda]]
+* 93 Prague [[IETF-93-(Prague)-DHC-WG-Agenda|agenda]]
