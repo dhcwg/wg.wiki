@@ -20,6 +20,10 @@ WG Session Date & Time: TBD
 
 ## DHC WG Meeting Agenda REQUESTS
 
+Items for agenda:
+- Start WGLC for privacy drafts? Are they ready?
+
+
 ### WG Status and Administration - 10 minutes (keep short!)
 
 ### Stable Privacy Addresses next steps - 10 minutes
