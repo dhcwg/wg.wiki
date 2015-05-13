@@ -14,6 +14,7 @@ WG Session Date & Time: TBD
     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
     2. Stable Privacy Addresses next steps - 10 minutes
        draft-ietf-dhc-stable-privacy-addresses
+    3. DHCPv6bis update & issues discussion - remaining time
 
     Last Updated: April 8, 2015
 
