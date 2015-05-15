@@ -14,9 +14,11 @@ WG Session Date & Time: TBD
     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
     2. Stable Privacy Addresses next steps - 10 minutes
        draft-ietf-dhc-stable-privacy-addresses
+    3. YANG Data Model for DHCPv6, Linhui Sun - 15 minutes
+       draft-cui-dhc-dhcpv6-yang
     3. DHCPv6bis update & issues discussion - remaining time
 
-    Last Updated: April 8, 2015
+    Last Updated: May 15, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -37,6 +39,15 @@ Items for agenda:
 
 Note: This slot may not be needed.
 
+
+### Yang Data Model for DHCPv6
+
+- Name of session: YANG Data Model for DHCPv6
+- Name of draft: draft-cui-dhc-dhcpv6-yang
+- Time requested: 15 min
+- Presenter name: Linhui Sun
+- We hope to present the draft in detail to make people get a thorough understanding about this work. As for technical details, several uncertain nodes in dhcpv6-relay feature and notifictaions module are expected to be discussed further after the presenting.
+- Requested by Linhui Sun <lh.sunlinh@gmail.com>
 
 ## DHC WG Status Update
 
