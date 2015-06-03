@@ -16,7 +16,7 @@ WG Session Date & Time: TBD
        draft-ietf-dhc-stable-privacy-addresses
     3. YANG Data Model for DHCPv6, Linhui Sun - 15 minutes
        draft-cui-dhc-dhcpv6-yang
-    3. DHCPv6bis update & issues discussion - remaining time
+    4. DHCPv6bis update & issues discussion - remaining time
 
     Last Updated: May 15, 2015
 
