@@ -20,6 +20,8 @@ WG Session Date & Time: TBD
        draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
     5. Anonymity Profile Implementation & Deployment results, Christian Huitema - 15 minutes
        draft-ietf-dhc-anonymity-profile
+    6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li, 15 minutes
+       draft-cui-dhc-dhcpv6-encryption/
     6. DHCPv6bis update & issues discussion - remaining time
 
     Last Updated: June 10, 2015
@@ -68,6 +70,13 @@ Note: This slot may not be needed.
 - Time requested: none - gave 15 minutes
 - Presenter name: Christian Huitema
 - Present implementation & deployment test results for DHCP privacy.
+
+### Authentication and Encryption Mechanism for DHCPv6
+
+- Name of session: Authentication and Encryption Mechanism for DHCPv6
+- Name of the draft: draft-cui-dhc-dhcpv6-encryption
+- Time requested: 15 min
+- Presenter name: Lishan Li
 
 ## DHC WG Status Update
 
