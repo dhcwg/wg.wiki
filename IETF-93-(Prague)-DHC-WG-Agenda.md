@@ -68,7 +68,7 @@ Note: This slot may not be needed.
 
 - Name of session: Anonymity Profile Implementation & Deployment results
 - Name of draft: draft-ietf-dhc-anonymity-profile
-- Time requested: none - gave 15 minutes
+- Time requested: none - gave 15 minutes (only requested 10 so can shorten if needed)
 - Presenter name: Christian Huitema
 - Present implementation & deployment test results for DHCP privacy.
 
