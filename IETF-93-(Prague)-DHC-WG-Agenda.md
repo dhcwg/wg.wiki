@@ -22,7 +22,9 @@ WG Session Date & Time: TBD
        draft-ietf-dhc-anonymity-profile
     6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li, 15 minutes
        draft-cui-dhc-dhcpv6-encryption/
-    6. DHCPv6bis update & issues discussion - remaining time
+    7. DHCPv6bis update & issues discussion, dhcpv6bis team - remaining time
+       draft-ietf-dhc-rfc3315bis
+
 
     Last Updated: June 10, 2015
 
