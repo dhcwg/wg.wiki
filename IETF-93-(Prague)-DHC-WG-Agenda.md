@@ -16,7 +16,9 @@ WG Session Date & Time: TBD
        draft-ietf-dhc-stable-privacy-addresses
     3. YANG Data Model for DHCPv6, Linhui Sun - 15 minutes
        draft-cui-dhc-dhcpv6-yang
-    4. DHCPv6bis update & issues discussion - remaining time
+    4. Secure DHCPv6 and DHCPv4, Sheng Jiang - 10 minutes
+       draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
+    5. DHCPv6bis update & issues discussion - remaining time
 
     Last Updated: May 15, 2015
 
@@ -48,6 +50,14 @@ Note: This slot may not be needed.
 - Presenter name: Linhui Sun
 - We hope to present the draft in detail to make people get a thorough understanding about this work. As for technical details, several uncertain nodes in dhcpv6-relay feature and notifictaions module are expected to be discussed further after the presenting.
 - Requested by Linhui Sun <lh.sunlinh@gmail.com>
+
+### Secure DHCP
+
+- Name of session: Secure DHCPv6 and DHCPv4
+- Name of draft: draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
+- Time requested: 10 min
+- Presenter name: Sheng Jiang
+- Update on Secure DHCPv6 and very short presentation for Secure DHCPv4 (would like to call for adoption too). 
 
 ## DHC WG Status Update
 
