@@ -18,9 +18,11 @@ WG Session Date & Time: TBD
        draft-cui-dhc-dhcpv6-yang
     4. Secure DHCPv6 and DHCPv4, Sheng Jiang - 10 minutes
        draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
-    5. DHCPv6bis update & issues discussion - remaining time
+    5. Anonymity Profile Implementation & Deployment results, Christian Huitema - 15 minutes
+       draft-ietf-dhc-anonymity-profile
+    6. DHCPv6bis update & issues discussion - remaining time
 
-    Last Updated: May 15, 2015
+    Last Updated: June 10, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -58,6 +60,14 @@ Note: This slot may not be needed.
 - Time requested: 10 min
 - Presenter name: Sheng Jiang
 - Update on Secure DHCPv6 and very short presentation for Secure DHCPv4 (would like to call for adoption too). 
+
+### Anonymity Profile Implementation & Deployment results
+
+- Name of session: Anonymity Profile Implementation & Deployment results
+- Name of draft: draft-ietf-dhc-anonymity-profile
+- Time requested: none - gave 15 minutes
+- Presenter name: Christian Huitema
+- Present implementation & deployment test results for DHCP privacy.
 
 ## DHC WG Status Update
 
