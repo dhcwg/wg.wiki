@@ -86,9 +86,14 @@ Note: This slot may not be needed.
 
 Published:
 
+- RFC 7550 - Issues and Recommendations with Multiple Stateful DHCPv6 Options (was draft-ietf-dhc-dhcpv6-stateful-issues)
+
 In RFC-Editor Queue: 
 
 Publication Requested:
+
+- draft-ietf-dhc-access-network-identifier-08 - Access Network Identifier Option in DHCP
+- draft-ietf-dhc-sedhcpv6-08 - Secure DHCPv6
 
 Pending:
 
