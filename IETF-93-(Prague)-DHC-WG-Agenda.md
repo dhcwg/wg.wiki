@@ -1,12 +1,13 @@
 This is a working page for developing the IETF-93 (Prague) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: TBD
+WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     DHC WG Agenda for IETF-93 (Prague)
 
-    Date: TBD
+    Date: Thursday, July 23, 2015, 13:00-15:00 (CEST)
+    Location: Berlin/Brussels Room
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/93/materials.html#wg-dhc
@@ -25,7 +26,7 @@ WG Session Date & Time: TBD
     7. DHCPv6bis update & issues discussion, dhcpv6bis team - remaining time
        draft-ietf-dhc-rfc3315bis
 
-    Last Updated: June 10, 2015
+    Last Updated: June 26, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
