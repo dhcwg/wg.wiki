@@ -21,12 +21,14 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
        draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
     5. Anonymity Profile Implementation & Deployment results, Christian Huitema - 15 minutes
        draft-ietf-dhc-anonymity-profile
-    6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li, 15 minutes
+    6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 15 minutes
        draft-cui-dhc-dhcpv6-encryption
-    7. DHCPv6bis update & issues discussion, dhcpv6bis team - remaining time
+    7. 4o6 Bulk and Active Leasequery, Tianxiang Li - 10 minutes
+       draft-cui-dhc-dhcp4o6-bulk-active-leasequery
+    8. DHCPv6bis update & issues discussion, dhcpv6bis team - remaining time
        draft-ietf-dhc-rfc3315bis
 
-    Last Updated: June 26, 2015
+    Last Updated: June 29, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -79,6 +81,14 @@ Note: This slot may not be needed.
 - Name of the draft: draft-cui-dhc-dhcpv6-encryption
 - Time requested: 15 min
 - Presenter name: Lishan Li
+
+### 4o6 Bulk and Active Leasequery
+
+- Name of draft(s): draft-cui-dhc-dhcp4o6-bulk-active-leasequery-01
+- Time requested: 10 minutes
+- Presenter name(s): Tianxiang Li
+- Compared to the last version we added the bulk leasequery scenario to the darft, as suggested during the ietf 91 meeting. We would like to discuss the applicability of this draft and whether it should move foward in the DHC working group.
+- Requested by: tianxiang li, peter416733@gmail.com
 
 ## DHC WG Status Update
 
