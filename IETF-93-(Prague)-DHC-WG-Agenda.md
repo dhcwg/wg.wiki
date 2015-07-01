@@ -12,7 +12,7 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/93/materials.html#wg-dhc
 
-    1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
+    1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
     2. Stable Privacy Addresses next steps - 10 minutes
        draft-ietf-dhc-stable-privacy-addresses
     3. YANG Data Model for DHCPv6, Linhui Sun - 15 minutes
@@ -25,10 +25,13 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
        draft-cui-dhc-dhcpv6-encryption
     7. 4o6 Bulk and Active Leasequery, Tianxiang Li - 10 minutes
        draft-cui-dhc-dhcp4o6-bulk-active-leasequery
-    8. DHCPv6bis update & issues discussion, dhcpv6bis team - remaining time
+    8. Relay Initiated Release, Sunil M Gandhewar - 5 minutes
+       draft-gandhewar-dhc-v6-relay-initiated-release
+       draft-gandhewar-dhc-relay-initiated-release
+    9. DHCPv6bis update & issues discussion, dhcpv6bis team - 35 minutes
        draft-ietf-dhc-rfc3315bis
 
-    Last Updated: June 29, 2015
+    Last Updated: July 1, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -89,6 +92,14 @@ Note: This slot may not be needed.
 - Presenter name(s): Tianxiang Li
 - Compared to the last version we added the bulk leasequery scenario to the darft, as suggested during the ietf 91 meeting. We would like to discuss the applicability of this draft and whether it should move foward in the DHC working group.
 - Requested by: tianxiang li, peter416733@gmail.com
+
+### DHCP relay's role in Synchronizing the Client Binding State
+
+- Name of session: DHCP relay's role in Synchronizing the Client Binding state
+- Name of draft(s): draft-gandhewar-dhc-v6-relay-initiated-release and draft-gandhewar-dhc-relay-initiated-release
+- Time requested: 15 min
+- Presenter/requester name(s): Sunil M Gandhewar
+- Description: DHCP relay, being closest to the client, can find the health of the client. This can then be informed to all of the DHCP network devices, including DHCP Server so that the state can be synchronized and appropriate action can be taken.
 
 ## DHC WG Status Update
 
