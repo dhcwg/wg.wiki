@@ -21,7 +21,7 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
        draft-ietf-dhc-sedhcpv6, draft-jiang-dhc-sedhcpv4
     5. Anonymity Profile Implementation & Deployment results, Christian Huitema - 15 minutes
        draft-ietf-dhc-anonymity-profile
-    6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 15 minutes
+    6. Authentication and Encryption Mechanism for DHCPv6, Tianxiang Li - 15 minutes
        draft-cui-dhc-dhcpv6-encryption
     7. 4o6 Bulk and Active Leasequery, Tianxiang Li - 10 minutes
        draft-cui-dhc-dhcp4o6-bulk-active-leasequery
@@ -31,7 +31,7 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
     9. DHCPv6bis update & issues discussion, dhcpv6bis team - 35 minutes
        draft-ietf-dhc-rfc3315bis
 
-    Last Updated: July 1, 2015
+    Last Updated: July 14, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
