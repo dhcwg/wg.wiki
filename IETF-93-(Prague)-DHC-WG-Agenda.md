@@ -30,8 +30,9 @@ WG Session Date & Time: Thursday, July 23, 2015, 13:00-15:00 (CEST)
        draft-gandhewar-dhc-relay-initiated-release
     9. DHCPv6bis update & issues discussion, dhcpv6bis team - 35 minutes
        draft-ietf-dhc-rfc3315bis
+       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
 
-    Last Updated: July 14, 2015
+    Last Updated: July 15, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
