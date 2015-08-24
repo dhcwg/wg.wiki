@@ -16,8 +16,11 @@ WG Session Date & Time: TBD
     2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
        draft-ietf-dhc-rfc3315bis
        draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-    3. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
-      draft-gandhewar-dhc-v6-relay-initiated-release-01, draft-gandhewar-dhc-relay-initiated-release-01
+    3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+       draft-cui-dhc-dhcpv6-yang
+    4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
+      draft-gandhewar-dhc-v6-relay-initiated-release
+      draft-gandhewar-dhc-relay-initiated-release
 
     Note: Order of presentations subject to change.
 
@@ -29,11 +32,20 @@ WG Session Date & Time: TBD
 
 ### WG Status and Administration - 5 minutes (keep short!)
 
+### YANG Data Model for DHCPv6, Linhui Sun
+
+- Title Of Session: YANG Data Model for DHCPv6 Configuration
+- Presenter: Linhui Sun
+- Related Drafts: draft-cui-dhc-dhcpv6-yang
+- Time Required: 15 mins
+- Purpose of Session: In the next version, we would reconstruct the model to some extent based on the knowledge of existing DHCP implementations. And we also want to make the model be extensible. Thus the the general structure also some key details of the updated model need to be discussed in Yokohama.
+- Requester: Linhui Sun, lh.sunlinh@gmail.com
+
 ### Relay Initiated Release - 15 min
 
 - Title Of Session: Relay Initiated Release
 - Presenter: Sunil M Gandhewar
-- Related Drafts: draft-gandhewar-dhc-v6-relay-initiated-release-01, draft-gandhewar-dhc-relay-initiated-release-01
+- Related Drafts: draft-gandhewar-dhc-v6-relay-initiated-release, draft-gandhewar-dhc-relay-initiated-release
 - Time Required: 15-20 min
 - Purpose of Session: To close the outstanding issues.
 - Submitted: Sunil Gandhewar, sgandhewar@juniper.net
