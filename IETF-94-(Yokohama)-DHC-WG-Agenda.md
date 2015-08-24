@@ -4,7 +4,7 @@ WG Session Date & Time: TBD
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    DHC WG Agenda for IETF-94 (Yokohama)
+    **DRAFT** DHC WG Agenda for IETF-94 (Yokohama)
 
     Date: TBD
     Location: TBD
@@ -16,14 +16,28 @@ WG Session Date & Time: TBD
     2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
        draft-ietf-dhc-rfc3315bis
        draft-cui-dhc-dhcpv6-prefix-length-hint-issue
+    3. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
+      draft-gandhewar-dhc-v6-relay-initiated-release-01, draft-gandhewar-dhc-relay-initiated-release-01
 
-    Last Updated: August 19, 2015
+    Note: Order of presentations subject to change.
+
+    Last Updated: August 24, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
 
 
 ### WG Status and Administration - 5 minutes (keep short!)
+
+### Relay Initiated Release - 15 min
+
+- Title Of Session: Relay Initiated Release
+- Presenter: Sunil M Gandhewar
+- Related Drafts: draft-gandhewar-dhc-v6-relay-initiated-release-01, draft-gandhewar-dhc-relay-initiated-release-01
+- Time Required: 15-20 min
+- Purpose of Session: To close the outstanding issues.
+- Submitted: Sunil Gandhewar, sgandhewar@juniper.net
+
 
 ## DHC WG Status Update
 
