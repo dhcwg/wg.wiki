@@ -19,8 +19,9 @@ WG Session Date & Time: TBD
     3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
        draft-cui-dhc-dhcpv6-yang
     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
-      draft-gandhewar-dhc-v6-relay-initiated-release
-      draft-gandhewar-dhc-relay-initiated-release
+       draft-gandhewar-dhc-v6-relay-initiated-release
+       draft-gandhewar-dhc-relay-initiated-release
+    5. ** TBD ** Any time for Privacy Drafts?
 
     Note: Order of presentations subject to change.
 
