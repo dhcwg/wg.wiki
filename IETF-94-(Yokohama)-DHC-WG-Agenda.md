@@ -22,6 +22,7 @@ WG Session Date & Time: TBD
        draft-gandhewar-dhc-v6-relay-initiated-release
        draft-gandhewar-dhc-relay-initiated-release
     5. ** TBD ** Any time for Privacy Drafts?
+    6. ** TBD ** 10 minutes for DHCPv6 failover work discussion (Bernie)
 
     Note: Order of presentations subject to change.
 
