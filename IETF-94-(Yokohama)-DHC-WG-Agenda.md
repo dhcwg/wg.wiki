@@ -21,8 +21,10 @@ WG Session Date & Time: TBD
     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
        draft-gandhewar-dhc-v6-relay-initiated-release
        draft-gandhewar-dhc-relay-initiated-release
-    5. ** TBD ** Any time for Privacy Drafts?
-    6. ** TBD ** 10 minutes for DHCPv6 failover work discussion (Bernie)
+    5. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
+       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
+    6. ** TBD ** Any time for Privacy Drafts? (Tomek and others)
+    7. ** TBD ** 10 minutes for DHCPv6 failover work discussion (Bernie)
 
     Note: Order of presentations subject to change.
 
@@ -52,6 +54,32 @@ WG Session Date & Time: TBD
 - Purpose of Session: To close the outstanding issues.
 - Submitted: Sunil Gandhewar, sgandhewar@juniper.net
 
+### DHCPv6 Prefix Length hint issues - 15 min
+
+- Title Of Session: DHCPv6 Prefix Length hint issues
+- Presenter: Tianxiang Li
+- Related Drafts: draft-cui-dhc-dhcpv6-prefix-length-hint-issue
+- Time Required: 15 minutes 
+- Purpose of Session: Discussion of the existing issues and possible solutions regarding the prefix length hint
+- Submitted: tianxiang li, peter416733@gmail.com
+
+### Privacy Drafts (Tomek and others) - PLACEHOLDER
+
+- Title Of Session: Privacy Update
+- Presenter:  Tomek and others
+- Related Drafts: draft-ietf-dhc-anonymity-profile, draft-ietf-dhc-dhcpv6-privacy, draft-ietf-dhc-dhcp-privacy
+- Time Required: TBD minutes 
+- Purpose of Session: TBD (placeholder in case needed based on WGLC status, etc.) 
+- Submitted: Tomek
+
+### DHCPv6 Failover - 10 minutes - PLACEHOLDER
+
+- Title Of Session: DHCPv6 Failover
+- Presenter: Bernie Volz (for Kim Kinnear)
+- Related Drafts: 
+- Time Required: 10 minutes 
+- Purpose of Session: Brief summary of status of DHCPv6 Failover work, what work remains, interest, and who will contribute!
+- Submitted: Bernie
 
 ## DHC WG Status Update
 
