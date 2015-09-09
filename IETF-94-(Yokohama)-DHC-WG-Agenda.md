@@ -23,12 +23,12 @@ WG Session Date & Time: TBD
        draft-gandhewar-dhc-relay-initiated-release
     5. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
        draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-    6. ** TBD ** Any time for Privacy Drafts? (Tomek and others)
-    7. ** TBD ** 10 minutes for DHCPv6 failover work discussion (Bernie)
+    6. ** TBD ** Privacy Drafts, Tomek, et al - 10 minutes
+    7. ** TBD ** DHCPv6 Failover work discussion, Bernie - 10 minutes
 
     Note: Order of presentations subject to change.
 
-    Last Updated: August 24, 2015
+    Last Updated: September 9, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
