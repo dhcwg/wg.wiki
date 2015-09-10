@@ -15,7 +15,6 @@ WG Session Date & Time: TBD
     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
     2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
        draft-ietf-dhc-rfc3315bis
-       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
     3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
        draft-cui-dhc-dhcpv6-yang
     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
@@ -25,10 +24,12 @@ WG Session Date & Time: TBD
        draft-cui-dhc-dhcpv6-prefix-length-hint-issue
     6. ** TBD ** Privacy Drafts, Tomek, et al - 10 minutes
     7. ** TBD ** DHCPv6 Failover work discussion, Bernie - 10 minutes
+    8. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
+       draft-cui-dhc-dhcpv6-encryption
 
     Note: Order of presentations subject to change.
 
-    Last Updated: September 9, 2015
+    Last Updated: September 10, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -80,6 +81,15 @@ WG Session Date & Time: TBD
 - Time Required: 10 minutes 
 - Purpose of Session: Brief summary of status of DHCPv6 Failover work, what work remains, interest, and who will contribute!
 - Submitted: Bernie
+
+### Authentication and Encryption Mechanism for DHCPv6 - 10 minutes
+
+- Title Of Session: Authentication and Encryption Mechanism for DHCPv6
+- Presenter: Lishan Li
+- Related Drafts: draft-cui-dhc-dhcpv6-encryption-03
+- Time Required: 10min
+- Purpose of Session: We have update the draft according to the saag discussion comments. Some details need to be discussed in DHC WG.
+- Submitted: Lishan Li, lilishan48@126.com
 
 ## DHC WG Status Update
 
