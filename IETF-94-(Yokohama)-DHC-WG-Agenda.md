@@ -6,8 +6,8 @@ WG Session Date & Time: TBD
 
     **DRAFT** DHC WG Agenda for IETF-94 (Yokohama)
 
-    Date: TBD
-    Location: TBD
+    Date: Thursday, November 5, 2015, 15:20-17:20 JST (based on preliminary IETF schedule)
+    Location: Room 302
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/94/materials.html#wg-dhc
@@ -29,7 +29,7 @@ WG Session Date & Time: TBD
 
     Note: Order of presentations subject to change.
 
-    Last Updated: September 10, 2015
+    Last Updated: October 2, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
