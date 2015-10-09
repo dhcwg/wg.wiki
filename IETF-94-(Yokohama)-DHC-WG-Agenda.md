@@ -13,23 +13,25 @@ WG Session Date & Time: TBD
     Presentations materials: https://datatracker.ietf.org/meeting/94/materials.html#wg-dhc
 
     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-    2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
-       draft-ietf-dhc-rfc3315bis
+    2. Privacy Drafts, Tomek, et al - 10 minutes
+       draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy, and
+       draft-ietf-dhc-anonymity-profile
     3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
        draft-cui-dhc-dhcpv6-yang
     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
        draft-gandhewar-dhc-v6-relay-initiated-release
        draft-gandhewar-dhc-relay-initiated-release
-    5. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
-       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-    6. ** TBD ** Privacy Drafts, Tomek, et al - 10 minutes
-    7. ** TBD ** DHCPv6 Failover work discussion, Bernie - 10 minutes
-    8. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
+    5. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
        draft-cui-dhc-dhcpv6-encryption
+    6. ** TBD ** DHCPv6 Failover work discussion, Bernie - 10 minutes
+    7. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
+       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
+    8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+       draft-ietf-dhc-rfc3315bis
 
-    Note: Order of presentations subject to change.
+    Note: Subject to change.
 
-    Last Updated: October 2, 2015
+    Last Updated: October 9, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
