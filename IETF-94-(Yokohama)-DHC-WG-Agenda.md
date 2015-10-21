@@ -12,28 +12,35 @@ WG Session Date & Time: TBD
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/94/materials.html#wg-dhc
 
-    1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-    2. Privacy Drafts, Tomek, et al - 10 minutes
-       draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy, and
-       draft-ietf-dhc-anonymity-profile
-    3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
-       draft-cui-dhc-dhcpv6-yang
-    4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
-       draft-gandhewar-dhc-v6-relay-initiated-release
-       draft-gandhewar-dhc-relay-initiated-release
-    5. Opportunistic Security for DHCPv6, Lishan Li - 10 minutes
-       draft-li-dhc-secure-dhcpv6-deployment
-    6. Authentication and Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
-       draft-cui-dhc-dhcpv6-encryption
-    7. ** TBD ** DHCPv6 Failover work discussion, Bernie - 10 minutes
-    8. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
-       draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-    9. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
-       draft-ietf-dhc-rfc3315bis
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+     2. Privacy Drafts, Tomek Mrugalski, et al - 10 minutes
+        draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy, and
+        draft-ietf-dhc-anonymity-profile
+     3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+        draft-cui-dhc-dhcpv6-yang
+     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
+        draft-gandhewar-dhc-v6-relay-initiated-release
+        draft-gandhewar-dhc-relay-initiated-release
+     5. Moving forward on Secure DHCPv6, Tomek Mrugalski, et al - 10 minutes
+        draft-ietf-dhc-sedhcpv6 
+     6. Opportunistic Security for DHCPv6, Lishan Li - 10 minutes
+        draft-li-dhc-secure-dhcpv6-deployment
+     7. Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
+        draft-cui-dhc-dhcpv6-encryption
+     8. DHCPv6 Failover Update, Bernie Volz - 10 minutes
+        draft-ietf-dhc-dhcpv6-failover-protocol
+     9. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
+        draft-cui-dhc-dhcpv6-prefix-length-hint-issue
+    10. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+        draft-ietf-dhc-rfc3315bis
+
+    If time permits:
+     A. Forcerenew Reconfiguration Extensions for DHCPv4, Luyuan Fang - 10 minutes
+        draft-fang-dhc-dhcpv4-forcerenew-extensions
 
     Note: Subject to change.
 
-    Last Updated: October 12, 2015
+    Last Updated: October 21, 2015
 
 
 ## DHC WG Meeting Agenda REQUESTS
@@ -104,6 +111,13 @@ WG Session Date & Time: TBD
 - Purpose of Session: We will discuss the secure DHCPv6 mechanism deployment problem. We wonder whether the draft is needed for DHC WG or not.
 - Submitted: Lishan Li, lilishan48@126.com
 
+### Forcerenew Reconfiguration Extensions for DHCPv4
+
+- Title of Session: Forcerenew Reconfiguration Extensions for DHCPv4
+- Presenter: Luyuan Fang
+- Related Drafts: draft-fang-dhc-dhcpv4-forcerenew-extensions
+- Time Required: 10 min (if not possible, can take 5 min)
+- Purpose of Session: First presentation, like to get WG feedbacks, the proposal comes from our cloud implementation needs.
 
 ## DHC WG Status Update
 
