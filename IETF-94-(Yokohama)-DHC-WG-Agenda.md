@@ -17,7 +17,7 @@ WG Session Date & Time: TBD
         draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy, and
         draft-ietf-dhc-anonymity-profile
      3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
-        draft-cui-dhc-dhcpv6-yang
+        draft-ietf-dhc-dhcpv6-yang
      4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
         draft-gandhewar-dhc-v6-relay-initiated-release
         draft-gandhewar-dhc-relay-initiated-release
