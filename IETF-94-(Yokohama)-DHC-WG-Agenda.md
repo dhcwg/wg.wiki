@@ -1,7 +1,5 @@
 This is a working page for developing the IETF-94 (Yokohama) DHC WG Agenda & Status Update.
 
-WG Session Date & Time: TBD
-
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     DHC WG Agenda for IETF-94 (Yokohama)
