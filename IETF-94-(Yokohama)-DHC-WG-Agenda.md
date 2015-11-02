@@ -21,17 +21,15 @@ WG Session Date & Time: TBD
      4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
         draft-gandhewar-dhc-v6-relay-initiated-release
         draft-gandhewar-dhc-relay-initiated-release
-     5. Moving forward on Secure DHCPv6, Tomek Mrugalski, et al - 10 minutes
-        draft-ietf-dhc-sedhcpv6 
-     6. Opportunistic Security for DHCPv6, Lishan Li - 10 minutes
+     5. Moving forward with DHCPv6 Security, Tomek Mrugalski, et al - 30 minutes
+        draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
-     7. Encryption Mechanism for DHCPv6, Lishan Li - 10 minutes
         draft-cui-dhc-dhcpv6-encryption
-     8. DHCPv6 Failover Update, Bernie Volz - 10 minutes
+     6. DHCPv6 Failover Update, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-failover-protocol
-     9. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
+     7. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
         draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-    10. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+     8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
         draft-ietf-dhc-rfc3315bis
 
     If time permits:
