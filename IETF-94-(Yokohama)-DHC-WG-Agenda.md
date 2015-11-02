@@ -4,7 +4,7 @@ WG Session Date & Time: TBD
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    **DRAFT** DHC WG Agenda for IETF-94 (Yokohama)
+    DHC WG Agenda for IETF-94 (Yokohama)
 
     Date: Thursday, November 5, 2015, 15:20-17:20 JST
     Location: Room 302
@@ -13,23 +13,20 @@ WG Session Date & Time: TBD
     Presentations materials: https://datatracker.ietf.org/meeting/94/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. Privacy Drafts, Tomek Mrugalski, et al - 10 minutes
-        draft-ietf-dhc-dhcp-privacy, draft-ietf-dhc-dhcpv6-privacy, and
-        draft-ietf-dhc-anonymity-profile
-     3. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+     2. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
-     4. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
+     3. Relay Initiated Release, Sunil M Gandhewar - 15 minutes
         draft-gandhewar-dhc-v6-relay-initiated-release
         draft-gandhewar-dhc-relay-initiated-release
-     5. Moving forward with DHCPv6 Security, Tomek Mrugalski, et al - 30 minutes
-        draft-ietf-dhc-sedhcpv6
+     4. Moving forward on Secure DHCPv6, Tomek Mrugalski, et al - 30 minutes
+        draft-ietf-dhc-sedhcpv6 
         draft-li-dhc-secure-dhcpv6-deployment
         draft-cui-dhc-dhcpv6-encryption
-     6. DHCPv6 Failover Update, Bernie Volz - 10 minutes
+     5. DHCPv6 Failover Update, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-failover-protocol
-     7. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
+     6. DHCPv6 Prefix Length hint issues, Tianxiang Li - 15 minutes
         draft-cui-dhc-dhcpv6-prefix-length-hint-issue
-     8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+     7. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
         draft-ietf-dhc-rfc3315bis
 
     If time permits:
@@ -38,8 +35,7 @@ WG Session Date & Time: TBD
 
     Note: Subject to change.
 
-    Last Updated: October 21, 2015
-
+    Last Updated: November 2, 2015
 
 ## DHC WG Meeting Agenda REQUESTS
 
