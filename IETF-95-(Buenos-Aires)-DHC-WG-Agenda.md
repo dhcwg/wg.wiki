@@ -1,0 +1,78 @@
+This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda & Status Update.
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    ** DRAFT ** DHC WG Agenda for IETF-95 (Buenos Aires)
+
+    Date: **TBD**
+    Location: **TBD**
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: Sheng Jiang
+    Presentations materials: https://datatracker.ietf.org/meeting/95/materials.html#wg-dhc
+
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+     2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+        draft-ietf-dhc-rfc3315bis
+     3. DHCPv6 Failover Update, Bernie Volz (for Kim Kinnear) - 10 minutes
+        draft-ietf-dhc-dhcpv6-failover-protocol
+     4. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
+        draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+
+    Note: Subject to change.
+
+    Last Updated: November 2, 2015
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 5 minutes (keep short!)
+
+### DHCPv6bis Update
+
+### DHCPv6 Failover - 10 minutes - PLACEHOLDER
+
+- Title Of Session: DHCPv6 Failover
+- Presenter: Bernie Volz (for Kim Kinnear)
+- Related Drafts: 
+- Time Required: 10 minutes 
+- Purpose of Session: Brief summary of status of DHCPv6 Failover work, what work remains, interest, and who will contribute!
+- Submitter: Kim Kinnear
+
+We have had two excellent reviews, and I folded the considerable comments into a new draft right before the holidays in December: https://tools.ietf.org/html/draft-ietf-dhc-dhcpv6-failover-protocol-01. At this point, we could use another good technical review (or two). If we don't have any before IETF-95, it would make sense to talk about how to get some.  If we do have some, it would make sense to talk about either on issues raised by the review(s) and/or next steps.
+
+### Manufacturer Usage Description Option, Eliot Lear, 15 minutes
+
+Title:  Manufacturer Usage Description Option
+Presenter: Eliot Lear
+Related Drafts: draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+Time Required: 15 minutes +/-
+Purpose of session: 3 minute overview of MUD, and 12 minutes for discussion and open issues.
+Submitted: Eliot Lear <lear@cisco.com>
+
+
+
+
+
+## DHC WG Status Update
+
+Note: See datatracker!
+
+### New RFCs Published/Pending
+
+Published:
+
+In RFC-Editor Queue: 
+
+Publication Requested:
+
+Pending:
+
+## Working Group Last Calls / Adoptions Completed
+
+
+## Other WG Documents Status
+
+
+## Related Documents
+
+
+## Other Issues
