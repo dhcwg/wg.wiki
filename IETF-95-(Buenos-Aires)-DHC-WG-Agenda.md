@@ -19,6 +19,8 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
         draft-lear-mud-framework, draft-lear-ietf-netmod-mud
      5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
+     6. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
+        draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
 
     Note: Subject to change.
 
@@ -59,7 +61,13 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Purpose of Session: discuss the update, get valuable feedback and move this document forward
 - Submitter: Linhui Sun
 
+### DHCPv6 Prefix Length Hint Issues - 10 min
 
+- Title of session: DHCPv6 Prefix Length Hint Issues
+- Presenter: TBD
+- Related Drafts: draft-ietf-dhc-dhcpv6-prefix-length-hint-issue-00
+- Time Required: 10 min
+- Purpose of Session: Discuss updates since last meeting, see if there are any remaining issues, and see if we can start WGLC.
 
 
 ## DHC WG Status Update
