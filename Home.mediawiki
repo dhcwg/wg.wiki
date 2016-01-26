@@ -13,4 +13,4 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * 92 Dallas [[IETF-92-(Dallas)-DHC-WG-Agenda|agenda]]
 * 93 Prague [[IETF-93-(Prague)-DHC-WG-Agenda|agenda]]
 * 94 Yokohama [[IETF-94-(Yokohama)-DHC-WG-Agenda|agenda]]
-* 95 Buenos-Aries [[IETF-95-(Buenos-Aries)-DHC-WG-Agenda|Buenos-Aries]
+* 95 Buenos-Aries [[IETF-95-(Buenos-Aries)-DHC-WG-Agenda|Buenos-Aries]]
