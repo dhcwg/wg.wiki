@@ -50,7 +50,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Related Drafts: draft-lear-mud-framework, draft-lear-ietf-netmod-mud
 - Time Required: 15 minutes +/-
 - Purpose of session: 3 minute overview of MUD, and 12 minutes for discussion and open issues.
-- Submitter: Eliot Lear <lear@cisco.com>
+- Submitter: Eliot Lear (lear@cisco.com)
 
 ### Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
 
