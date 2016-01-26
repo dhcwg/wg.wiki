@@ -68,6 +68,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Related Drafts: draft-ietf-dhc-dhcpv6-prefix-length-hint-issue-00
 - Time Required: 10 min
 - Purpose of Session: Discuss updates since last meeting, see if there are any remaining issues, and see if we can start WGLC.
+- Submitter: tianxiang li (peter416733@gmail.com)
 
 
 ## DHC WG Status Update
