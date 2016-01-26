@@ -17,10 +17,12 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
         draft-ietf-dhc-dhcpv6-failover-protocol
      4. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
         draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+     5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+        draft-ietf-dhc-dhcpv6-yang
 
     Note: Subject to change.
 
-    Last Updated: November 2, 2015
+    Last Updated: January 26, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -39,15 +41,23 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
 
 We have had two excellent reviews, and I folded the considerable comments into a new draft right before the holidays in December: https://tools.ietf.org/html/draft-ietf-dhc-dhcpv6-failover-protocol-01. At this point, we could use another good technical review (or two). If we don't have any before IETF-95, it would make sense to talk about how to get some.  If we do have some, it would make sense to talk about either on issues raised by the review(s) and/or next steps.
 
-### Manufacturer Usage Description Option, Eliot Lear, 15 minutes
+### Manufacturer Usage Description Option, Eliot Lear - 15 minutes
 
-Title:  Manufacturer Usage Description Option
-Presenter: Eliot Lear
-Related Drafts: draft-lear-mud-framework, draft-lear-ietf-netmod-mud
-Time Required: 15 minutes +/-
-Purpose of session: 3 minute overview of MUD, and 12 minutes for discussion and open issues.
-Submitted: Eliot Lear <lear@cisco.com>
+- Title:  Manufacturer Usage Description Option
+- Presenter: Eliot Lear
+- Related Drafts: draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+- Time Required: 15 minutes +/-
+- Purpose of session: 3 minute overview of MUD, and 12 minutes for discussion and open issues.
+- Submitter: Eliot Lear <lear@cisco.com>
 
+### Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+
+- Title of session: Update of YANG Data Model for DHCPv6 Configuration
+- Presenter: Linhui Sun
+- Related Drafts: draft-ietf-dhc-dhcpv6-yang-01 (we will submit the version 01 in the next several weeks)
+- Time Required: 10 or 15 mins
+- Purpose of Session: discuss the update, get valuable feedback and move this document forward
+- Submitter: Linhui Sun
 
 
 
