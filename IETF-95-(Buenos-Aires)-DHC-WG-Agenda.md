@@ -77,7 +77,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Presenter: TBD (Likely Bernie Volz)
 - Related Drafts: None
 - Time Required: 10 min
-- Purpose of Session: There were several IESG discusses regarding draft-ietf-dhc-access-network-identifier and the security implications of Relay to Server communication, especially with regard to Pervasive Monitoring. As the WG recently developed the privacy drafts which focused primarily on client/server interaction, does the WG want to take on writing a document to review the Relay/Server security implications and how best to mitigate them.
+- Purpose of Session: There were several IESG discusses regarding draft-ietf-dhc-access-network-identifier and the security implications of Relay to Server communication, especially with regard to Pervasive Monitoring. As the WG recently developed the privacy drafts which focused primarily on client/server interaction, does the WG want to take on writing a document to review the Relay/Server security implications and how best to mitigate them. See https://datatracker.ietf.org/doc/draft-ietf-dhc-access-network-identifier/ballot/ for more details.
 - Submitter: Bernie Volz
 
 ## DHC WG Status Update
