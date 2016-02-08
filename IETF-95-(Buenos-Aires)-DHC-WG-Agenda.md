@@ -62,7 +62,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Purpose of Session: discuss the update, get valuable feedback and move this document forward
 - Submitter: Linhui Sun
 
-### DHCPv6 Prefix Length Hint Issues - 10 min
+### DHCPv6 Prefix Length Hint Issues - 10 minutes
 
 - Title of session: DHCPv6 Prefix Length Hint Issues
 - Presenter: TBD
@@ -71,7 +71,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Purpose of Session: Discuss updates since last meeting, see if there are any remaining issues, and see if we can start WGLC.
 - Submitter: tianxiang li (peter416733@gmail.com)
 
-### DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
+### DHCP Relay / Server Communication and Pervasive Monitoring - 10 minutes
 
 - Title of session: DHCP Relay / Server Communication and Pervasive Monitoring
 - Presenter: TBD (Likely Bernie Volz)
