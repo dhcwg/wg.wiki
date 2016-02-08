@@ -21,6 +21,7 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
         draft-ietf-dhc-dhcpv6-yang
      6. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
+     7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
 
     Note: Subject to change.
 
@@ -70,6 +71,14 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Purpose of Session: Discuss updates since last meeting, see if there are any remaining issues, and see if we can start WGLC.
 - Submitter: tianxiang li (peter416733@gmail.com)
 
+### DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
+
+- Title of session: DHCP Relay / Server Communication and Pervasive Monitoring
+- Presenter: TBD (Likely Bernie Volz)
+- Related Drafts: None
+- Time Required: 10 min
+- Purpose of Session: There were several IESG discusses regarding draft-ietf-dhc-access-network-identifier and the security implications of Relay to Server communication, especially with regard to Pervasive Monitoring. As the WG recently developed the privacy drafts which focused primarily on client/server interaction, does the WG want to take on writing a document to review the Relay/Server security implications and how best to mitigate them.
+- Submitter: Bernie Volz
 
 ## DHC WG Status Update
 
