@@ -22,10 +22,13 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
      6. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
      7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
+     8. Secure DHCPv6, Lishan Li - 20 minutes
+        draft-ietf-dhc-sedhcpv6
+        draft-li-dhc-secure-dhcpv6-deployment
 
     Note: Subject to change.
 
-    Last Updated: February 8, 2016
+    Last Updated: February 11, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -79,6 +82,24 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Time Required: 10 min
 - Purpose of Session: There were several IESG discusses regarding draft-ietf-dhc-access-network-identifier and the security implications of Relay to Server communication, especially with regard to Pervasive Monitoring. As the WG recently developed the privacy drafts which focused primarily on client/server interaction, does the WG want to take on writing a document to review the Relay/Server security implications and how best to mitigate them. See https://datatracker.ietf.org/doc/draft-ietf-dhc-access-network-identifier/ballot/ for more details.
 - Submitter: Bernie Volz
+
+### Secure DHCPv6 - 20 minutes
+
+- Title of Session: Secure DHCPv6
+- Presenter: Lishan Li
+- Related Drafts: draft-ietf-dhc-sedhcpv6-10
+- Time Required: 15min
+- Purpose of Session: We will discuss some problems of secure DHCPv6. We wonder whether the draft is ready for WG Last call.
+- Submitted: Lishan Li, lilishan48@126.com
+ 
+- Title of Session: Secure DHCPv6 Deployment
+- Presenter: Lishan Li
+- Related Drafts: draft-li-dhc-secure-dhcpv6-deployment-02
+- Time Required: 10min
+- Purpose of Session: We will discuss the new version of secure DHCPv6 deployment draft and move forward the draft.
+- Submitted: Lishan Li, lilishan48@126.com
+
+Bernie merged into one session covering both drafts. Also, the WG should discuss whether 2 documents are really needed, and if they are what should be in each.
 
 ## DHC WG Status Update
 
