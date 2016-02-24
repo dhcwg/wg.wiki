@@ -11,20 +11,20 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
     Presentations materials: https://datatracker.ietf.org/meeting/95/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
-        draft-ietf-dhc-rfc3315bis
-     3. DHCPv6 Failover Update, Bernie Volz (for Kim Kinnear) - 10 minutes
-        draft-ietf-dhc-dhcpv6-failover-protocol
-     4. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
-        draft-lear-mud-framework, draft-lear-ietf-netmod-mud
-     5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
-        draft-ietf-dhc-dhcpv6-yang
-     6. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
-        draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
-     7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
-     8. Secure DHCPv6, Lishan Li - 20 minutes
+     2. Secure DHCPv6, Lishan Li - 20 minutes
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
+     3. DHCPv6 Failover Update, Bernie Volz (for Kim Kinnear) - 10 minutes
+        draft-ietf-dhc-dhcpv6-failover-protocol
+     4. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
+        draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
+     5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+        draft-ietf-dhc-dhcpv6-yang
+     6. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
+        draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+     7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
+     8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+        draft-ietf-dhc-rfc3315bis
 
     Note: Subject to change.
 
