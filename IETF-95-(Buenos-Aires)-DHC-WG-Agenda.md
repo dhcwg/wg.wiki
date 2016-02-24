@@ -21,14 +21,15 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
      5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
      6. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
-        draft-lear-mud-framework, draft-lear-ietf-netmod-mud
+        draft-lear-mud-framework
+        draft-lear-ietf-netmod-mud
      7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
      8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
         draft-ietf-dhc-rfc3315bis
 
     Note: Subject to change.
 
-    Last Updated: February 11, 2016
+    Last Updated: February 24, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
