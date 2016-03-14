@@ -4,8 +4,8 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
 
     ** DRAFT ** DHC WG Agenda for IETF-95 (Buenos Aires)
 
-    Date: **TBD**
-    Location: **TBD**
+    Date: April 7, 2016 @ 14:00-16:00 (Thursday Afternoon session I)
+    Location: Quebracho B
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/95/materials.html#wg-dhc
@@ -29,7 +29,7 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
 
     Note: Subject to change.
 
-    Last Updated: February 24, 2016
+    Last Updated: March 14, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
