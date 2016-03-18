@@ -55,7 +55,7 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Purpose of session: 3 minute overview of MUD, and 12 minutes for discussion and open issues.
 - Submitter: Eliot Lear (lear@cisco.com)
 
-### Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+### Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes [CANCELLED]
 
 ** Request cancelled - 3/17/2016 by Linhui **
 
