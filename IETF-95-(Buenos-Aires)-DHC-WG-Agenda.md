@@ -18,18 +18,16 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
         draft-ietf-dhc-dhcpv6-failover-protocol
      4. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
-     5. Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
-        draft-ietf-dhc-dhcpv6-yang
-     6. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
+     5. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
         draft-lear-mud-framework
         draft-lear-ietf-netmod-mud
-     7. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
-     8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+     6. DHCP Relay / Server Communication and Pervasive Monitoring, Chairs - 10 minutes
+     7. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
         draft-ietf-dhc-rfc3315bis
 
     Note: Subject to change.
 
-    Last Updated: March 14, 2016
+    Last Updated: March 17, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -58,6 +56,8 @@ We have had two excellent reviews, and I folded the considerable comments into a
 - Submitter: Eliot Lear (lear@cisco.com)
 
 ### Update of YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+
+** Request cancelled - 3/17/2016 by Linhui **
 
 - Title of session: Update of YANG Data Model for DHCPv6 Configuration
 - Presenter: Linhui Sun
