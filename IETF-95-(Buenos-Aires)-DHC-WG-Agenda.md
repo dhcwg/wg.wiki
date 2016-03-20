@@ -11,12 +11,12 @@ This is a working page for developing the IETF-95 (Buenos Aires) DHC WG Agenda &
     Presentations materials: https://datatracker.ietf.org/meeting/95/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. Secure DHCPv6, Lishan Li - 20 minutes
+     2. Secure DHCPv6, Ted Lemon (for Lishan Li) - 20 minutes
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
      3. DHCPv6 Failover Update, Bernie Volz (for Kim Kinnear) - 10 minutes
         draft-ietf-dhc-dhcpv6-failover-protocol
-     4. DHCPv6 Prefix Length Hint Issues, TBD - 10 min
+     4. DHCPv6 Prefix Length Hint Issues, Bernie Volz (for Tianxiang Li) - 10 min
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
      5. Manufacturer Usage Description Option, Eliot Lear - 15 minutes
         draft-lear-mud-framework
