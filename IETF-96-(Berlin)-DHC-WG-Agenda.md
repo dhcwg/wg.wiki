@@ -24,7 +24,7 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
 
 ### WG Status and Administration - 5 minutes (keep short!)
 
-### Security of Messages Exchanged Between Servers and Relay Agents, Bernie Volz - 10 minutes
+#### Security of Messages Exchanged Between Servers and Relay Agents, Bernie Volz - 10 minutes
 
 Session requested by Bernie Volz for draft-volz-dhc-relay-server-security.
 
