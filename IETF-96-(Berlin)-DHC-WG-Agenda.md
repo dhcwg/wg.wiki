@@ -15,10 +15,13 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
         draft-volz-dhc-relay-server-security 
      3. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
         draft-ietf-dhc-rfc3315bis
+     4. Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
+        draft-ietf-dhc-sedhcpv6
+        draft-li-dhc-secure-dhcpv6-deployment
 
-    Note: Subject to change.
+    Note: Subject to change. Currently ordered based on date request received.
 
-    Last Updated: April 27, 2016
+    Last Updated: May 12, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -31,6 +34,16 @@ Session requested by Bernie Volz for draft-volz-dhc-relay-server-security.
 #### DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
 
 Session requeste by Bernie Volz for draft-ietf-dhc-rfc3315bis - hopefully to resolve WGLC issues.
+
+#### Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
+
+- Title of Session: Secure DHCPv6 and Secure DHCPv6 Deployment
+- Presenter: Lishan Li
+- Related Drafts: draft-ietf-dhc-sedhcpv6-12 and draft-li-dhc-secure-dhcpv6-deployment-03
+- Time Required: 20min
+- Purpose of Session: We will discuss some problems of secure DHCPv6 and secure DHCPv6 deployment. We wonder whether secure DHCPv6 is ready for WG Last call. And we also wonder whether secure DHCPv6 deployment is ready for WG adoption.
+
+- Submitted by: Lishan Li, lilishan48@gmail.com
 
 ## DHC WG Status Update
 
