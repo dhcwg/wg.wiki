@@ -18,10 +18,11 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
      4. Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
+     5. Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
-    Last Updated: May 12, 2016
+    Last Updated: June 1, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -44,6 +45,19 @@ Session requeste by Bernie Volz for draft-ietf-dhc-rfc3315bis - hopefully to res
 - Purpose of Session: We will discuss some problems of secure DHCPv6 and secure DHCPv6 deployment. We wonder whether secure DHCPv6 is ready for WG Last call. And we also wonder whether secure DHCPv6 deployment is ready for WG adoption.
 
 - Submitted by: Lishan Li, lilishan48@gmail.com
+
+#### Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
+
+- Title: Next Steps for DHCPv6 failover
+- Presenter: Tomek Mrugalski
+- Related drafts: draft-ietf-dhc-dhcpv6-failover-protocol-01
+- Time Required: 10 mins
+- Purpose of Session: to ask people why there was no response during WGLC and determine what the next steps are.
+
+The question I'd like to ask will be:
+- Do people think this is no longer a problem that needs solving?
+- Should authors continue the work on it or abandon?
+- Is there anything authors could do to make the I-D more review friendly?
 
 ## DHC WG Status Update
 
