@@ -23,7 +23,9 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
      6. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
 
-    Total Time: 120 minutes - Requested Time: 75 minutes = Available: 45 minutes
+    Total Time:      120 minutes (requested slot time)
+    Requested Time:   75 minutes
+    Still Available:  45 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
