@@ -19,10 +19,15 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
      5. Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
+        draft-ietf-dhc-dhcpv6-failover-protocol
+     6. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+        draft-ietf-dhc-dhcpv6-yang
+
+    Total Time: 120 minutes - Requested Time: 75 minutes = Available: 45 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
-    Last Updated: June 1, 2016
+    Last Updated: June 5, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -59,6 +64,12 @@ The question I'd like to ask will be:
 - Should authors continue the work on it or abandon?
 - Is there anything authors could do to make the I-D more review friendly?
 
+#### YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+- Title Of Session: YANG Data Model for DHCPv6 Configuration
+- Presenter: Linhui Sun
+- Related Drafts: draft-ietf-dhc-dhcpv6-yang-02
+- Time Required: 15 mins
+- Purpose of Session: Discuss the update content, share thoughts in implementation (from hackathon) and maybe discuss whether the document is ready for WGLC
 ## DHC WG Status Update
 
 Note: See datatracker!
