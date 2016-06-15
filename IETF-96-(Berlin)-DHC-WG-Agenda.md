@@ -72,6 +72,7 @@ The question I'd like to ask will be:
 - Related Drafts: draft-ietf-dhc-dhcpv6-yang-02
 - Time Required: 15 mins
 - Purpose of Session: Discuss the update content, share thoughts in implementation (from hackathon) and maybe discuss whether the document is ready for WGLC
+
 ## DHC WG Status Update
 
 Note: See datatracker!
