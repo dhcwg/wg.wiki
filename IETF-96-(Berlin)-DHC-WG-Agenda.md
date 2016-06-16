@@ -22,14 +22,16 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
         draft-ietf-dhc-dhcpv6-failover-protocol
      6. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
+     7. DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
+        draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
 
     Total Time:      120 minutes (requested slot time)
-    Requested Time:   75 minutes
-    Still Available:  45 minutes
+    Requested Time:   85 minutes
+    Still Available:  35 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
-    Last Updated: June 5, 2016
+    Last Updated: June 16, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -72,6 +74,17 @@ The question I'd like to ask will be:
 - Related Drafts: draft-ietf-dhc-dhcpv6-yang-02
 - Time Required: 15 mins
 - Purpose of Session: Discuss the update content, share thoughts in implementation (from hackathon) and maybe discuss whether the document is ready for WGLC
+
+### DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
+
+- Title of session: DHCPv6 Prefix Length Hint Issues
+- Presenter: TBD
+- Related Drafts: draft-ietf-dhc-dhcpv6-prefix-length-hint-issue-01
+- Time Required: 10min
+- Purpose of Session: 
+ - discuss some remaining issues
+ - reach concensus on its document type and the use of normative language
+ - see if we can start WGLC
 
 ## DHC WG Status Update
 
