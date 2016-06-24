@@ -27,9 +27,10 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
      8. Generalize Client UDP Port Number of DHCP Relay, Naiming Shen - 10 minutes
         draft-shen-dhc-client-port
 
+
     Total Time:      150 minutes (assigned slot time)
     Requested Time:   95 minutes
-    Still Available:  65 minutes
+    Still Available:  55 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
