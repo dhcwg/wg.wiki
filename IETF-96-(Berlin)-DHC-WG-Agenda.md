@@ -25,9 +25,9 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
      7. DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
 
-    Total Time:      120 minutes (requested slot time)
+    Total Time:      150 minutes (assigned slot time)
     Requested Time:   85 minutes
-    Still Available:  35 minutes
+    Still Available:  65 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
 
