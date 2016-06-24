@@ -24,9 +24,15 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
         draft-ietf-dhc-dhcpv6-yang
      7. DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
+     8. Generalize Client UDP Port Number of DHCP Relay, Naiming Shen - 10 minutes
+        draft-shen-dhc-client-port
+
+Title: Generalize Client UDP Port Number of DHCP Relay
+Time Request: 10 minutes
+
 
     Total Time:      150 minutes (assigned slot time)
-    Requested Time:   85 minutes
+    Requested Time:   95 minutes
     Still Available:  65 minutes
 
     Note: Subject to change. Currently ordered based on date request received.
@@ -85,6 +91,13 @@ The question I'd like to ask will be:
  - discuss some remaining issues
  - reach concensus on its document type and the use of normative language
  - see if we can start WGLC
+
+#### Generalize Client UDP Port Number of DHCP Relay, Naiming Shen - 10 minutes
+
+Title: Generalize Client UDP Port Number of DHCP Relay
+Time Request: 10 minutes
+Draft: draft-shen-dhc-client-port
+Requested by: Naiming Shen, naiming@cisco.com
 
 ## DHC WG Status Update
 
