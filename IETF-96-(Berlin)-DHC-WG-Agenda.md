@@ -4,8 +4,8 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
 
     ** DRAFT ** DHC WG Agenda for IETF-96 (Berlin)
 
-    Date: TBD
-    Location: TBD
+    Date: Wednesday, July 20, 2016, 10:00-12:30	Wednesday Morning session I (CEST)
+    Location: Tiergarten
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: Sheng Jiang
     Presentations materials: https://datatracker.ietf.org/meeting/96/materials.html#wg-dhc
@@ -31,7 +31,7 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
 
     Note: Subject to change. Currently ordered based on date request received.
 
-    Last Updated: June 16, 2016
+    Last Updated: June 24, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
