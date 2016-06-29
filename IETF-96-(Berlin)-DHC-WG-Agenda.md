@@ -11,30 +11,29 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
     Presentations materials: https://datatracker.ietf.org/meeting/96/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. Security of Messages Exchanged Between Servers and Relay Agents, Bernie Volz - 10 minutes
-        draft-volz-dhc-relay-server-security 
-     3. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
-        draft-ietf-dhc-rfc3315bis
-     4. Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
+     2. Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
-     5. Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
+     3. Security of Messages Exchanged Between Servers and Relay Agents, Bernie Volz - 10 minutes
+        draft-volz-dhc-relay-server-security 
+     4. Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
         draft-ietf-dhc-dhcpv6-failover-protocol
-     6. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
+     5. YANG Data Model for DHCPv6 Configuration, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
-     7. DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
+     6. DHCPv6 Prefix Length Hint Issues, TBD - 10 minutes
         draft-ietf-dhc-dhcpv6-prefix-length-hint-issue
-     8. Generalize Client UDP Port Number of DHCP Relay, Naiming Shen - 10 minutes
+     7. Generalize Client UDP Port Number of DHCP Relay, Naiming Shen - 10 minutes
         draft-shen-dhc-client-port
-
+     8. DHCPv6bis update & issues discussion, dhcpv6bis team - 15 minutes
+        draft-ietf-dhc-rfc3315bis
 
     Total Time:      150 minutes (assigned slot time)
     Requested Time:   95 minutes
     Still Available:  55 minutes
 
-    Note: Subject to change. Currently ordered based on date request received.
+    Note: Subject to change.
 
-    Last Updated: June 24, 2016
+    Last Updated: June 29, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
