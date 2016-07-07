@@ -14,7 +14,8 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
      2. Secure DHCPv6 and Secure DHCPv6 Deployment, Lishan Li - 20 minutes
         draft-ietf-dhc-sedhcpv6
         draft-li-dhc-secure-dhcpv6-deployment
-     3. Security of Messages Exchanged Between Servers and Relay Agents, Bernie Volz - 10 minutes
+     3. Security of Messages Exchanged Between Servers and Relay Agents,
+          Bernie Volz & Yogendra Pal - 10 minutes
         draft-volz-dhc-relay-server-security 
      4. Next Steps for DHCPv6 failover, Tomek Mrugalski - 10 minutes
         draft-ietf-dhc-dhcpv6-failover-protocol
@@ -33,7 +34,7 @@ This is a working page for developing the IETF-96 (Berlin) DHC WG Agenda & Statu
 
     Note: Subject to change.
 
-    Last Updated: June 29, 2016
+    Last Updated: July 7, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
