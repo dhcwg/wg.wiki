@@ -11,9 +11,11 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
     Presentations materials: https://datatracker.ietf.org/meeting/97/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+
+
     Note: Subject to change.
 
-    Last Updated: July 7, 2016
+    Last Updated: August 11, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
