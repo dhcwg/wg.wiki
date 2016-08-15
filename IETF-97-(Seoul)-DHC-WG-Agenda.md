@@ -11,16 +11,27 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
     Presentations materials: https://datatracker.ietf.org/meeting/97/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
+     2. DHCPv6bis Open Issues Discussion, TBD - 20 minutes [placeholder if needed]
+        draft-ietf-dhc-rfc3315bis
 
 
     Note: Subject to change.
 
-    Last Updated: August 11, 2016
+    Last Updated: August 15, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
 ### WG Status and Administration - 5 minutes (keep short!)
 
+### DHCPv6bis Open Issues Discussion - 20 minutes
+
+This is a placeholder in case there open issues needing discussion from the WGLC (ending in August).
+
+- Title of Session: DHCPv6bis Open Issues Discussion
+- Presenter: TBD (one or more co-authors)
+- Related Drafts: draft-ietf-dhc-rfc3315bis
+- Time Required: 20 minutes (to be adjusted)
+- Purpose of Session: Discuss open issues raised during WGLC that need higher bandwidth discussion to resolve (i.e., consensus not yet reached on WG mailing list). Goal is to debate issues and determine room consensus, then follow up on mailing list to finalize consensus.
 
 ## DHC WG Status Update
 
