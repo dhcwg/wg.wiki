@@ -18,7 +18,7 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
 
     Note: Subject to change.
 
-    Last Updated: August 15, 2016
+    Last Updated: September 11, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
