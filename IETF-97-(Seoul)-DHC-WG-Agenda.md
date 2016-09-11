@@ -13,7 +13,8 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
      2. DHCPv6bis Open Issues Discussion, TBD - 20 minutes [placeholder if needed]
         draft-ietf-dhc-rfc3315bis
-
+     3. [Tentative] What do about DHCPv4 Forcerenew Extensions, Chairs - 5 minutes
+        draft-ietf-dhc-dhcpv4-forcerenew-extensions
 
     Note: Subject to change.
 
@@ -32,6 +33,16 @@ This is a placeholder in case there open issues needing discussion from the WGLC
 - Related Drafts: draft-ietf-dhc-rfc3315bis
 - Time Required: 20 minutes (to be adjusted)
 - Purpose of Session: Discuss open issues raised during WGLC that need higher bandwidth discussion to resolve (i.e., consensus not yet reached on WG mailing list). Goal is to debate issues and determine room consensus, then follow up on mailing list to finalize consensus.
+
+### What do about DHCPv4 Forcerenew Extensions - 5 minutes
+
+This is a placeholder in case no other request for this document is made and attempts to reach the authors continue to fail. It is to discuss whether there is interest by someone else to take on this document.
+
+- Title of Session: What do about DHCPv4 Forcerenew Extensions
+- Presenter: chairs
+- Related Drafts: draft-ietf-dhc-dhcpv4-forcerenew-extensions
+- Time Required: 5 minutes (to be adjusted)
+- Purpose of Session: Determine if there is interest in this work and find someone to work on it if there is.
 
 ## DHC WG Status Update
 
