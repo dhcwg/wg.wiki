@@ -11,10 +11,12 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
     Presentations materials: https://datatracker.ietf.org/meeting/97/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. DHCPv6bis Open Issues Discussion, TBD - 20 minutes [placeholder if needed]
+     2. [Tentative] DHCPv6bis Open Issues Discussion, TBD - 20 minutes
         draft-ietf-dhc-rfc3315bis
      3. [Tentative] What do about DHCPv4 Forcerenew Extensions, Chairs - 5 minutes
         draft-ietf-dhc-dhcpv4-forcerenew-extensions
+     4. [Tentative] Resurrect draft-ietf-dhc-dhcpv6-agentopt-delegate? TBD - 10 minutes
+        draft-ietf-dhc-dhcpv6-agentopt-delegate
 
     Note: Subject to change.
 
@@ -43,6 +45,16 @@ This is a placeholder in case no other request for this document is made and att
 - Related Drafts: draft-ietf-dhc-dhcpv4-forcerenew-extensions
 - Time Required: 5 minutes (to be adjusted)
 - Purpose of Session: Determine if there is interest in this work and find someone to work on it if there is.
+
+### Resurrect draft-ietf-dhc-dhcpv6-agentopt-delegate? TBD - 10 minutes
+
+This is a placeholder as Bernie (and Fred Templin) have raised issue with sedhcpv6 and relay-agent snooping. Resurrecting this work may be one possible solution for how relay agents can gleam the information they currently obtain view snooping when client/server communication is encrypted. (Other possibilities, such as making use of Active Leasequery could also be discussed.)
+
+- Title of Session: Resurrect draft-ief-dhc-dhcpv6-agentopt-delegate?
+- Presenter: TBD
+- Related Drafts: draft-ietf-dhc-dhcpv6-agentopt-delegate
+- Time Required: 10 minutes (to be adjusted)
+- Purpose of Session: Determine if there is interest in this issue, discuss this and other possible solutions, and find someone to work on it if there is.
 
 ## DHC WG Status Update
 
