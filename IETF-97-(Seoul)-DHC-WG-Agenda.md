@@ -17,10 +17,12 @@ This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status
         draft-ietf-dhc-dhcpv4-forcerenew-extensions
      4. [Tentative] Resurrect draft-ietf-dhc-dhcpv6-agentopt-delegate? TBD - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
+     5. lw4over6-dynamic-provisioning, Ian Farrer - 10 minutes
+        draft-fsc-softwire-dhcp4o6-saddr-opt
 
-    Note: Subject to change.
+    Note: Subject to change (currently in request order).
 
-    Last Updated: September 11, 2016
+    Last Updated: September 14, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -55,6 +57,13 @@ This is a placeholder as Bernie (and Fred Templin) have raised issue with sedhcp
 - Related Drafts: draft-ietf-dhc-dhcpv6-agentopt-delegate
 - Time Required: 10 minutes (to be adjusted)
 - Purpose of Session: Determine if there is interest in this issue, discuss this and other possible solutions, and find someone to work on it if there is.
+
+### lw4over6-dynamic-provisioning, Ian Farrer - 10 minutes
+
+- Presenter: Ian Farrer
+- Related Drafts: draft-fsc-softwire-dhcp4o6-saddr-opt-05
+- Time Required: 10 mins
+- Purpose of Session: This draft has been in Softwire as a non-WG item for some time, but as it’s contents specifies DHCPv4o6 client/server functional extensions, it may be better suited to be worked on by the DHC workgroup. The aim of the presentation is to find out if DHC is willing to take on the draft.
 
 ## DHC WG Status Update
 
