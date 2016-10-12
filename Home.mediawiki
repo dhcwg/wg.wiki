@@ -15,3 +15,4 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * 94 Yokohama [[IETF-94-(Yokohama)-DHC-WG-Agenda|agenda]]
 * 95 Buenos-Aires [[IETF-95-(Buenos-Aires)-DHC-WG-Agenda|agenda]]
 * 96 Berlin [[IETF-96-(Berlin)-DHC-WG-Agenda|agenda]]
+* 97 Seoul [[IETF-97-(Seoul)-DHC-WG-Agenda|agenda]]
