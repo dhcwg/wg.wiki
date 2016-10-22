@@ -1,28 +1,28 @@
-This is a working page for developing the IETF-97 (seoul) DHC WG Agenda & Status Update.
+This is a working page for developing the IETF-97 (Seoul) DHC WG Agenda & Status Update.
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    ** DRAFT ** DHC WG Agenda for IETF-96 (Berlin)
+    ** DRAFT ** DHC WG Agenda for IETF-97 (Seoul, South Korea)
 
-    Date: 
-    Location: 
+    Date: Friday, November 18, 2016, Afternoon Session I, 1150-1320
+    Location: Park Ballroom 2
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: 
     Presentations materials: https://datatracker.ietf.org/meeting/97/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. [Tentative] DHCPv6bis Open Issues Discussion, TBD - 10 minutes
+     2. DHCPv6bis Open Issues Discussion, TBD - 10 minutes
         draft-ietf-dhc-rfc3315bis
-     3. [Tentative] What do about DHCPv4 Forcerenew Extensions, Chairs - 5 minutes
+     3. What do about DHCPv4 Forcerenew Extensions, Chairs - 5 minutes
         draft-ietf-dhc-dhcpv4-forcerenew-extensions
-     4. [Tentative] Resurrect draft-ietf-dhc-dhcpv6-agentopt-delegate? TBD - 10 minutes
+     4. Resurrect draft-ietf-dhc-dhcpv6-agentopt-delegate - Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
      5. lw4over6-dynamic-provisioning, Ian Farrer - 10 minutes
         draft-fsc-softwire-dhcp4o6-saddr-opt
 
     Note: Subject to change (currently in request order).
 
-    Last Updated: September 14, 2016
+    Last Updated: October 21, 2016
 
 ## DHC WG Meeting Agenda REQUESTS
 
