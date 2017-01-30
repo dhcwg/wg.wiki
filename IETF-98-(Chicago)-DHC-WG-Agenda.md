@@ -13,7 +13,9 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
      2. DHCPv6bis Open Issues Discussion, TBD - 10 minutes
         draft-ietf-dhc-rfc3315bis
-     3. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
+     3. DHCPv6 YANG Model Update, Linhui Sun - 15 minutes
+        draft-ietf-dhc-dhcpv6-yang-04
+     4. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
         draft-ypal-sfc-dhcp-option-for-nsh-for-sfp
 
     Note: Subject to change (currently in request order).
@@ -41,6 +43,14 @@ This is a placeholder in case there open issues needing discussion from the WGLC
 - Related Drafts: draft-ypal-sfc-dhcp-option-for-nsh-for-sfp
 - Time Required: 10 mins
 - Purpose of Session: Experimental thought behind NSH and DHCP option.
+
+### DHCPv6 YANG Model Update - 15 minutes
+
+- Title Of Session: DHCPv6 YANG Model Update
+- Presenter: Linhui Sun
+- Related Drafts: draft-ietf-dhc-dhcpv6-yang-04
+- Time Required: 15 mins
+- Purpose of Session: Discuss the pending issues and find out how to move forward
 
 ## DHC WG Status Update
 
