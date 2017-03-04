@@ -11,7 +11,7 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
     Presentations materials: https://datatracker.ietf.org/meeting/98/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. DHCPv6bis Open Issues Discussion, TBD - 10 minutes
+     2. DHCPv6bis Open Issues Discussion, TBD - 10 minutes [LIKELY NOT NEEDED]
         draft-ietf-dhc-rfc3315bis
      3. DHCPv6 YANG Model Update, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
