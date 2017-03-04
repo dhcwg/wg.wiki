@@ -4,8 +4,8 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
 
     ** DRAFT ** DHC WG Agenda for IETF-98 (Chicago, IL USA)
 
-    Date: Thursday, March 30, 2017, 17:40-18:40 CDT (PRELIMINARY)
-    Location: Zurich B
+    Date: Thursday, March 30, 2017, 17:40-18:40 CDT
+    Location: Montreux 3
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/98/materials.html#wg-dhc
@@ -22,7 +22,7 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
 
     Note: Subject to change (currently in request order).
 
-    Last Updated: February 8, 2017
+    Last Updated: March 3, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
