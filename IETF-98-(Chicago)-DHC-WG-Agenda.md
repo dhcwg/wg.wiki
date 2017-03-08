@@ -16,9 +16,9 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
      3. Discussion of seDHCPv6 and RAAN - Chairs - 10 minutes
         draft-ietf-dhc-sedhcpv6 (discussion of WGLC issues)
         draft-ietf-dhc-dhcpv6-agentopt-delegate (resume work on this document?)
-     3. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
+     4. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
         draft-ypal-sfc-dhcp-option-for-nsh-for-sfp
-     4. DHCP v4 YANG update, Chin Chen - 10 minutes [REQUESTED]
+     5. DHCP v4 YANG update, Chin Chen - 10 minutes [REQUESTED]
         draft-liu-dhc-dhcp-yang-model
 
     Note: Subject to change (currently in request order).
