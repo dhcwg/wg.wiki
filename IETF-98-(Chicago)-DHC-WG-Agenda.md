@@ -10,25 +10,26 @@ This is a working page for developing the IETF-98 (Chicago) DHC WG Agenda & Stat
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/98/materials.html#wg-dhc
 
-     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 5 minutes
-     2. DHCPv6bis Open Issues Discussion, TBD - 10 minutes [LIKELY NOT NEEDED]
-        draft-ietf-dhc-rfc3315bis
-     3. DHCPv6 YANG Model Update, Linhui Sun - 15 minutes
+     1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
+     2. DHCPv6 YANG Model Update, Linhui Sun - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
-     4. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
+     3. Discussion of seDHCPv6 and RAAN - Chairs - 10 minutes
+        draft-ietf-dhc-sedhcpv6 (discussion of WGLC issues)
+        draft-ietf-dhc-dhcpv6-agentopt-delegate (resume work on this document?)
+     3. DHCP option for NSH in SFP, Yogendra Pal & VenkataSubba Rao Gorrepati - 10 minutes
         draft-ypal-sfc-dhcp-option-for-nsh-for-sfp
-     5. DHCP v4 YANG update, Chin Chen - 10 minutes [REQUESTED]
+     4. DHCP v4 YANG update, Chin Chen - 10 minutes [REQUESTED]
         draft-liu-dhc-dhcp-yang-model
 
     Note: Subject to change (currently in request order).
 
-    Last Updated: March 3, 2017
+    Last Updated: March 8, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
 ### WG Status and Administration - 5 minutes (keep short!)
 
-### DHCPv6bis Open Issues Discussion - 10 minutes
+### DHCPv6bis Open Issues Discussion - 10 minutes - CANCELED (no issues to discuss)
 
 This is a placeholder in case there open issues needing discussion from the WGLC (ended August 2016 with ~300 issues raised).
 
