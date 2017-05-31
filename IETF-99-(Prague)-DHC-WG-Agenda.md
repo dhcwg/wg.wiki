@@ -11,7 +11,11 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
     Presentations materials: https://datatracker.ietf.org/meeting/99/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
-
+     2. DHCPv6bis WGLC Issues Discussion, co-chairs - 10 minutes (may not be needed)
+        draft-ietf-dhc-rfc3315bis
+     3. Dibbler deployment, John Brzozowski - 10 minutes (being confirmed)
+     4. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
+        draft-ietf-dhc-dhcpv6-agentopt-delegate
 
     Note: Subject to change (currently in request order).
 
@@ -31,12 +35,23 @@ This is a placeholder in case there open issues needing discussion from the WGLC
 - Time Required: 10 minutes (to be adjusted)
 - Purpose of Session: Discuss open issues raised during WGLC (May 2017) that need higher bandwidth discussion to resolve (i.e., consensus not yet reached on WG mailing list). Goal is to debate issues and determine room consensus, then follow up on mailing list to finalize consensus.
 
-### Dibbler Client Deployment, John Brzozowski, 15 minutes
+### Dibbler Client Deployment, John Brzozowski, 15 minutes **TENTATIVE**
 
 From John to Tomek (4 April 2017):
 
 "As we discussed during IETF let me know if you want me to share some of our dibbler deployment details during the next dhcwg meeting."
 
+Tomek confirming whether John will present.
+
+### RAAN Options, Bernie Volz - 10 minutes
+
+- Title of Session: DHCPv6 Relay Agent Assignment Notification (RAAN) Option
+- Presenter: Bernie Volz
+- Related Drafts: draft-ietf-dhc-dhcpv6-agentopt-delegate
+- Time Required: 10 minutes
+- Purpose of Session: Describe the option, why it is (now) needed, and solicit comments about any outstanding issues. work on this option started in 2006 and was abandoned in 2009, so why is it needed now? This presentation will educate those not originally involved as to what this document attempts to accomplish and why it is needed "now".
+
+Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to progression of that work.
 
 ## DHC WG Status Update
 
