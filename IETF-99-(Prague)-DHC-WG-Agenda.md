@@ -16,6 +16,8 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
      3. Dibbler deployment, John Brzozowski - 10 minutes (being confirmed)
      4. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
+     5. LWM2M options, Srinivasa Rao Nalluri (?) - 10 minutes (?)
+        draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
 
     Note: Subject to change (currently in request order).
 
@@ -52,6 +54,15 @@ Tomek confirming whether John will present.
 - Purpose of Session: Describe the option, why it is (now) needed, and solicit comments about any outstanding issues. work on this option started in 2006 and was abandoned in 2009, so why is it needed now? This presentation will educate those not originally involved as to what this document attempts to accomplish and why it is needed "now".
 
 Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to progression of that work.
+
+### LWM2M options
+ - Title of Session: TBD
+ - Presenter: Srinivasa Rao Nalluri
+ - Related drafts: draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
+ - Time Required: ? (assumed 10 minutes)
+ - Purpose of Session: ...
+
+Note: requested by Srinivasa by mail on Jun 7th.
 
 ## DHC WG Status Update
 
