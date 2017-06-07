@@ -17,4 +17,4 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * 96 Berlin [[IETF-96-(Berlin)-DHC-WG-Agenda|agenda]]
 * 97 Seoul [[IETF-97-(Seoul)-DHC-WG-Agenda|agenda]]
 * 98 Chicago [[IETF-98-(Chicago)-DHC-WG-Agenda|agenda]]
-* 99 Prague [[IETF-99-(Prague)-DHC-WG-Agenda]]
+* 99 Prague [[IETF-99-(Prague)-DHC-WG-Agenda|agenda]]
