@@ -4,8 +4,8 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
 
     ** DRAFT ** DHC WG Agenda for IETF-99 (Prague)
 
-    Date: <TBD>
-    Location: <TBD>
+    Date: Wednesday, July 19, 2017, 13:30-15:00 (CEST)
+    Location: Athens/Barcelona
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/99/materials.html#wg-dhc
