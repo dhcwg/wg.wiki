@@ -56,13 +56,11 @@ Tomek confirming whether John will present.
 Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to progression of that work.
 
 ### LWM2M options
- - Title of Session: TBD
- - Presenter: Srinivasa Rao Nalluri
- - Related drafts: draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
- - Time Required: ? (assumed 10 minutes)
- - Purpose of Session: ...
-
-Note: requested by Srinivasa by mail on Jun 7th.
+- Title of Session: DHCP/DHCPv6 options for LWM2M bootstrapping 
+- Presenter: Srinivasa Rao Nalluri
+- Related Drafts: draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
+- Time Required: 10 min
+- Purpose of Session: To introduce draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options to IETF DHC working group, to request for adaptation and discuss further actions
 
 ## DHC WG Status Update
 
