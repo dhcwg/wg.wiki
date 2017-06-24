@@ -15,7 +15,7 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
         draft-ietf-dhc-rfc3315bis
      3. Dibbler deployment, John Brzozowski - 10 minutes (being confirmed)
      4. Secure DHCPv6 - yet another reboot needed?, co-chairs - 10 minutes
-        draft-ietf-dhc-sedhcpv6-21 
+        draft-ietf-dhc-sedhcpv6
      5. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
      6. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
