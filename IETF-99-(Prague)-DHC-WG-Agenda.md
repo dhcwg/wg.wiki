@@ -13,7 +13,7 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
      2. DHCPv6bis WGLC Issues Discussion, co-chairs - 10 minutes (may not be needed)
         draft-ietf-dhc-rfc3315bis
-     3. Dibbler deployment, John Brzozowski - 10 minutes (being confirmed)
+     3. Dibbler deployment, John Brzozowski - 15 minutes
      4. Secure DHCPv6 - yet another reboot needed?, co-chairs - 10 minutes
         draft-ietf-dhc-sedhcpv6
      5. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
@@ -23,7 +23,7 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
 
     Note: Subject to change (currently in request order).
 
-    Last Updated: June 24, 2017
+    Last Updated: June 26, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -45,7 +45,7 @@ From John to Tomek (4 April 2017):
 
 "As we discussed during IETF let me know if you want me to share some of our dibbler deployment details during the next dhcwg meeting."
 
-Tomek confirming whether John will present.
+Tomek confirming whether John will present. John confirmed on 6/26 and said 10 min, 15 min max; so using 15 min.
 
 ### RAAN Options, Bernie Volz - 10 minutes
 
