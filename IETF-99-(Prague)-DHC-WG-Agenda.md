@@ -13,7 +13,7 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
      2. DHCPv6bis WGLC Issues Discussion, co-chairs - 10 minutes (may not be needed)
         draft-ietf-dhc-rfc3315bis
-     3. Dibbler deployment, John Brzozowski - 15 minutes
+     3. DHCPv6 deployment at Comcast, John Brzozowski - 15 minutes
      4. Secure DHCPv6 - yet another reboot needed?, co-chairs - 10 minutes
         draft-ietf-dhc-sedhcpv6
      5. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
@@ -39,7 +39,7 @@ This is a placeholder in case there open issues needing discussion from the WGLC
 - Time Required: 10 minutes (to be adjusted)
 - Purpose of Session: Discuss open issues raised during WGLC (May 2017) that need higher bandwidth discussion to resolve (i.e., consensus not yet reached on WG mailing list). Goal is to debate issues and determine room consensus, then follow up on mailing list to finalize consensus.
 
-### Dibbler Client Deployment, John Brzozowski, 15 minutes **TENTATIVE**
+### DHCPv6 deployment at Comcast, John Brzozowski, 15 minutes **TENTATIVE**
 
 From John to Tomek (4 April 2017):
 
