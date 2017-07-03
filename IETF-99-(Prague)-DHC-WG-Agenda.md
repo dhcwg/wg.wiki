@@ -11,20 +11,20 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
     Presentations materials: https://datatracker.ietf.org/meeting/99/materials.html#wg-dhc
 
      1. Co-Chairs - Administrativia (Agenda Bashing, WG Status, ...) - 10 minutes
-     2. DHCPv6bis WGLC Issues Discussion, co-chairs - 10 minutes (may not be needed)
-        draft-ietf-dhc-rfc3315bis
-     3. DHCPv6 deployment at Comcast, John Brzozowski - 15 minutes
-     4. Secure DHCPv6 - yet another reboot needed?, co-chairs - 10 minutes
+     2. DHCPv6 deployment at Comcast, John Brzozowski - 15 minutes
+     3. Secure DHCPv6 - yet another reboot needed?, co-chairs - 10 minutes
         draft-ietf-dhc-sedhcpv6
-     5. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
+     4. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
-     6. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
+     5. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
         draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options, Danny Moses - 15 minutes
-     7. OnDemand Extensions to DHCPv6 for IP Session Continuity Requests
+     6. OnDemand Extensions to DHCPv6 for IP Session Continuity Requests
         draft-moses-dmm-dhcp-ondemand-mobility, draft-ietf-dmm-ondemand-mobility,
         draft-feng-dmm-ra-prefixtype 
 
     Note: Subject to change (currently in request order).
+
+    Session length: 90 minutes; current requests: 70 minutes
 
     Last Updated: July 3, 2017
 
@@ -33,6 +33,8 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
 ### WG Status and Administration - 5 minutes (keep short!)
 
 ### DHCPv6bis Open Issues Discussion - 10 minutes (may not be needed as no current issues to discuss)
+
+7/3/2017 - as -09 was published which addresses open issues found during WGLC of 08, there are no issues to discuss. Therefore, removed from agenda.
 
 This is a placeholder in case there open issues needing discussion from the WGLC (ended May 2017).
 
@@ -58,7 +60,7 @@ Tomek confirming whether John will present. John confirmed on 6/26 and said 10 m
 - Time Required: 10 minutes
 - Purpose of Session: Describe the option, why it is (now) needed, and solicit comments about any outstanding issues. work on this option started in 2006 and was abandoned in 2009, so why is it needed now? This presentation will educate those not originally involved as to what this document attempts to accomplish and why it is needed "now".
 
-Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to progression of that work.
+Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to progression of that work. As seDHCPv6 seems to be "stuck" at present time, this session may be deferred.
 
 ### LWM2M options
 - Title of Session: DHCP/DHCPv6 options for LWM2M bootstrapping 
