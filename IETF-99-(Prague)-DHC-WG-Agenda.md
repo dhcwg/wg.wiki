@@ -19,11 +19,14 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
      5. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
      6. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
-        draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
+        draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options, Danny Moses - 15 minutes
+     7. OnDemand Extensions to DHCPv6 for IP Session Continuity Requests
+        draft-moses-dmm-dhcp-ondemand-mobility, draft-ietf-dmm-ondemand-mobility,
+        draft-feng-dmm-ra-prefixtype 
 
     Note: Subject to change (currently in request order).
 
-    Last Updated: June 26, 2017
+    Last Updated: July 3, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -63,6 +66,15 @@ Note: This draft is necessitated by draft-ietf-dhc-sedhcpv6 and will be tied to 
 - Related Drafts: draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
 - Time Required: 10 min
 - Purpose of Session: To introduce draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options to IETF DHC working group, to request for adaptation and discuss further actions
+
+### OnDemand Extensions to DHCPv6 for IP session continuity requests
+
+- Title Of Session: OnDemand Extensions to DHCPv6 for IP session continuity requests
+- Related Drafts: draft-moses-dmm-dhcp-ondemand-mobility-06 , draft-ietf-dmm-ondemand-mobility-11 , draft-feng-dmm-ra-prefixtype-00 
+- Time Required: 15 minutes
+- Purpose of Session: Seek dhc approval
+
+Requested by Moses, Danny <danny.moses@intel.com>.
 
 ## DHC WG Status Update
 
