@@ -26,7 +26,7 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
 
     Session length: 90 minutes; current requests: 70 minutes
 
-    Last Updated: July 3, 2017
+    Last Updated: July 12, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
