@@ -17,8 +17,8 @@ This is a working page for developing the IETF-99 (Prague) DHC WG Agenda & Statu
      4. DHCPv6 Relay Agent Assignment Notification (RAAN) Option, Bernie Volz - 10 minutes
         draft-ietf-dhc-dhcpv6-agentopt-delegate
      5. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim (remote) - 10 minutes
-        draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options, Danny Moses - 15 minutes
-     6. OnDemand Extensions to DHCPv6 for IP Session Continuity Requests
+        draft-nalluri-dhc-dhcpv6-lwm2m-bootstrap-options
+     6. OnDemand Extensions to DHCPv6 for IP Session Continuity Requests, Danny Moses - 15 minutes
         draft-moses-dmm-dhcp-ondemand-mobility, draft-ietf-dmm-ondemand-mobility,
         draft-feng-dmm-ra-prefixtype 
 
