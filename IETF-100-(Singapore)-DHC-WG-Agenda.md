@@ -1,0 +1,101 @@
+This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & Status Update.
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    ** DRAFT ** DHC WG Agenda for IETF-100 (Singapore)
+
+    Date: TBD
+    Location: TBD
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: <open - contact chairs if interested>
+    Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
+
+     1. Administrativia (Agenda Bashing, WG Status, ...), Co-Chairs - 10 minutes
+     2. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
+        draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
+     3. Future of DHC WG - recharter?, Co-Chairs - 15 minutes
+
+    Note: Subject to change (currently in request order).
+
+    Session length: TBD
+
+    Last Updated: August 31, 2017
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 5 minutes (keep short!)
+
+### LWM2M options
+- Title of Session: DHCP/DHCPv6 options for LWM2M bootstrapping 
+- Presenter: Srinivasa Rao Nalluri
+- Related Drafts: draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
+- Time Required: 10 min
+- Purpose of Session: To advance the draft
+
+### Future of DHC WG, recharter?
+
+We are close to finishing much of the work on our charter.
+
+Remaining items are to advance RFC 3315 Bis; which would likely occur 6 months or more after bis document is published. And, a few documents currently being worked on. Perhaps other items, such as the Yang model (which seems to have died).
+
+RFC 2418 (BCP 25) says in section 4. Working Group Termination:
+
+"Working groups are typically chartered to accomplish a specific task or tasks.  After the tasks are complete, the group will be disbanded. However, if a WG produces a Proposed or Draft Standard, the WG will frequently become dormant rather than disband (i.e., the WG will no longer conduct formal activities, but the mailing list will remain available to review the work as it moves to Draft Standard and Standard status.)"
+
+A very crude rechartering draft might be:
+
+The Dynamic Host Configuration working group (DHC WG) has developed DHCP
+for automated allocation, configuration and management of IP addresses
+and TCP/IP protocol stack parameters. DHCPv4 is currently a Draft
+Standard and is documented in RFC 2131 and RFC 2132. DHCPv6 is currently
+a Proposed Standard and is being updated by draft-ietf-dhc-rfc3315bis.
+
+The DHC WG is responsible for defining DHCP protocol extensions.
+Definitions of new DHCP options that are delivered using standard
+mechanisms with documented semantics are not considered a protocol
+extension and thus are outside of scope for the DHC WG. Such options
+should be defined within their respective WGs and reviewed by DHCP
+experts in the Internet Area Directorate. However, if such options 
+require protocol extensions or new semantics, the protocol extension
+work must be done in the DHC WG.
+
+The DHC WG has the following main objectives:
+
+1. Issue updated version of the DHCPv6 base specification (finish
+draft-ietf-dhc-rfc3315bis), and after an appropriate interval after
+publication as an RFC advance the to full standard.
+
+2. Develop documents that help explain operational considerations for
+the wider community if and as needed.
+
+3. Assist other WGs and independent submissions in defining options (that
+should follow RFC 7227 guidelines) and to assure DHCP operational
+considerations are properly documented.
+
+4. Additional topics may only be added with approval from the responsible
+Area Director or by re-chartering.
+
+## DHC WG Status Update
+
+Note: See datatracker!
+
+### New RFCs Published/Pending
+
+Published:
+
+In RFC-Editor Queue: 
+
+Publication Requested:
+
+Pending:
+
+## Working Group Last Calls / Adoptions Completed
+
+
+## Other WG Documents Status
+
+
+## Related Documents
+
+
+## Other Issues
