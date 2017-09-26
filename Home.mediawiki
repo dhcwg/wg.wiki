@@ -18,3 +18,4 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * 97 Seoul [[IETF-97-(Seoul)-DHC-WG-Agenda|agenda]]
 * 98 Chicago [[IETF-98-(Chicago)-DHC-WG-Agenda|agenda]]
 * 99 Prague [[IETF-99-(Prague)-DHC-WG-Agenda|agenda]]
+* 100 Singapore [[IETF-100-(Singapore)-DHC-WG-Agenda|agenda]]
