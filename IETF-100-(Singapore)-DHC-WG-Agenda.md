@@ -10,16 +10,18 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
 
-     1. Administrativia (Agenda Bashing, WG Status, ...), Co-Chairs - 10 minutes
+     1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
         draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
-     3. Future of DHC WG - recharter?, Co-Chairs - 15 minutes
+     3. DHCPv6 Yang Model, Chairs or co-authors - 15 minutes
+        draft-ietf-dhc-dhcpv6-yang
+     4. Future of DHC WG - recharter?, Chairs - 15 minutes
 
     Note: Subject to change (currently in request order).
 
     Session length: TBD
 
-    Last Updated: August 31, 2017
+    Last Updated: September 26, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -31,6 +33,12 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
 - Related Drafts: draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
 - Time Required: 10 min
 - Purpose of Session: To advance the draft
+
+### DHCPv6 Yang Model
+
+The current draft (as of 9/26/2017) expired and nothing happened after the questions about how best to represent options received some feedback from Yang doctors. The question to the co-authors is whether they still have interest in the work. The question to the WG is whether the WG still has interest in this work; and if so how is willing to work on it (either in place of or in addition to one or more of the existing co-authors).
+
+Added by Bernie Volz.
 
 ### Future of DHC WG, recharter?
 
