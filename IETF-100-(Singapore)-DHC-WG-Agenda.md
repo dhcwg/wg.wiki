@@ -40,6 +40,13 @@ Note: There are IPR claims - see https://datatracker.ietf.org/ipr/search/?submit
 
 The current draft (as of 9/26/2017) expired and nothing happened after the questions about how best to represent options received some feedback from Yang doctors. The question to the co-authors is whether they still have interest in the work. The question to the WG is whether the WG still has interest in this work; and if so how is willing to work on it (either in place of or in addition to one or more of the existing co-authors).
 
+Topics to be reviewed:
+
+- Discuss level of interest
+- If interest:
+-- Discuss document authors (add or delete)
+-- Discuss open issues needing work
+
 Added by Bernie Volz.
 
 ### Future of DHC WG, recharter?
