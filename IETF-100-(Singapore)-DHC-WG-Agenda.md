@@ -42,10 +42,10 @@ The current draft (as of 9/26/2017) expired and nothing happened after the quest
 
 Topics to be reviewed:
 
-- Discuss level of interest
-- If interest:
--- Discuss document authors (add or delete)
--- Discuss open issues needing work
+* Discuss level of interest
+* If interest:
+* * Discuss document authors (add or delete)
+* * Discuss open issues needing work
 
 Added by Bernie Volz.
 
