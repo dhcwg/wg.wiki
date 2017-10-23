@@ -5,7 +5,7 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
     ** DRAFT ** DHC WG Agenda for IETF-100 (Singapore)
 
     Date: Thursday, November 16, 2017, 18:10-19:10 (UT + 8), Afternoon session III
-    Location: Sophia
+    Location: Collyer
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
@@ -21,7 +21,7 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
 
     Session length: 60 minutes
 
-    Last Updated: October 16, 2017
+    Last Updated: October 23, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
