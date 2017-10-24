@@ -16,12 +16,14 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
      3. DHCPv6 Yang Model, Chairs or co-authors - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
      4. Future of DHC WG - recharter?, Chairs - 15 minutes
+     5. DHCPv6 options for MQTT client configuration, Srinivasa Rao Nallurim - 10 minutes
+        draft-nalluri-dhc-dhcpv6-mqtt-config-options
 
     Note: Subject to change (currently in request order).
 
     Session length: 60 minutes
 
-    Last Updated: October 23, 2017
+    Last Updated: October 24, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -91,6 +93,13 @@ considerations are properly documented.
 
 4. Additional topics may only be added with approval from the responsible
 Area Director or by re-chartering.
+
+### DHCPv6 options for MQTT client configuration
+- Title of Session: DHCPv6 options for MQTT client configuration 
+- Presenter: Srinivasa Rao Nalluri
+- Related Drafts: draft-nalluri-dhc-dhcpv6-mqtt-config-options-00
+- Time Required: 15 min
+- Purpose of Session: To introduce the draft to the DHC WG
 
 ## DHC WG Status Update
 
