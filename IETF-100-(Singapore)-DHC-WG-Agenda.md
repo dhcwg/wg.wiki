@@ -11,19 +11,19 @@ This is a working page for developing the IETF-100 (Singapore) DHC WG Agenda & S
     Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-     2. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
-        draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
+     2. Future of DHC WG - recharter?, Chairs - 15 minutes
      3. DHCPv6 Yang Model, Chairs or co-authors - 15 minutes
         draft-ietf-dhc-dhcpv6-yang
-     4. Future of DHC WG - recharter?, Chairs - 15 minutes
+     4. DHCP/DHCPv6 options for LWM2M bootstrapping, Srinivasa Rao Nallurim - 10 minutes
+        draft-ietf-dhc-dhcpv6-lwm2m-bootstrap-options
      5. DHCPv6 options for MQTT client configuration, Srinivasa Rao Nallurim - 10 minutes
         draft-nalluri-dhc-dhcpv6-mqtt-config-options
 
-    Note: Subject to change (currently in request order).
+    Note: Subject to change.
 
     Session length: 60 minutes
 
-    Last Updated: October 24, 2017
+    Last Updated: November 1, 2017
 
 ## DHC WG Meeting Agenda REQUESTS
 
