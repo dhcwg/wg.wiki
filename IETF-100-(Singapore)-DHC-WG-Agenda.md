@@ -63,36 +63,39 @@ RFC 2418 (BCP 25) says in section 4. Working Group Termination:
 
 A very crude rechartering draft might be:
 
-The Dynamic Host Configuration working group (DHC WG) has developed DHCP
-for automated allocation, configuration and management of IP addresses
-and TCP/IP protocol stack parameters. DHCPv4 is currently a Draft
-Standard and is documented in RFC 2131 and RFC 2132. DHCPv6 is currently
-a Proposed Standard and is being updated by draft-ietf-dhc-rfc3315bis.
+  The Dynamic Host Configuration Working Group (DHC WG) has developed DHCP
+  for automated allocation, configuration and management of IP addresses
+  and TCP/IP protocol stack parameters. DHCPv4 is currently a Draft
+  Standard and is documented in RFC 2131 and RFC 2132. DHCPv6 is currently
+  a Proposed Standard and is being updated and the WG plans to advance the
+  protocol to full standard.
 
-The DHC WG is responsible for defining DHCP protocol extensions.
-Definitions of new DHCP options that are delivered using standard
-mechanisms with documented semantics are not considered a protocol
-extension and thus are outside of scope for the DHC WG. Such options
-should be defined within their respective WGs and reviewed by DHCP
-experts in the Internet Area Directorate. However, if such options 
-require protocol extensions or new semantics, the protocol extension
-work must be done in the DHC WG.
+  The DHC WG is responsible for defining DHCP protocol extensions. 
+  Definitions of new DHCP options that are delivered using standard
+  mechanisms with documented semantics are not considered a protocol
+  extension and thus are generally outside of scope for the DHC WG. Such
+  options should be defined within their respective WGs and reviewed by
+  DHCP experts in the Internet Area Directorate. However, if such options
+  require protocol extensions or new semantics, the protocol extension
+  work must be done in the DHC WG. Or, when no respective WG exists, the
+  DHC WG may take on the option definitions work with approval from the
+  responsible Area Director.
 
-The DHC WG has the following main objectives:
+  The DHC WG has the following main objectives:
 
-1. Issue updated version of the DHCPv6 base specification (finish
-draft-ietf-dhc-rfc3315bis), and after an appropriate interval after
-publication as an RFC advance the to full standard.
+  1. Issue updated version of the DHCPv6 base specification, and after an
+  appropriate interval after publication as an RFC advance the to full
+  standard.
 
-2. Develop documents that help explain operational considerations for
-the wider community if and as needed.
+  2. Develop documents that help explain operational considerations for
+  the wider community if and as needed.
 
-3. Assist other WGs and independent submissions in defining options (that
-should follow RFC 7227 guidelines) and to assure DHCP operational
-considerations are properly documented.
+  3. Assist other WGs and independent submissions in defining options
+  (that follow RFC 7227 guidelines) and to assure DHCP operational
+  considerations are properly documented.
 
-4. Additional topics may only be added with approval from the responsible
-Area Director or by re-chartering.
+  4. Additional topics and any option definition work may only be added
+  with approval from the responsible Area Director or by re-chartering.
 
 ### DHCPv6 options for MQTT client configuration
 - Title of Session: DHCPv6 options for MQTT client configuration 
