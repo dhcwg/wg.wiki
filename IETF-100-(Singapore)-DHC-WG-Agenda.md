@@ -61,7 +61,7 @@ RFC 2418 (BCP 25) says in section 4. Working Group Termination:
 
 "Working groups are typically chartered to accomplish a specific task or tasks.  After the tasks are complete, the group will be disbanded. However, if a WG produces a Proposed or Draft Standard, the WG will frequently become dormant rather than disband (i.e., the WG will no longer conduct formal activities, but the mailing list will remain available to review the work as it moves to Draft Standard and Standard status.)"
 
-A very crude rechartering draft might be:
+A start at a rechartering draft is:
 
     The Dynamic Host Configuration Working Group (DHC WG) has developed DHCP
     for automated allocation, configuration and management of IP addresses
