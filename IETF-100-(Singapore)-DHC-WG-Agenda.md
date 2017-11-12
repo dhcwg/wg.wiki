@@ -40,7 +40,7 @@ Note: There are IPR claims - see https://datatracker.ietf.org/ipr/search/?submit
 
 ### DHCPv6 Yang Model
 
-The current draft (as of 9/26/2017) expired and nothing happened after the questions about how best to represent options received some feedback from Yang doctors. The question to the co-authors is whether they still have interest in the work. The question to the WG is whether the WG still has interest in this work; and if so how is willing to work on it (either in place of or in addition to one or more of the existing co-authors).
+The draft has been resurrected after long inactivity. -04 published on Oct. 28 is a substantial update (diff is 3,5k lines). The major outstanding item is a question about how best to represent new options. This received some feedback from Yang doctors. The question to the co-authors is whether they still have interest in the work. The question to the WG is whether the WG still has interest in this work; and if so how is willing to work on it (either in place of or in addition to one or more of the existing co-authors).
 
 Topics to be reviewed:
 
