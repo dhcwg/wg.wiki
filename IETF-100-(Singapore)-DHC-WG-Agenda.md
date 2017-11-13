@@ -55,7 +55,7 @@ Added by Bernie Volz.
 
 We are close to finishing much of the work on our charter.
 
-Remaining items are to advance RFC 3315 Bis; which would likely occur 6 months or more after bis document is published. And, a few documents currently being worked on. Perhaps other items, such as the Yang model (which seems to have died).
+Remaining items are to advance RFC 3315 Bis; which would likely occur 6 or more months after bis document is published. And, a few documents currently being worked on, such as the Yang model.
 
 RFC 2418 (BCP 25) says in section 4. Working Group Termination:
 
