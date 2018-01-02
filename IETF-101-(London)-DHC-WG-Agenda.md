@@ -1,5 +1,8 @@
 This is a working page for developing the IETF-101 (London) DHC WG Agenda & Status Update.
 
+Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.).
+
+
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
     ** DRAFT ** DHC WG Agenda for IETF-101 (London)
