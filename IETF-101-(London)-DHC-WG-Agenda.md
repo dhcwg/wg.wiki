@@ -14,13 +14,14 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-
+     2. DHCPv4 over DHCPv6 Source Address Option, Linhui Sun - 10 minutes
+        draft-ietf-dhc-dhcp4o6-saddr-opt
 
     Note: Subject to change.
 
     Session length: TBD
 
-    Last Updated: January 2, 2018
+    Last Updated: January 17, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -29,6 +30,14 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 ### DHC WG Recharter - unlikely to need time
 
 See https://www.ietf.org/mail-archive/web/dhcwg/current/msg18369.html as the plan is to submit this text, unless comments received otherwise, in early January 2018.
+
+### DHCPv4 over DHCPv6 Source Address Option, Linhui Sun, 10 minutes
+
+- Title Of Session: DHCPv4 over DHCPv6 Source Address Option
+- Presenter: Linhui Sun
+- Related Drafts: draft-ietf-dhc-dhcp4o6-saddr-opt-01 (or maybe version02)
+- Time Required: 10 mins
+- Purpose of Session: To move forward this draft, since it has never been presented in dhc wg.
 
 ## DHC WG Status Update
 
