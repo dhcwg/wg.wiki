@@ -39,6 +39,8 @@ See https://www.ietf.org/mail-archive/web/dhcwg/current/msg18369.html as the pla
 - Time Required: 10 mins
 - Purpose of Session: To move forward this draft, since it has never been presented in dhc wg.
 
+Note: It was presented at IETF-89 - see https://www.ietf.org/proceedings/89/slides/slides-89-dhc-7.pdf.
+
 ## DHC WG Status Update
 
 Note: See datatracker!
