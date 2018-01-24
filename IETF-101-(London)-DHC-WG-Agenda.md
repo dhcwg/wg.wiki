@@ -16,12 +16,14 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. DHCPv4 over DHCPv6 Source Address Option, Linhui Sun - 10 minutes
         draft-ietf-dhc-dhcp4o6-saddr-opt
+     3. DHCPv6 Yang Model, Zihao He, 15 minutes
+        draft-ietf-dhc-dhcpv6-yang
 
     Note: Subject to change.
 
-    Session length: TBD
+    Session length: 35 min requested out of TBD minutes.
 
-    Last Updated: January 17, 2018
+    Last Updated: January 24, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -40,6 +42,14 @@ See https://www.ietf.org/mail-archive/web/dhcwg/current/msg18369.html as the pla
 - Purpose of Session: To move forward this draft, since it has never been presented in dhc wg.
 
 Note: It was presented at IETF-89 - see https://www.ietf.org/proceedings/89/slides/slides-89-dhc-7.pdf.
+
+### DHCPv6 Yang Model, Zihao He, 15 minutes
+
+- Title of Session: DHCPv6 YANG Model
+- Presenter: Zihao He
+- Related Drafts: draft-ietf-dhc-dhcpv6-yang-05
+- Time required: 15 minutes
+- Purpose of Session: introduce the progress and discuss outstanding issues
 
 ## DHC WG Status Update
 
