@@ -21,9 +21,9 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Note: Subject to change.
 
-    Session length: 35 min requested out of TBD minutes.
+    Session length: 35 out of 60 minutes requested session length.
 
-    Last Updated: January 24, 2018
+    Last Updated: January 31, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
