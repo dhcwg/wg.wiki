@@ -18,12 +18,15 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
         draft-ietf-dhc-dhcp4o6-saddr-opt
      3. DHCPv6 Yang Model, Zihao He, 15 minutes
         draft-ietf-dhc-dhcpv6-yang
+     4. Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski &
+            Bernie Volz - 15 minutes
+        (i-d to be available before 018-03-05 Internet Draft submission cut-off)
 
     Note: Subject to change.
 
-    Session length: 35 out of 60 minutes requested session length.
+    Session length: 50 out of 60 minutes requested session length.
 
-    Last Updated: January 31, 2018
+    Last Updated: February 7, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -50,6 +53,15 @@ Note: It was presented at IETF-89 - see https://www.ietf.org/proceedings/89/slid
 - Related Drafts: draft-ietf-dhc-dhcpv6-yang-05
 - Time required: 15 minutes
 - Purpose of Session: introduce the progress and discuss outstanding issues
+
+### Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski & Bernie Volz - 15 minutes
+        (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+
+- Title of Session: Link Layer Addresses Assignment Mechanism for DHCPv6
+- Presenter: Tomek Mrugalski & Bernie Volz
+- Related Drafts: (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+- Time required: 15 minutes
+- Purpose of Session: Introduce and see if there is interest from WG (for possible future adoption). For background, see Pat Thaler's presentation on "Emerging IEEE 802 Work on MAC Addressing", https://datatracker.ietf.org/meeting/96/materials/slides-96-edu-ieee802work-0/.
 
 ## DHC WG Status Update
 
