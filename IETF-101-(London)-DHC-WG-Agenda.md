@@ -20,7 +20,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
         draft-ietf-dhc-dhcpv6-yang
      4. Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski &
             Bernie Volz - 15 minutes
-        (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+        (i-d to be available before 2018-03-05 Internet Draft submission cut-off)
 
     Note: Subject to change.
 
@@ -55,7 +55,7 @@ Note: It was presented at IETF-89 - see https://www.ietf.org/proceedings/89/slid
 - Purpose of Session: introduce the progress and discuss outstanding issues
 
 ### Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski & Bernie Volz - 15 minutes
-        (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+        (i-d to be available before 2018-03-05 Internet Draft submission cut-off)
 
 - Title of Session: Link Layer Addresses Assignment Mechanism for DHCPv6
 - Presenter: Tomek Mrugalski & Bernie Volz
