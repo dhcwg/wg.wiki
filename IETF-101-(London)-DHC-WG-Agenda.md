@@ -24,7 +24,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Note: Subject to change.
 
-    Session length: 50 out of 60 minutes requested session length.
+    Session length: 50 out of 60 minutes session length.
 
     Last Updated: February 19, 2018
 
