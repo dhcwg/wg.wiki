@@ -8,7 +8,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     ** DRAFT ** DHC WG Agenda for IETF-101 (London)
 
     Date: Monday, March 19, 2018, 17:40-18:40 (Monday Afternoon session III)
-    Location: Viscount  (Date & Location based on Preliminary Agenda)
+    Location: Viscount
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
@@ -26,7 +26,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Session length: 50 out of 60 minutes session length.
 
-    Last Updated: February 19, 2018
+    Last Updated: February 26, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
