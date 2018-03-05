@@ -20,13 +20,11 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
         draft-ietf-dhc-dhcpv6-yang
      4. Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski &
             Bernie Volz - 15 minutes
-        (i-d to be available before 2018-03-05 Internet Draft submission cut-off)
+        draft-bvtm-dhc-mac-assign
 
     Note: Subject to change.
 
-    Session length: 50 out of 60 minutes session length.
-
-    Last Updated: February 26, 2018
+    Last Updated: March 5, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
