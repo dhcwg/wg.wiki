@@ -30,7 +30,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
 - Title of Session: Link Layer Addresses Assignment Mechanism for DHCPv6
 - Presenter: Tomek Mrugalski & Bernie Volz
-- Related Drafts: (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+- Related Drafts: draft-bvtm-dhc-mac-assign (https://tools.ietf.org/html/draft-bvtm-dhc-mac-assign).
 - Time required: 15 minutes
 - Purpose of Session: Discuss changes to draft and obtain input to open issues
 
