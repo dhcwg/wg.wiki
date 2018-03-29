@@ -1,0 +1,39 @@
+This is a working page for developing the IETF-102 (Montreal) DHC WG Agenda & Status Update.
+
+Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.).
+
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    ** DRAFT ** DHC WG Agenda for IETF-102 (Montreal)
+
+    Date: TBD
+    Location: TBD
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: <open - contact chairs if interested>
+    Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
+
+     1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
+     2. Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski &
+            Bernie Volz - 15 minutes
+        draft-bvtm-dhc-mac-assign
+
+    Note: Subject to change.
+
+    Last Updated: March 29, 2018
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 10 minutes (keep short!)
+
+### Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski & Bernie Volz - 15 minutes
+
+- Title of Session: Link Layer Addresses Assignment Mechanism for DHCPv6
+- Presenter: Tomek Mrugalski & Bernie Volz
+- Related Drafts: (i-d to be available before 018-03-05 Internet Draft submission cut-off)
+- Time required: 15 minutes
+- Purpose of Session: Discuss changes to draft and obtain input to open issues
+
+## DHC WG Status Update
+
+Note: See datatracker!
