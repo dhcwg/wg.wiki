@@ -11,16 +11,18 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Location: TBD
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
-    Presentations materials: https://datatracker.ietf.org/meeting/100/materials.html#wg-dhc
+    Presentations materials: https://datatracker.ietf.org/meeting/102/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. Link Layer Addresses Assignment Mechanism for DHCPv6, Tomek Mrugalski &
-            Bernie Volz - 15 minutes
+            Bernie Volz - 15 minutes [PROPOSED]
         draft-bvtm-dhc-mac-assign
+     3. Multi-requirement Extensions for DHCPv6, Lin He - 10 minutes [REQUESTED]
+        draft-ren-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
 
-    Last Updated: March 29, 2018
+    Last Updated: May 11, 2018
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -33,6 +35,16 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 - Related Drafts: draft-bvtm-dhc-mac-assign (https://tools.ietf.org/html/draft-bvtm-dhc-mac-assign).
 - Time required: 15 minutes
 - Purpose of Session: Discuss changes to draft and obtain input to open issues
+- **STATUS** - This is provisional and may not be needed.
+
+### Multi-requirement Extensions for DHCPv6
+
+- Title Of Session: Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+- Presenter: Lin He
+- Related Drafts: draft-ren-dhc-problem-statement-of-mredhcpv6-00
+- Time Required: 10 minutes
+- Purpose of Session: This document analyzes the current extension practices and typical DHCP server software on extensions, defines a DHCP general model, lists the unresolved problem, and provides the possible directions to solve the problems.
+- **STATUS **- Requested on May 11, 2018
 
 ## DHC WG Status Update
 
