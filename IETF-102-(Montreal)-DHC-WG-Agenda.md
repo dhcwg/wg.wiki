@@ -44,7 +44,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 - Related Drafts: draft-ren-dhc-problem-statement-of-mredhcpv6-00
 - Time Required: 10 minutes
 - Purpose of Session: This document analyzes the current extension practices and typical DHCP server software on extensions, defines a DHCP general model, lists the unresolved problem, and provides the possible directions to solve the problems.
-- **STATUS **- Requested on May 11, 2018
+- **STATUS** - Requested on May 11, 2018
 
 ## DHC WG Status Update
 
