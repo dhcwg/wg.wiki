@@ -15,7 +15,8 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Presentations materials: https://datatracker.ietf.org/meeting/103/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-
+     2. Multi-requirement Extensions for DHCPv6, Lin He - 10 minutes [REQUESTED]
+        draft-ren-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
 
@@ -25,7 +26,16 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
 ### WG Status and Administration - 10 minutes (keep short!)
 
+We may need a discussion on the future of the WG?
 
+### Multi-requirement Extensions for DHCPv6
+
+- Title Of Session: Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+- Presenter: Lin He
+- Related Drafts: draft-ren-dhc-problem-statement-of-mredhcpv6-00
+- Time Required: 10 minutes
+- Purpose of Session: This document analyzes the current extension practices and typical DHCP server software on extensions, defines a DHCP general model, lists the unresolved problem, and provides the possible directions to solve the problems.
+- **STATUS** - Requested on August 3, 2018 by Lin He.
 
 ## DHC WG Status Update
 
