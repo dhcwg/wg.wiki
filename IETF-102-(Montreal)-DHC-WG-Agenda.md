@@ -1,5 +1,7 @@
 This is a working page for developing the IETF-102 (Montreal) DHC WG Agenda & Status Update.
 
+NOTE: The WG Chairs decided there as no need to meet as there weren't sufficient topics to discuss.
+
 Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
 
 
