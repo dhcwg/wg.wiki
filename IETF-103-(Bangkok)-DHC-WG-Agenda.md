@@ -1,0 +1,30 @@
+This is a working page for developing the IETF-103 (Bangkok) DHC WG Agenda & Status Update.
+
+Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    ** DRAFT ** DHC WG Agenda for IETF-103 (Bangkok)
+
+    Date: TBD
+    Location: TBD
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: <open - contact chairs if interested>
+    Presentations materials: https://datatracker.ietf.org/meeting/103/materials.html#wg-dhc
+
+     1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
+
+
+    Note: Subject to change.
+
+    Last Updated: August 3, 2018
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 10 minutes (keep short!)
+
+
+
+## DHC WG Status Update
+
+Note: See datatracker!
