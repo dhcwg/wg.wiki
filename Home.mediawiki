@@ -5,7 +5,7 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * [[WGLC checklist]]
 * [[drafts status]]
 * shepherding checklist - see [http://www.ietf.org/iesg/template/doc-writeup.html write-up] and [http://tools.ietf.org/html/rfc4858 RFC4858]
-* 103 Bangkok [[https://github.com/dhcwg/wg/wiki/IETF-103-(Bangkok)-DHC-WG-Agenda|agenda]]
+* 103 Bangkok [[IETF-103-(Bangkok)-DHC-WG-Agenda|agenda]]
 * 102 Montreal [[IETF-102-(Montreal)-DHC-WG-Agenda|agenda]]
 * 101 London [[IETF-101-(London)-DHC-WG-Agenda|agenda]]
 * 100 Singapore [[IETF-100-(Singapore)-DHC-WG-Agenda|agenda]]
