@@ -1,3 +1,5 @@
+NO DHC WG SESSION WAS REQUESTED OR HELD AT IETF-103.
+
 This is a working page for developing the IETF-102 (Montreal) DHC WG Agenda & Status Update.
 
 NOTE: The WG Chairs decided there as no need to meet as there weren't sufficient topics to discuss.
