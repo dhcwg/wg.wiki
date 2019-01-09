@@ -1,0 +1,34 @@
+This is a working page for developing the IETF-104 (Prague) DHC WG Agenda & Status Update.
+
+**NOTE: Agenda requests are due by Tuesday February 5, 2019** so that WG chairs can determine how much time to request.
+
+Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
+
+## DHC WG Meeting Agenda (DRAFT AGENDA)
+
+    ** DRAFT ** DHC WG Agenda for IETF-104 (Prague)
+
+    Date: TBD
+    Location: TBD
+    Chairs: Tomek Mrugalski & Bernie Volz
+    Secretary: <open - contact chairs if interested>
+    Presentations materials: https://datatracker.ietf.org/meeting/14/materials.html#wg-dhc
+
+     1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
+     2. Future of the DHC WG, Chairs - 15 minutes
+
+    Note: Subject to change.
+
+    Last Updated: January 9, 2019
+
+## DHC WG Meeting Agenda REQUESTS
+
+### WG Status and Administration - 10 minutes (keep short!)
+
+### Future of the DHC WG - 15 minutes
+
+Our work queue currently (Jan 9, 2019) only contains one adopted document (DHCPv6 Yang model) that still needs work. However, we also want to bring the DHCPv6 Proposed Standard to a Full Standard document, which will require some work by the WG (correct any issues in RFC8415, assure implementations based on RFC8415, ...).
+
+## DHC WG Status Update
+
+Note: See datatracker!
