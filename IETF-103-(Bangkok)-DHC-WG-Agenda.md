@@ -1,3 +1,5 @@
+NO DHC WG SESSION WAS REQUESTED OR HELD AT IETF-103.
+
 This is a working page for developing the IETF-103 (Bangkok) DHC WG Agenda & Status Update.
 
 **NOTE: Agenda requests are due by Tuesday September 18, 2018** so that WG chairs can determine whether to request a session for IETF-103 and how much time to request (scheduling request must be submitted by [[Friday, Sept 21, 2018|https://datatracker.ietf.org/meeting/important-dates/]]).
