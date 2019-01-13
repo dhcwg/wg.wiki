@@ -16,10 +16,12 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. Future of the DHC WG, Chairs - 15 minutes
+     3. Problem Statement of Multi-requirement Extensions for DHCPv6,  Lin He, Gang Ren - 10 minutes
+        draft-ren-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
 
-    Last Updated: January 9, 2019
+    Last Updated: January 13, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -28,6 +30,16 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 ### Future of the DHC WG - 15 minutes
 
 Our work queue currently (Jan 9, 2019) only contains one adopted document (DHCPv6 Yang model) that still needs work. However, we also want to bring the DHCPv6 Proposed Standard to a Full Standard document, which will require some work by the WG (correct any issues in RFC8415, assure implementations based on RFC8415, ...).
+
+### Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+
+Title Of Session: Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+Presenter: Lin He, Gang Ren
+Related Drafts: draft-ren-dhc-problem-statement-of-mredhcpv6-01 (in progress)
+Time Required: 10 minutes
+Purpose of Session: The manageability, security, privacy protection, and traceability of networks can be supported by extending DHCPv6 protocol. This document analyzes current extension practices and typical DHCP server software on extensions, defines a DHCP general model, discusses some extension points, and present extension cases.
+
+Requested by: Lin He <helin1170@gmail.com>
 
 ## DHC WG Status Update
 
