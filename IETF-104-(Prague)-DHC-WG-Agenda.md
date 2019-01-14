@@ -34,9 +34,13 @@ Our work queue currently (Jan 9, 2019) only contains one adopted document (DHCPv
 ### Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
 
 Title Of Session: Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+
 Presenter: Lin He, Gang Ren
+
 Related Drafts: draft-ren-dhc-problem-statement-of-mredhcpv6-01 (in progress)
+
 Time Required: 10 minutes
+
 Purpose of Session: The manageability, security, privacy protection, and traceability of networks can be supported by extending DHCPv6 protocol. This document analyzes current extension practices and typical DHCP server software on extensions, defines a DHCP general model, discusses some extension points, and present extension cases.
 
 Requested by: Lin He <helin1170@gmail.com>
