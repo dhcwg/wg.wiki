@@ -18,10 +18,16 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
      2. Future of the DHC WG, Chairs - 15 minutes
      3. Problem Statement of Multi-requirement Extensions for DHCPv6,  Lin He, Gang Ren - 10 minutes
         draft-ren-dhc-problem-statement-of-mredhcpv6
+     4. Link-Layer Addresses Assignment Mechanism for DHCPv6 (refresher), Bernie Volz - 10 minutes
+        draft-bvtm-dhc-mac-assign
+     5. SLAP quadrant selection options for DHCPv6, Carlos J. Bernardos - 15 minutes
+        draft-bernardos-dhc-slap-quadrant
 
     Note: Subject to change.
 
-    Last Updated: January 13, 2019
+    Session Time: 60 minutes, Time Requested: 60 minutes
+
+    Last Updated: January 25, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -44,6 +50,34 @@ Time Required: 10 minutes
 Purpose of Session: The manageability, security, privacy protection, and traceability of networks can be supported by extending DHCPv6 protocol. This document analyzes current extension practices and typical DHCP server software on extensions, defines a DHCP general model, discusses some extension points, and present extension cases.
 
 Requested by: Lin He <helin1170@gmail.com>
+
+### Refresher on Link-Layer Addresses Assignment Mechanism for DHCPv6
+
+Title Of Session: Link-Layer Addresses Assignment Mechanism for DHCPv6 (refresher)
+
+Presenter: Bernie Volz
+
+Related Drafts: draft-bvtm-dhc-mac-assign
+
+Time Required: 10 minutes
+
+Purpose of Session: Quick refresh on this work to set the stage for Carlos' presentation on a use case and extension for this work.
+
+Requested by: Bernie Volz (volz@cisco.com)
+
+### SLAP quadrant selection options for DHCPv6
+
+Title Of Session: SLAP quadrant selection options for DHCPv6
+
+Presenter: Carlos J. Bernardos
+
+Related Drafts: draft-bernardos-dhc-slap-quadrant (coming)
+
+Time Required: 15 minutes
+
+Purpose of Session: Describe use cases for draft-bvtm-dhc-mac-assign and an extension to that work.
+
+Requested by: Carlos J. Bernardos (cjbc@it.uc3m.es)
 
 ## DHC WG Status Update
 
