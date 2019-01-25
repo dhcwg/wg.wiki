@@ -1,6 +1,6 @@
 This is a working page for developing the IETF-104 (Prague) DHC WG Agenda & Status Update.
 
-**NOTE: Agenda requests are due by Tuesday February 5, 2019** so that WG chairs can determine how much time to request.
+**We have requested a 1 hour session for IETF-104.**
 
 Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
 
