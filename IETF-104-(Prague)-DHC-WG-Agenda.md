@@ -61,7 +61,7 @@ Related Drafts: draft-bvtm-dhc-mac-assign
 
 Time Required: 10 minutes
 
-Purpose of Session: Quick refresh on this work to set the stage for Carlos' presentation on a use case and extension for this work.
+Purpose of Session: Quick refresh on this work to set the stage for Carlos' presentation on a use case and extension for this work. As you may recall, there was an attempt to adopt this work late Dec 2018/early Jan 2019 which failed to gain any support (for or against). And, while this was presented at IETF-101 (see slides at https://datatracker.ietf.org/meeting/101/materials/slides-101-dhc-mac-addresses-assignment-for-dhcpv6-01), it is worth giving a quick recap on this work as we may try for another adoption call.
 
 Requested by: Bernie Volz (volz@cisco.com)
 
