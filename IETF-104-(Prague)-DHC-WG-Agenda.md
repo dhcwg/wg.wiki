@@ -8,8 +8,8 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     ** DRAFT ** DHC WG Agenda for IETF-104 (Prague)
 
-    Date: TBD
-    Location: TBD
+    Date: Wednesday, 27 March 2019, Morning Session I 0900-1100 (GMT+1)
+    Location: Karlin
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/14/materials.html#wg-dhc
