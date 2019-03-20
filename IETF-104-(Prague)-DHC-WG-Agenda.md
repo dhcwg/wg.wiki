@@ -15,19 +15,19 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Presentations materials: https://datatracker.ietf.org/meeting/104/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-     2. Future of the DHC WG, Chairs - 15 minutes
-     3. Problem Statement of Multi-requirement Extensions for DHCPv6,  Lin He, Gang Ren - 10 minutes
-        draft-ren-dhc-problem-statement-of-mredhcpv6 [will be dropped if no updated draft published]
-     4. Link-Layer Addresses Assignment Mechanism for DHCPv6 (refresher), Bernie Volz - 10 minutes
+     2. Link-Layer Addresses Assignment Mechanism for DHCPv6 (refresher), Bernie Volz - 10 minutes
         draft-bvtm-dhc-mac-assign
-     5. SLAP quadrant selection options for DHCPv6, Carlos J. Bernardos - 15 minutes
+     3. SLAP quadrant selection options for DHCPv6, Carlos J. Bernardos - 15 minutes
         draft-bernardos-dhc-slap-quadrant
+     4. Future of the DHC WG, Chairs - 15 minutes
+     5. Problem Statement of Multi-requirement Extensions for DHCPv6, Gang Ren - 10 minutes
+        draft-ren-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
 
     Session Time: 60 minutes, Time Requested: 60 minutes
 
-    Last Updated: March 6, 2019
+    Last Updated: March 20, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
