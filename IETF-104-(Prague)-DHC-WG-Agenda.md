@@ -6,7 +6,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
 ## DHC WG Meeting Agenda (DRAFT AGENDA)
 
-    ** DRAFT ** DHC WG Agenda for IETF-104 (Prague)
+    DHC WG Agenda for IETF-104 (Prague)
 
     Date: Wednesday, 27 March 2019, Morning Session I 0900-1100 (GMT+1)
     Location: Karlin
