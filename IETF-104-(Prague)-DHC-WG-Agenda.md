@@ -21,8 +21,8 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
         draft-bernardos-dhc-slap-quadrant
      4. YANG DHCPv6 model update, Ian Farrer/Tomek Mrugalski - 10 minutes
         draft-ietf-dhc-dhcpv6-yang
-     4. Future of the DHC WG, Chairs - 15 minutes
-     5. Problem Statement of Multi-requirement Extensions for DHCPv6, Gang Ren - 10 minutes
+     5. Future of the DHC WG, Chairs - 15 minutes
+     6. Problem Statement of Multi-requirement Extensions for DHCPv6, Gang Ren - 10 minutes
         draft-ren-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
