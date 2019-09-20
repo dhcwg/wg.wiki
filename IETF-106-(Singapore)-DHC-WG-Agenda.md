@@ -14,12 +14,14 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. Advancing DHCPv6 to Full Standard, Chairs - 20 minutes
+     3. DHCPv6 Yang, Ian Farrer (remote) - 30 minutes
+        draft-ietf-dhcpv6-yang
 
     Note: Subject to change.
 
     Session Time: <TBD> minutes, Time Requested: <TBD> minutes
 
-    Last Updated: August 7, 2019
+    Last Updated: September 20, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -29,6 +31,20 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
 What steps are needed to bring DHCPv6 to full standard?
 Who will lead and participate in these steps?
+
+### DHCPv6 Yang - 30 minutes
+
+Title Of Session: DHCPv6 YANG
+
+Presenter: Ian Farrer
+
+Related Drafts: draft-ietf-dhcpv6-yang-10
+
+Time Required: 30 mins
+
+Purpose of Session: Update on progress since the modules and structure have ben majorly overhauled since the last version. Looking for feedback on the new structure
+ 
+I doubt that I will be in Singapore, so please can we request a remote presentation?
 
 ## DHC WG Status Update
 
