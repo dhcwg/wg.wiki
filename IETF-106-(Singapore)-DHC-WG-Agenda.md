@@ -16,12 +16,16 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
      2. Advancing DHCPv6 to Full Standard, Chairs - 20 minutes
      3. DHCPv6 Yang, Ian Farrer (remote) - 30 minutes
         draft-ietf-dhcpv6-yang
+     4. Problem Statement of Multi-requirement Extensions for Dynamic Host
+          Configuration Protocol for IPv6 (DHCPv6), Gang Ren / Lin He -
+          10 minutes
+        draft-ietf-dhc-problem-statement-of-mredhcpv6
 
     Note: Subject to change.
 
     Session Time: <TBD> minutes, Time Requested: <TBD> minutes
 
-    Last Updated: September 20, 2019
+    Last Updated: September 23, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -42,9 +46,19 @@ Related Drafts: draft-ietf-dhcpv6-yang-10
 
 Time Required: 30 mins
 
-Purpose of Session: Update on progress since the modules and structure have ben majorly overhauled since the last version. Looking for feedback on the new structure
+### Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+
+Purpose of Session: Update on progress since the modules and structure have been majorly overhauled since the last version. Looking for feedback on the new structure.
  
 I doubt that I will be in Singapore, so please can we request a remote presentation?
+
+Title Of Session: Problem Statement of Multi-requirement Extensions for Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+
+Presenter: Gang Ren / Lin He
+
+Related Drafts: draft-ietf-dhc-problem-statement-of-mredhcpv6-01
+
+Time Required: 10 minutes
 
 ## DHC WG Status Update
 
