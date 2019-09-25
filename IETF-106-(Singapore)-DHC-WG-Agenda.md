@@ -58,6 +58,8 @@ Presenter: Gang Ren / Lin He
 
 Related Drafts: draft-ietf-dhc-problem-statement-of-mredhcpv6-01
 
+Purpose of Session: Update on progress since the last version. Hope to move forward the document.
+
 Time Required: 10 minutes
 
 ## DHC WG Status Update
