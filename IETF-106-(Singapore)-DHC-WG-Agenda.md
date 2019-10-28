@@ -1,4 +1,4 @@
-This is a working page for developing the IETF-106 (Singapore) DHC WG Agenda & Status Update.
+This is a working page for the IETF-106 (Singapore) DHC WG Agenda & Status Update.
 
 Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
 
@@ -7,7 +7,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     DHC WG Agenda for IETF-106 (Singapore)
 
     Date: Monday, November 18, 2019, 10:00-12:00 (Monday Morning session I)
-    Location: Orchard      (based on Preliminary IETF agenda!)
+    Location: VIP A
     Chairs: Tomek Mrugalski & Bernie Volz
     Secretary: <open - contact chairs if interested>
     Presentations materials: https://datatracker.ietf.org/meeting/106/materials.html#wg-dhc
@@ -25,7 +25,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Session Time: 70 minutes, Time Requested: 120 minutes
 
-    Last Updated: October 18, 2019
+    Last Updated: October 28, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
