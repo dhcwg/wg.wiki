@@ -20,12 +20,15 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
           Configuration Protocol for IPv6 (DHCPv6), Gang Ren / Lin He - 
           10 minutes
         draft-ietf-dhc-problem-statement-of-mredhcpv6
+     5. DHCPv6 Prefix Delegating relay,
+        draft-fkhp-dhc-dhcpv6-pd-relay-requirements-00
+        Ian Farrer (remote) - 20 minutes
 
     Note: Subject to change.
 
-    Session Time: 70 minutes, Time Requested: 120 minutes
+    Session Time: 90 minutes, Time Requested: 120 minutes
 
-    Last Updated: October 28, 2019
+    Last Updated: October 29, 2019
 
 ## DHC WG Meeting Agenda REQUESTS
 
