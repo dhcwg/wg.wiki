@@ -13,15 +13,15 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Presentations materials: https://datatracker.ietf.org/meeting/106/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-     2. Advancing DHCPv6 to Full Standard, Chairs & Tim Winters - 20 minutes
-     3. DHCPv6 Yang, Ian Farrer (remote) - 30 minutes
-        draft-ietf-dhcpv6-yang
-     4. DHCPv6 Prefix Delegating relay, Ian Farrer (remote) - 20 minutes
-        draft-fkhp-dhc-dhcpv6-pd-relay-requirements-00
-     5. Problem Statement of Multi-requirement Extensions for Dynamic Host
+     2. Problem Statement of Multi-requirement Extensions for Dynamic Host
           Configuration Protocol for IPv6 (DHCPv6), Gang Ren / Lin He - 
           10 minutes
         draft-ietf-dhc-problem-statement-of-mredhcpv6
+     3. Advancing DHCPv6 to Full Standard, Chairs & Tim Winters - 20 minutes
+     4. DHCPv6 Yang, Ian Farrer (remote) - 30 minutes
+        draft-ietf-dhcpv6-yang
+     5. DHCPv6 Prefix Delegating relay, Ian Farrer (remote) - 20 minutes
+        draft-fkhp-dhc-dhcpv6-pd-relay-requirements-00
 
     Note: Subject to change.
 
