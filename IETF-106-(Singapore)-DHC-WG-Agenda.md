@@ -19,7 +19,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
           10 minutes
         draft-ietf-dhc-problem-statement-of-mredhcpv6
      4. DHCPv6 Yang, Ian Farrer (remote) - 30 minutes
-        draft-ietf-dhcpv6-yang
+        draft-ietf-dhc-dhcpv6-yang
      5. DHCPv6 Prefix Delegating Relay, Ian Farrer (remote) - 20 minutes
         draft-fkhp-dhc-dhcpv6-pd-relay-requirements-00
 
