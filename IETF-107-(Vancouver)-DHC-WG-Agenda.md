@@ -28,7 +28,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
 ### Advancing DHCPv6 to Full Standard - 20 minutes
 
-Preliminary reports from UNH IL "virtual plug fest" and any other inpu
+Preliminary reports from UNH IL "virtual plug fest" and any other input.
 
 ## DHC WG Status Update
 
