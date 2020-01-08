@@ -15,12 +15,14 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
      2. Advancing DHCPv6 to Full Standard, Chairs & Tim Winters - 20 minutes
         Tentative - preliminary results from UNH IL "virtual plug fest"
+     3. IPv6-Only-Preferred Option for DHCP, Jen Linkova - 20-30 minutes
+        draft-link-dhc-v6only
 
     Note: Subject to change.
 
     Session Time: TBD, Time Requested: 30 minutes
 
-    Last Updated: December 20, 2019
+    Last Updated: January 7, 2020
 
 ## DHC WG Meeting Agenda REQUESTS
 
@@ -29,6 +31,18 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 ### Advancing DHCPv6 to Full Standard - 20 minutes
 
 Preliminary reports from UNH IL "virtual plug fest" and any other input.
+
+### IPv6-Only-Preferred Option for DHCP - 20-30 minutes
+
+draft-link-dhc-v6only-01 -- IPv6-Only-Preferred Option for DHCP
+
+Presenter: Jen Linkova (unless any of my co-authors would like to present - but I guess we can change it later ;)
+
+Related Drafts: draft-link-dhc-v6only-01 Time Required: 20 mins (30 if schedule permits)
+
+Purpose of Session:
+*  if there are people in the room who has not read the draft - provide them with a short summary of the problem statement and proposed solution
+*  discuss open key issues.
 
 ## DHC WG Status Update
 
