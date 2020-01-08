@@ -38,7 +38,9 @@ draft-link-dhc-v6only-01 -- IPv6-Only-Preferred Option for DHCP
 
 Presenter: Jen Linkova (unless any of my co-authors would like to present - but I guess we can change it later ;)
 
-Related Drafts: draft-link-dhc-v6only-01 Time Required: 20 mins (30 if schedule permits)
+Related Drafts: draft-link-dhc-v6only-01
+
+Time Required: 20 mins (30 if schedule permits)
 
 Purpose of Session:
 *  if there are people in the room who has not read the draft - provide them with a short summary of the problem statement and proposed solution
