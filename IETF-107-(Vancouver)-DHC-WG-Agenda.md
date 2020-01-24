@@ -20,7 +20,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Note: Subject to change.
 
-    Session Time: TBD, Time Requested: 30 minutes
+    Session Time: TBD, Time Requested: 60 minutes
 
     Last Updated: January 7, 2020
 
