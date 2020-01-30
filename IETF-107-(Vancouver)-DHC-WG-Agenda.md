@@ -20,9 +20,9 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
 
     Note: Subject to change.
 
-    Session Time: TBD, Time Requested: 60 minutes
+    Session Time: 90 minutes slot requested, Presentation Time Requested: 60 minutes
 
-    Last Updated: January 7, 2020
+    Last Updated: January 30, 2020
 
 ## DHC WG Meeting Agenda REQUESTS
 
