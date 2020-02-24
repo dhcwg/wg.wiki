@@ -13,7 +13,7 @@ Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please
     Presentations materials: https://datatracker.ietf.org/meeting/107/materials.html#wg-dhc
 
      1. Administrativia (Agenda Bashing, WG Status, ...), Chairs - 10 minutes
-     2. Advancing DHCPv6 to Full Standard, Chairs & Tim Winters - 20 minutes
+     2. Advancing DHCPv6 to Full Standard, Chairs & Tim Carlin (UNH-IOL) - 20 minutes
         Tentative - preliminary results from UNH IL "virtual plug fest"
      3. IPv6-Only-Preferred Option for DHCP, Jen Linkova - 20-30 minutes
         draft-link-dhc-v6only
