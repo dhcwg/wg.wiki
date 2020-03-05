@@ -1,6 +1,6 @@
 This is a working page for the IETF-107 (Vancouver) DHC WG Agenda & Status Update.
 
-**NOTE: We have decided to cancel this session because of travel restrictions due to the Corona Virus and number of agenda requests.**
+**NOTE: We have decided to cancel this session because of travel restrictions due to the COVID-19 Coronavirus and the few agenda requests.**
 
 Please send requests for time to the DHC WG chairs (dhc-chairs@ietf.org). Please indicate title of presentation, drafts covered, time requested, presenter (and if likely to be remote), and the reason for the presentation (open issues to be resolved, introduce new work, etc.). A good set of guidelines for presenting, are at https://trac.ietf.org/trac/idr/wiki/Checklist%20for%20presenting%20at%20an%20IDR%20meeting.
 
