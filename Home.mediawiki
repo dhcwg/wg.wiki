@@ -7,7 +7,7 @@ Welcome to the unofficial DHC WG wiki. This is mostly a scratchpad for DHC chair
 * shepherding checklist - see [http://www.ietf.org/iesg/template/doc-writeup.html write-up] and [http://tools.ietf.org/html/rfc4858 RFC4858]
 * 110 (Virtual) -- Did not meet (only 1 request regarding [https://datatracker.ietf.org/doc/draft-templin-duid-ipv6/ New DUID Type] - discuss on mailing list)
 * 109 (Virtual) -- Did not meet (no requests for time)
-* 108 (Virtual_ -- Did not meet (no requests for time)
+* 108 (Virtual) -- Did not meet (no requests for time)
 * 107 Vancouver (Moved to virtual meeting) [[IETF-107-(Vancouver)-DHC-WG-Agenda--(CANCELED-DHC-WG-Session)|agenda]]
 * 106 Singapore [[IETF-106-(Singapore)-DHC-WG-Agenda|agenda]]
 * 105 Montreal [[IETF-105-(Montreal)-DHC-WG-Agenda|agenda]] -- Did not meet
